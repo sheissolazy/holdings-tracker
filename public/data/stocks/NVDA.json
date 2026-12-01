@@ -3,28 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 150.49,
-  "change5dPct": 3.1,
-  "changeYtdPct": -29.8,
-  "marketCap": "$3.63T",
-  "pe": 15.9,
+  "price": 152.55,
+  "change5dPct": 21.5,
+  "changeYtdPct": -32.0,
+  "marketCap": "$3.68T",
+  "pe": 16.0,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-05-28",
-      "o": 211.28,
-      "h": 215.52,
-      "l": 211.22,
-      "c": 214.25
-    },
-    {
-      "t": "2026-05-29",
-      "o": 214.58,
-      "h": 217.86,
-      "l": 211.13,
-      "c": 211.14
-    },
     {
       "t": "2026-06-01",
       "o": 215.73,
@@ -906,127 +892,134 @@
       "h": 151.98,
       "l": 145.39,
       "c": 150.49
+    },
+    {
+      "t": "2026-11-30",
+      "o": 147.32,
+      "h": 153.47,
+      "l": 146.88,
+      "c": 152.55
     }
   ],
   "thesis": {
     "bull": [
-      "黄仁勋重回CEO一职后，特朗普等政治人物公开表态支持，市场解读为公司治理风险阶段性降温，叠加AI资本开支周期仍在延续，机构逢低加仓意愑明显",
-      "存储与先进封装环节持续处于紧缺状态，HPE、戴尔等厂商高管表示NAND与DRAM供给紧张预计延续至2028年下半年，上游涨价压力有望传导为NVDA平台级产品的议价优势",
-      "部分政要（如佩洛西）历史申报中多次新建NVDA多头仓位，叠加分析师文章指出以当前38%回撤幅度计算，若参照历史修复节奏，长期持有仍可能获得可观回报，显示部分资金将短期抛售视为逢低布局机会"
+      "AI算力需求仍是数据中心资本支出的核心驱动，南韩11月芯片出口创纪录新高、SK海力士等存储厂商获投资者追捧，侧面反映英伟达GPU配套的HBM及先进制程供应链景气度仍在上行",
+      "国会议员佩洛西在2026年1月披露的交易中新增NVDA多头仓位（交易日2026-01-16及2025-12-30），显示部分政治人物近期对该股维持乐观态度",
+      "特朗普总统在社交媒体上公开祝贺英伟达「做出了伟大的决定」，释放出政策层面对公司战略（可能涉及对华出口或产能布局）较为友善的信号，若属实可降低监管不确定性"
     ],
     "bear": [
-      "股价较历史高点仍下跌约38%，AI板块本周经历剧烈震荡（单日曾上涨15%），显示市场对AI资本开支可持续性与估值分歧加大，波动性本身是风险信号",
-      "佩洛西最新披露中出现「exit」减仓记录，并非单边加仓，说明即便是长期看多的政要账户也在部分获利了结或对冲，不能简单解读为一致性看多信号",
-      "社媒渠道检查显示，AI光模块与激光供应链上下游（如Eoptolink、AXTI相关标的）存在产能与分配变化，若上游供给结构调整不利，可能通过生态链反向影响NVDA数据中心出货节奏；同时「国会相关措施」与潜在出口限制被部分机构列为近期负面催化之一"
+      "市场上出现「AI泡沫」相关讨论增多，多篇近期报道（如Zacks、Seeking Alpha类标题）直接以AI泡沫破裂、减税损益对冲为主题，显示投资者对AI资本支出可持续性的担忧升温",
+      "OpenAI等下游大客户传出200亿美元融资遇阻、投资者疑虑上升的消息，若大型AI实验室资金链趋紧，可能间接影响对英伟达高端GPU的长期订单可见度",
+      "黄仁勋需就「与被指控间谍的关系以及与特朗普的往来」接受问询的报道，叠加Semafor关于英伟达董事会可能迎来重大调整的消息，公司治理及高管层面的不确定性有所上升"
     ],
     "watch": [
-      "黄仁勋CEO职位变动的后续治理安排及董事会沟通内容，是否会引发进一步管理层或战略方向的调整",
-      "美国对华芯片相关限制及国会动向的具体细则是否落地，将直接影响NVDA在中国及周边市场的收入假设",
-      "存储芯片（HBM/DRAM/NAND）价格与供给紧张趋势是否持续至2028年，这将决定NVDA产品成本结构与毛利率弹性"
+      "Semafor报道英伟达董事会可能出现「大幅调整」，需关注后续是否有正式公告及具体人事变动内容，这将影响市场对公司治理稳定性的判断",
+      "佩洛西同期披露中也包含NVDA仓位的「减持」记录（2025-12-24及2024-12-31），显示即便是同一跟踪者对该股的仓位调整也存在多空交替，不宜单向解读",
+      "需持续关注美股科技股11月整体走弱后，12月上旬英伟达及同业（美光、Marvell等）即将公布的财报与前瞻指引，这将是检验AI资本支出需求是否降温的关键节点"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "NVIDIA是全球领先的GPU与AI加速计算平台提供商，业务涵盖数据中心、游戏、专业可视化与汽车等板块，其中数据中心AI芯片是近年收入增长的核心驱动力。公司在高性能计算生态（CUDA软件栈、网络互联、系统集成）上建立了较高的转换成本护城河，但也因此成为AI投资周期情绪的风向标，股价波动常被视为整个AI硬件板块景气度的代理指标"
+        "body": "英伟达（NVDA）是全球领先的GPU与AI加速计算平台提供商，业务涵盖数据中心、游戏、专业可视化与汽车等板块，其中数据中心业务（为大型云厂商与AI实验室提供训练与推理所需的GPU、网络及软件栈）近年来成为营收与利润增长的核心引擎。公司在AI芯片市场占据主导地位，但也因此高度绑定少数超大规模云厂商与AI实验室的资本支出周期。"
       },
       {
-        "heading": "管理层与治理动态",
-        "body": "近期市场关注焦点集中在黄仁勋重新回归CEO一职。公开社媒信息显示，美国总统特朗普多次表态支持董事会「恢复黄仁勋领导地位」的决定，并在决定落地后公开祝贺，将其与公司及美国整体利益绑定表述。这一管理层变动本身反映出此前存在一定内部治理不确定性，市场对其前因及后续影响仍在消化，媒体评论指出「黄仁勋回归并未完全缓解AI板块的紧张情绪」，说明治理层面的不确定性并未完全出清"
+        "heading": "业务驱动因素",
+        "body": "短期驱动因素包括：一是以SK海力士、美光等为代表的存储链条景气度上行，反映HBM等高端存储供需紧张，利好英伟达GPU出货节奏；二是南韩11月芯片出口创纪录增长，显示亚洲半导体供应链整体处于扩张周期；三是云厂商及AI实验室（如OpenAI）持续的资本开支计划，构成下游需求的基本盘。但下游大客户融资遇阻的报道（如OpenAI200亿美元融资受阻）提示需求端存在边际减速的风险信号。"
       },
       {
-        "heading": "政要与知名投资者动向",
-        "body": "根据公开披露，佩洛西（Pelosi）账户在2025年末至2026年初期间对NVDA有多笔交易记录，既包含新建多头仓位（买入），也包含减仓（exit/trim）操作，呈现出「边买边卖」的组合调整特征，而非单一方向的押注。结合历史披露（2024年末至2025年初同样呈现新建与减仓交替的模式），可以看出即便是长期持有者也会根据估值与消息面进行仓位再平衡，这类信息可作为市场情绪的参考，但不构成对未来走势的直接指引"
+        "heading": "财务与估值",
+        "body": "公开信息中未提供具体财务数字，但近期多篇财经媒体标题（如讨论「AI泡沫破裂」「税损收割」「芯片股何时见底」）显示市场对AI硬件板块估值已经出现分歧：一部分声音认为当前回调提供逢低布局机会，另一部分声音担忧前期估值透支了未来数年的增长预期。在缺乏具体盈利与估值倍数数据的情况下，建议结合公司即将发布的财报指引与同业（美光、Marvell）财报交叉验证AI资本支出的实际强度。"
       },
       {
-        "heading": "基本面与行业环境",
-        "body": "行业层面，存储芯片供给紧张是近期反复被提及的主题，惠普企业（HPE）与戴尔（DELL）高管公开表示内存、NAND等关键元器件供给紧张状况预计将持续至2028年下半年，且价格难以回落。这对包括NVDA在内的AI硬件产业链而言是双刃剑：一方面可能推高系统端整体成本，另一方面也反映出下游AI基础设施需求依然旺盛。同时，光模块、激光器等配套生态（如Eoptolink、AXTI、Lumentum、Marvell等相关标的）的产能分配变化，也是观察NVDA数据中心出货景气度的间接指标"
+        "heading": "供应链与行业动态",
+        "body": "存储与先进封装环节的供需变化是近期关注焦点：南韩出口数据与SK海力士股价表现指向存储行业景气度改善；同时有社交媒体渠道调研指出部分激光/光模块厂商产能受限，侧面反映AI基础设施上游仍存在结构性瓶缺。整体看，AI硬件供应链处于「需求旺盛但局部产能紧张」的状态，这既是英伟达出货的支撑，也是潜在的交付风险来源。"
       },
       {
-        "heading": "多空分歧与市场情绪",
-        "body": "近期AI芯片板块经历剧烈波动，评论指出「抛售更像是拥挤仓位的解除，而非AI投资逻辑的根本性破裂」，同时列出三项潜在负面催化：NVDA的CEO变动、美国国会相关措施，以及NVDA面临的（出口/市场准入类）限制。另一方面，也有评论认为当前股价回撤提供了逢低布局窗口，并引用历史修复节奏作为参考依据。两种观点并存，说明市场对AI资本开支的持续性、地缘政治与监管风险的权重判断存在明显分化，短期情绪面波动较大"
+        "heading": "政策与地缘政治风险",
+        "body": "特朗普总统对英伟达的公开正面表态，以及黄仁勋被问及与「被指控间谍」及与特朗普往来关系的报道，共同指向公司在中美科技竞争与出口管制背景下所处的敏感位置。出口限制政策的任何变化（放松或收紧对华GPU销售）都可能对公司营收结构产生较大影响，是需要持续跟踪的核心政策变量。"
       },
       {
-        "heading": "风险与关注点",
-        "body": "主要风险包括：一是管理层变动后续治理安排的不确定性；二是美国对华出口管制及国会相关立法进展，可能直接影响海外市场收入假设；三是存储等上游关键元器件的价格与供给走势，将影响成本结构；四是AI资本开支周期本身的可持续性，一旦下游云厂商资本支出节奏放缓，将对整个产业链估值产生连锁影响。以上信息均为公开报道与社媒观点的梳理，不构成对公司价值或股价走势的结论性判断"
+        "heading": "市场情绪与跟踪者动向",
+        "body": "国会议员佩洛西近两年披露的NVDA交易呈现多空交替特征：既有新建多头仓位，也有阶段性减持记录，说明即便是被市场高度关注的政治人物交易，也不构成单向买卖信号。社交媒体上的部分投资者评论则聚焦于AI板块整体情绪转弱（「AI negative sentiment」）与个股估值修复预期并存，反映当前市场对AI硬件链条的看法存在明显分歧，而非一致乐观或一致看空。"
       }
     ],
     "comparables": [
       {
-        "ticker": "MRVL",
-        "name": "Marvell Technology",
-        "note": "ASIC与数据中心互联业务与NVDA存在竞争合作关系，近期有报道关注其ASIC业务增长放缓及Penguin Solutions整合带来的估值重估讨论"
-      },
-      {
-        "ticker": "LITE",
-        "name": "Lumentum Holdings",
-        "note": "光模块与光器件供应商，被视为AI数据中心网络生态的关键配套环节，近期随AI板块回暖反弹"
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "note": "GPU与数据中心加速卡的直接竞争对手，近期市场关注其AI芯片设计进展对英伟达份额的潜在分流"
       },
       {
         "ticker": "MU",
         "name": "Micron Technology",
-        "note": "存储芯片厂商，受益于HBM与DRAM供给紧张叠加AI需求，其涨价节奏与产能规划被视为NVDA上游成本与生态景气度的重要观察指标"
+        "note": "HBM及先进存储供应商，其财报与股价走势可作为判断AI硬件供应链景气度的参照指标"
+      },
+      {
+        "ticker": "MRVL",
+        "name": "Marvell Technology",
+        "note": "定制芯片与高速互联方案提供商，与英伟达在数据中心网络及ASIC领域既有合作也有一定竞争关系"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-11-28T03:10:08.912533Z"
+    "generatedAt": "2026-12-01T09:46:37.675268Z"
   },
   "news": [
     {
-      "id": "NVDA-144183463",
-      "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027?",
+      "id": "NVDA-144254324",
+      "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
       "source": "Yahoo",
-      "publishedAt": "2026-11-28",
-      "url": "https://finnhub.io/api/news?id=99b36f5e91cfa5424783695ea2d69d16329b9a486abca7ca930c536d37fbae7d",
+      "publishedAt": "2026-12-01",
+      "url": "https://finnhub.io/api/news?id=3dc434929339f61a1728c0a437b23423722b9bbddc4a3fae5615b98690d0a5d6",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144183932",
-      "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027.",
+      "id": "NVDA-144254330",
+      "title": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
       "source": "Yahoo",
-      "publishedAt": "2026-11-28",
-      "url": "https://finnhub.io/api/news?id=e07d3a43315060afd5e0d3bc3c2192d50d0b4a848235681d146e184299fe362c",
+      "publishedAt": "2026-12-01",
+      "url": "https://finnhub.io/api/news?id=ccc756aaa4f0bdf27a0a64fda50291c43231b8bd0d3059300a1e57c7c4518a07",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144183464",
-      "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
+      "id": "NVDA-144253000",
+      "title": "Should You Buy Micron Stock Before Dec. 9?",
       "source": "Yahoo",
-      "publishedAt": "2026-11-28",
-      "url": "https://finnhub.io/api/news?id=8a9bc66e9716dd14bf14d42e26a153ca10dfa86e3292230084d6f99d149b9846",
+      "publishedAt": "2026-12-01",
+      "url": "https://finnhub.io/api/news?id=fd9dd6e1beb947ca54675b4b04397372eaf513efcd535c0961a42cf8cd4e255e",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144183934",
-      "title": "3 Reasons I Might Buy More Nvidia in December",
+      "id": "NVDA-144254331",
+      "title": "Zacks Investment Ideas feature highlights: Nvidia",
       "source": "Yahoo",
-      "publishedAt": "2026-11-28",
-      "url": "https://finnhub.io/api/news?id=0b2acc6a0bdaa0b905568d1dac4ab17287e47a473d5507b373e52c81b41d24a4",
+      "publishedAt": "2026-12-01",
+      "url": "https://finnhub.io/api/news?id=f2a88cea0883b31160fdd3134ee909c92da196d408933174b59af3d8411241bb",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144183944",
-      "title": "Why Monte Rosa Therapeutics Stock Slumped Today",
+      "id": "NVDA-144253001",
+      "title": "Prediction: These 2 Consumer Stocks Will Beat the S&P 500 in 2027. Here's Why I'd Buy Them Now.",
       "source": "Yahoo",
-      "publishedAt": "2026-11-28",
-      "url": "https://finnhub.io/api/news?id=5f0bf6c25110327769b9d199cbf7e015067412b75be67a93446c252d952d9bac",
+      "publishedAt": "2026-12-01",
+      "url": "https://finnhub.io/api/news?id=fa6028a987baa4803245e1e4a54e9f048964f90bbbea05ddf0dc4b198bb26f34",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144183942",
-      "title": "Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock.",
+      "id": "NVDA-144253002",
+      "title": "How AI Design Gains Will Impact AMD Stock Investors",
       "source": "Yahoo",
-      "publishedAt": "2026-11-28",
-      "url": "https://finnhub.io/api/news?id=cc5b45be7d54bfa0718acea0b430ddd1492dd3808675d1ed0c08ac0b63bf0e4f",
+      "publishedAt": "2026-12-01",
+      "url": "https://finnhub.io/api/news?id=3c471d55734faf50b7a38356c8a50151984e6f3d667229cdbe18864a353803a3",
       "tags": [
         "NVDA"
       ]
