@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 354.0,
-  "change5dPct": 3.3,
-  "changeYtdPct": 15.6,
-  "marketCap": "$5.14T",
-  "pe": 38.9,
+  "price": 351.63,
+  "change5dPct": -0.7,
+  "changeYtdPct": 11.6,
+  "marketCap": "$5.10T",
+  "pe": 38.6,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-01",
-      "o": 309.63,
-      "h": 310.94,
-      "l": 305.02,
-      "c": 306.31
-    },
     {
       "t": "2026-06-02",
       "o": 307.46,
@@ -899,127 +892,159 @@
       "h": 359.44,
       "l": 352.11,
       "c": 354.0
+    },
+    {
+      "t": "2026-12-01",
+      "o": 350.99,
+      "h": 351.72,
+      "l": 348.45,
+      "c": 351.19
+    },
+    {
+      "t": "2026-12-02",
+      "o": 352.01,
+      "h": 352.3,
+      "l": 349.46,
+      "c": 351.63
     }
   ],
   "thesis": {
     "bull": [
-      "苹果服务业务（App Store、广告、iCloud、AppleCare、金融服务等）持续双位数增长，高毛利属性持续抬升公司整体盈利质量，用户生态粘性强，付费用户基数仍在扩大",
-      "iPhone及其他硬件产品线叠加Apple Intelligence等AI功能的逐步铺开，可能带来新一轮换机与服务升级周期，尤其在中国以外市场的渗透空间仍存",
-      "公司现金流充裕，长期维持大规模股票回购与持续分红，资本回报政策对每股收益和每股现金流具有支撑作用，财务杠杆保守"
+      {
+        "point": "黄仁勋近期多次公开表态看好苹果AI布局，相关言论一度带动苹果市值反超英伟达，显示产业链对其AI叙事预期改善"
+      },
+      {
+        "point": "苹果在英国最高法院专利费案件中胜诉，505亿美元级别的费用主张被推翻并发回重审，降低了潜在的法律与现金流风险"
+      },
+      {
+        "point": "国会议员佩洛西在2025年12月30日出现对AAPL的新建仓记录，显示部分知情交易者在近期逢低有加仓动作"
+      }
     ],
     "bear": [
-      "跟踪数据显示，佩洛西相关账户在2025年底至2026年初多次出现减持（trim/exit）记录，尽管同期也有新建仓记录，市场对该方向性信号解读不一，整体偏谨慎",
-      "社交媒体流传据称来自Telegram创始人的iOS安全漏洞警示，若该说法被证实或引发更广泛关注，可能对苹果的安全品牌形象、合规成本及监管审查带来负面影响，但目前该信息未经官方证实，真实性与影响范围存疑",
-      "近期英伟达市值反超苹果成为全球最高市值公司，叠加黄віd·黄（Jensen Huang）相关言论持续被市场解读为AI硬件领域更具想象空间，反映出部分资金在AI叙事下对苹果的相对配置权重下降"
+      {
+        "point": "知名做空投资人迈克尔伯里被披露对苹果建立看空仓位，并质疑公司回购规模与账面表现之间的匹配度，引发市场对其资本配置效率的讨论"
+      },
+      {
+        "point": "佩洛西同期披露同时存在多笔减持与退出记录，且自2024年底以来多次申报显示净方向偏向获利了结，跟踪者整体信号呈现多空交织而非单边看多"
+      },
+      {
+        "point": "OpenAI指控苹果利用供应链影响力阻挠其硬件计划，若该摩擦持续发酵，可能影响苹果在生成式AI生态合作中的议价与合作关系"
+      }
     ],
     "watch": [
-      "iOS安全漏洞传闻的后续官方回应或第三方安全机构核实情况，需关注苹果是否发布补丁说明或声明",
-      "Apple Intelligence及相关AI功能的用户采用率、合作伙伴生态（如与OpenAI等的合作进展）能否转化为实际换机与服务收入增长",
-      "对冲基金持仓排名变化（公开报道显示苹果在对冲基金持仓中排名降至第12位），后续需观察机构配置是否持续向AI硬件/半导体等板块倾斜"
+      {
+        "point": "英伟达CEO黄仁勋在国会听证等公开场合的持续发声及其对AI硬件格局的表态，可能继续通过情绪传导影响苹果股价波动"
+      },
+      {
+        "point": "半导体板块整体对AI交易情绪高度敏感（如英伟达中国相关调查、博通、超微等走势联动），苹果供应链上下游波动需持续跟踪"
+      },
+      {
+        "point": "英国专利费案发回重审后的后续进展，以及与OpenAI供应链摩擦是否升级为更广泛的监管或商业纠纷"
+      }
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果（AAPL）是全球市值最高的科技公司之一，主营iPhone、Mac、iPad、可穿戴设备等硬件产品，并通过App Store、iCloud、Apple Music、AppleCare、广告及金融服务等构建起规模庞大且持续增长的服务业务。公司以高端消费电子品牌定位、紧密的软硬件生态整合及庞大活跃设备装机量为核心竞争优势，服务收入占比持续提升，成为盈利结构中愈发重要的部分"
+        "body": "苹果是全球市值领先的科技公司之一，核心业务涵盖iPhone、Mac、iPad等硬件产品线及服务生态（App Store、iCloud、AppleCare等）。近期市场关注焦点集中在其AI能力布局进展、与上游芯片及合作伙伴关系动态，以及围绕资本配置与估值的争论。"
       },
       {
-        "heading": "业务结构与竞争地位",
-        "body": "硬件端，iPhone仍是收入主力，但增长已趋于成熟，公司正通过Apple Intelligence等AI功能尝试刺激换机需求；服务端增长动能相对更强、毛利率更高，是市场关注的长期增长引擎。在AI硬件及基础设施层面，苹果与英伟达、超微等以数据中心芯片和AI算力为核心的公司处于不同赛道，近期英伟达市值反超苹果，被部分评论视为市场对AI基础设施敞口的重新定价，而非对苹果消费电子生态价值的直接否定"
+        "heading": "跟踪者动向解读",
+        "body": "公开披露显示，国会议员佩洛西在2025年底至2026年初对AAPL既有新建仓记录也有多笔减持与退出申报，整体信号呈现多空交织，而非清晰的单边方向。与此同时，英伟达CEO黄仁勋多次在公开场合对苹果AI前景发表乐观评价，一度带动苹果市值排名变化，这类言论型信号更多反映行业情绪而非直接持仓变化，需与公司基本面区分看待。"
       },
       {
-        "heading": "近期动态",
-        "body": "公开披露的国会议员交易记录显示，相关账户在2025年底前后对AAPL持仓出现多次减持记录，同时也存在新建仓记录，方向并不完全一致，需谨慎解读为单一信号。另有社交媒体流传据称源自Telegram创始人的iOS安全漏洞警示，内容涉及设备仅因访问网页即可能被攻破的说法，目前缺乏官方或权威安全机构的独立证实，真实性和影响范围均有待观察。此外，市场也在讨论英伟达市值反超苹果、黄仁勋相关言论持续受到关注等现象，反映AI叙事对科技股估值权重的再分配"
+        "heading": "基本面与估值",
+        "body": "市场对苹果估值存在明显分歧：一方面做空人士如迈克尔伯里公开质疑其回购规模与盈利质量的匹配度，暗示存在估值偏高或资本配置效率的担忧；另一方面公司在专利诉讼等法律事项上取得阶段性胜利，减少了潜在的额外支出压力。整体来看，公司现金流与服务业务的稳定性仍是支撑估值的重要基础，但增长驱动力是否能由AI叙事持续兑现仍待观察。"
       },
       {
-        "heading": "财务与估值考量",
-        "body": "苹果长期保持强劲自由现金流与较低财务杠杆，持续通过回购和分红向股东返还资本，对每股指标形成支撑。估值层面，市场需权衡其成熟硬件业务的增长放缓与服务业务及潜在AI功能变现之间的平衡，不同机构对其在AI浪潮中的相对受益程度存在分歧，这也体现在对冲基金持仓排名变动等公开数据中"
+        "heading": "AI与产品线进展",
+        "body": "近期新闻显示，市场对苹果AI能力的预期有所升温，部分评论将其与历史上乔布斯回归后的转型相类比，反映出较高的期待值。但与此同时，苹果与OpenAI之间被曝出存在供应链层面的摩擦，OpenAI指控苹果利用供应链影响力干扰其硬件计划，显示苹果在AI生态合作关系中仍面临外部博弈与不确定性。"
       },
       {
-        "heading": "主要风险",
-        "body": "主要风险包括：安全漏洞类传闻若被证实可能影响品牌信誉与合规成本；硬件创新放缓导致换机周期拉长；在AI基础设施与大模型能力层面相对英伟达等公司的叙事劣势可能持续压制市场情绪；以及宏观层面（如消费电子需求、供应链、地缘政治）对硬件销量的扰动"
+        "heading": "监管与法律事项",
+        "body": "苹果在英国最高法院的专利费纠纷中胜诉，原先高达约502亿美元的费用主张被推翻，案件发回重审，短期内降低了相关法律风险敞口。但后续重审结果仍存在不确定性，需持续关注该案及类似知识产权纠纷的进展。"
       },
       {
-        "heading": "多空分歧总结",
-        "body": "多方观点侧重苹果庞大且高粘性的用户生态、持续增长的高毛利服务业务以及稳健的资本回报能力；空方观点则关注安全漏洞传闻等舆情风险、公开交易记录中出现的减持信号，以及在AI硬件叙事中相对英伟达等公司被边缘化的担忧。整体来看，市场对苹果中短期走势的判断存在明显分歧，需持续跟踪安全事件证实情况、AI功能商业化进展及机构持仓变化等关键变量"
+        "heading": "风险与展望",
+        "body": "综合来看，苹果面临的主要不确定性包括：AI相关叙事能否转化为实际产品与财务表现、与OpenAI等生态伙伴关系的摩擦是否升级、半导体与AI板块整体情绪波动对股价的联动影响，以及资本配置策略（如回购）是否能持续获得市场认可。跟踪者信号本身呈现多空并存的状态，提示投资者应结合基本面独立判断，而非简单跟随单一信号。"
       }
     ],
     "comparables": [
       {
-        "ticker": "NVDA",
-        "name": "英伟达",
-        "note": "近期市值反超苹果，是AI算力叙事下市场关注度最高的硬件公司，与苹果在消费电子与AI基础设施两条不同赛道上形成对比"
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "note": "同为大型科技平台型公司，在AI与云服务布局上与苹果形成对比，可用于观察AI叙事对不同商业模式公司估值的影响差异"
       },
       {
-        "ticker": "MSFT",
-        "name": "微软",
-        "note": "同为软硬件及服务生态型公司，在云计算与企业AI应用层面布局较深，可作为大型科技公司服务业务增长的参照"
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "note": "AI硬件核心供应商，其CEO近期对苹果的公开评价及两家公司市值排名变化，使其成为观察AI产业链情绪传导的重要参照对象"
       },
       {
         "ticker": "GOOGL",
-        "name": "谷歌母公司Alphabet",
-        "note": "在消费端AI功能与苹果存在一定竞合关系，可作为科技巨头在AI功能落地速度与用户体验方面的对比对象"
+        "name": "Alphabet Inc",
+        "note": "在生成式AI与硬件生态方面与苹果存在竞合关系，可作为对比苹果AI战略执行进度的同业参考"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-01T09:49:05.972716Z"
+    "generatedAt": "2026-12-02T16:39:52.254530Z"
   },
   "news": [
     {
-      "id": "AAPL-144254324",
-      "title": "Warren Buffett’s Successor, Greg Abel, Has 37% of Berkshire Hathaway’s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
+      "id": "AAPL-144299447",
+      "title": "Warren Buffett dies at 96: What the greatest investor taught us",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=3dc434929339f61a1728c0a437b23423722b9bbddc4a3fae5615b98690d0a5d6",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=4fa16d121d291519e9e1243bbd8381b4a94f09111e4d35593423556b5b2bd3c7",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144245118",
-      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick.",
+      "id": "AAPL-144299438",
+      "title": "His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=70f1e498914c816985eefe60f533dba67153f96a5e73ddff065c8af768611145",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=0c2c1422c8ff03825172cb6287d85fdaefe6145d6703b4b53d7720eda9f57573",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144242473",
-      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
+      "id": "AAPL-144299439",
+      "title": "OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=a723521305cee898146c4240209e440d98689247fe59b4adef93756b23f50cf7",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=c72e6c14a7124942c71ff1037194b88f1cf6fd490274c1031d2fcaed142d26ef",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144242474",
-      "title": "QQQE’s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
+      "id": "AAPL-144299443",
+      "title": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=8e624211c52a680c29f10616ca2c07e069f36a3777de832298e6f872723a49d5",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=a6d763586c250cb7ccfef8d57c86d6f81976140a14a18b0619cfd084ee1d3dcc",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144240438",
-      "title": "Why Moving Fast is the Secret",
+      "id": "AAPL-144299440",
+      "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows",
       "source": "Yahoo",
-      "publishedAt": "2026-11-30",
-      "url": "https://finnhub.io/api/news?id=ec1d66700b9630490ace7fdfb649f939efb7d40ec5e4debdbbc2f5ed0cb5cb5a",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=0023fa941daaea80aede4e27584c97391804f941a054bf77e7ceac206d4f5a7f",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144240437",
-      "title": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
+      "id": "AAPL-144299441",
+      "title": "Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered",
       "source": "Yahoo",
-      "publishedAt": "2026-11-30",
-      "url": "https://finnhub.io/api/news?id=87d3cca067fb451ef8bb14c0a4375d08bd2a1c2839d3a198607029e9919b7bf9",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=885996a4684e8c292ba5bbfcb9de9509fd377684c459e96b56e582fd4e996a0f",
       "tags": [
         "AAPL"
       ]

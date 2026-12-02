@@ -3,21 +3,14 @@
   "name": "Bloom Energy",
   "exchange": "NYSE",
   "sector": "清洁能源",
-  "price": 192.42,
-  "change5dPct": 35.1,
-  "changeYtdPct": -29.6,
-  "marketCap": "$56.9B",
-  "pe": 100.3,
+  "price": 223.26,
+  "change5dPct": 42.7,
+  "changeYtdPct": -26.3,
+  "marketCap": "$67.2B",
+  "pe": 131.5,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
-    {
-      "t": "2026-06-01",
-      "o": 277.67,
-      "h": 287.69,
-      "l": 270.0,
-      "c": 273.51
-    },
     {
       "t": "2026-06-02",
       "o": 280.39,
@@ -899,137 +892,141 @@
       "h": 194.8,
       "l": 167.13,
       "c": 192.42
+    },
+    {
+      "t": "2026-12-01",
+      "o": 211.07,
+      "h": 232.25,
+      "l": 208.68,
+      "c": 227.22
+    },
+    {
+      "t": "2026-12-02",
+      "o": 219.2,
+      "h": 226.25,
+      "l": 214.55,
+      "c": 223.26
     }
   ],
   "thesis": {
     "bull": [
-      "据报道SpaceX已选择Bloom Energy的固体氧化物燃料电池系统为其Starbase AI园区供电，若消息属实，意味着公司在AI数据中心电力这一新兴场景中获得标杆级客户背书，有望带动订单与品牌效应",
-      "美国众议院议员佩洛西在2026年7月下旬两次新建BE多头头寸（根据其定期交易披露文件），部分市场参与者会将国会议员的持仓变动视为一种值得关注的情绪信号",
-      "AI数据中心建设热潮导致传统电网扩容速度跟不上用电需求增长，Bloom Energy的模块化、部署周期短的燃料电池方案恰好契合这一结构性缺口，为公司中长期订单提供潜在支撑"
+      "SpaceX近期披露的4.3GW电力采购计划带动BE股价一周内大涨约43%，市场认为这验证了Bloom Energy燃料电池在AI数据中心和太空产业链侧配电场景中的议价能力和订单可见度",
+      "国会议员Pelosi在2026年7月分两笔新建仓买入BE股票并于8月披露，显示部分政治人物对AI驱动的电力基础设施主题持乐观态度，可能带来跟随资金关注",
+      "AI数据中心对电力的结构性需求持续外溢，推动市场重新评估分布式发电与燃料电池等「桥接」电力方案，Bloom Energy作为该赛道代表性标的受益于主题性资金轮动"
     ],
     "bear": [
-      "公司股价近期出现大幅上涨（多篇报道称创下历史最佳交易日之一），估值已明显抬升，如果SpaceX等传闻订单的最终规模或确定性不及市场预期，存在估值回吐风险",
-      "近期多篇报道显示市场对AI基础设施投资是否存在泡沫的担忧在升温（如OpenAI融资遇阻、AI泡沫破裂等讨论），情绪一旦转向，高估值的AI电力概念股可能首当其冲被抛售",
-      "Bloom Energy历史上长期处于亏损状态，现金消耗压力和对少数大客户（如甲骨文等数据中心运营商）的收入集中度较高，长期稳定盈利能力仍待验证，属于典型的高成长高风险资产"
+      "股价距离此前高点仍回撤约53%，即便近期反弹45%，波动幅度巨大（市场讨论短期目标在150美元至300美元区间），显示估值分歧极大、交易层面投机性较强",
+      "燃料电池长期经济性与天然气价格、碳政策及补贴依赖性较高，一旦相关政策或大客户订单（如SpaceX合作细节）不及预期，此前涨幅存在快速回吐风险",
+      "同期半导体与AI硬件板块出现下修（如Marvell遭下调评级、英伟达相关新闻引发科技股承压），显示AI资本开支整体预期波动加大，可能间接影响下游电力需求测算的乐观假设"
     ],
     "watch": [
-      "SpaceX与Bloom Energy就Starbase AI园区供电的合作是否会有官方公告、合同金额及交付时间表等细节确认",
-      "佩洛西及其他国会议员、机构投资者后续是否继续加仓或开始减持BE，以判断此前披露是单次交易还是趋势性建仓（注意国会交易披露通常有数周延迟，不代表非公开信息）",
-      "美联储利率路径与整体AI板块风险偏好的变化，这会直接影响市场给予Bloom Energy这类高估值成长股的估值倍数"
+      "关注SpaceX 4.3GW电力采购协议的具体合同条款、分阶段交付时间表及是否有后续追加订单，这是决定本轮涨幅能否持续的核心催化剂",
+      "关注Pelosi等国会议员持仓披露后续是否有更多机构或政治人物跟进买入或卖出BE，作为市场情绪的辅助观察指标",
+      "关注核能（Oklo、NuScale）等竞品电力解决方案股价表现及政策/评级变化，判断资金是在AI电力主题内部轮动还是集中流入燃料电池细分赛道"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Bloom Energy是一家总部位于美国的固体氧化物燃料电池（SOFC）技术公司，主营业务是向企业、工业设施及数据中心客户提供分布式发电系统，强调相比传统电网接入更短的部署周期和更高的供电灵活性。近年来，随着AI训练与推理带来的数据中心用电需求激增，公司被市场重新定位为「AI电力」概念股之一。"
+        "body": "Bloom Energy是美国固体氧化物燃料电池（SOFC）技术供应商，主要为企业、数据中心及工业客户提供现场发电设备，近年来受益于AI驱动的数据中心电力需求增长，被市场归入「电力基础设施/AI配套」主题股"
       },
       {
-        "heading": "业务与技术",
-        "body": "公司核心产品基于固体氧化物燃料电池技术，可使用天然气、氢气等多种燃料发电，具备模块化、可快速扩容的特点，理论上能够绕开部分电网排队接入的瓶颈。商业模式包括设备销售、长期服务合同以及与大型云计算或工业客户的直接合作，收入对少数大客户的依赖程度相对较高。"
-      },
-      {
-        "heading": "近期催化剂",
-        "body": "近期新闻报道称SpaceX已选择Bloom Energy系统为其Starbase AI园区供电，相关消息推动公司股价出现报道中所称「历史最佳交易日之一」的大幅上涨；另有分析机构（如UBS相关报道）对能源板块中部分此前下跌较多的标的表达看好，市场对燃料电池及备用电力资产的关注度短期内明显提升。"
+        "heading": "近期股价与新闻动态",
+        "body": "近期新闻显示BE股价一周内上涨约43%至45%，主要催化剂是市场传出SpaceX拟签署4.3GW级别的电力采购计划；同时也有报道指出股价仍较历史高点回撤53%，市场对后续走向存在150美元与300美元两种目标价分歧"
       },
       {
         "heading": "跟踪者动向解读",
-        "body": "公开披露文件显示，众议院议员佩洛西在2026年7月24日和28日两次新建BE的多头仓位，相关文件于2026年8月21日披露。需要说明的是，国会议员的定期交易披露（PTR）通常存在数周的滞后，反映的是申报时点之前已完成的交易，并不等同于实时或内部信息，市场上对此类披露的解读本身也存在分歧——有人视为积极信号，也有人认为其参考价值有限。"
+        "body": "公开披露显示，美国国会议员Pelosi在2026年7月下旬两次新建仓买入BE股票，方向均为看多（long），于8月21日对外披露。此类国会交易披露具有滞后性，不构成择时依据，但可作为观察政治人物对该主题长期信心的参考信号"
       },
       {
-        "heading": "风险因素",
-        "body": "主要风险包括：股价短期大涨后估值已显著抬升，一旦传闻订单未被证实或规模不及预期可能引发回调；AI基础设施投资是否存在泡沫的讨论仍在持续，情绪一旦转向可能波及高估值的AI关联电力股；公司自身盈利能力尚未稳定，现金消耗和客户集中度问题仍是长期需要跟踪的基本面因素；此外，宏观利率环境变化也会影响成长股整体估值水平。"
+        "heading": "行业与主题背景",
+        "body": "当前市场围绕AI算力扩张引发的电力缺口展开广泛讨论，相关标的包括核能概念股（Oklo、NuScale）及半导体/算力公司（英伟达、Marvell等），资金在这些主题之间存在轮动特征；同期半导体板块因英伟达相关新闻及中国市场审查消息出现承压，反映AI相关股票整体情绪波动较大"
       },
       {
-        "heading": "估值与同业比较",
-        "body": "在与同类分布式发电、燃料电池及电网基础设施公司对比时，Bloom Energy因其在AI数据中心供电叙事中的曝光度，近期估值溢价相对同业更为明显，市场对其未来订单兑现能力的预期已部分计入股价，具体走势将取决于后续客户合同的落地情况及整体科技股风险偏好。"
+        "heading": "多空分歧焦点",
+        "body": "多头逻辑集中于大型电力采购订单（如SpaceX传闻）带来的订单能见度与主题稀缺性；空头逻辑则聚焦于股价已出现剧烈波动（年内高点回撤超五成后又快速反弹），叠加AI资本开支预期本身存在不确定性，使得当前估值对未来订单兑现的容错空间较低"
+      },
+      {
+        "heading": "风险提示",
+        "body": "需关注的风险包括：传闻中的大额采购协议未能如期落地或规模缩水、燃料电池行业补贴政策变化、天然气价格波动影响运营成本、以及整体AI相关资本开支预期若因宏观或监管因素下修，可能对当前主题性估值造成压制。以上内容仅为信息整理，不构成任何买卖建议"
       }
     ],
     "comparables": [
       {
-        "ticker": "PLUG",
-        "name": "Plug Power",
-        "note": "氢燃料电池及氢能基础设施公司，与Bloom Energy同属清洁能源发电设备赛道，历史上同样面临持续亏损压力"
+        "ticker": "OKLO",
+        "name": "Oklo Inc",
+        "note": "小型模块化核反应堆概念股，同属AI数据中心电力需求主题，近期在评级下调背景下仍上涨，可与BE对比资金主题轮动情况"
       },
       {
-        "ticker": "FCEL",
-        "name": "FuelCell Energy",
-        "note": "另一家固体氧化物及熔融碳酸盐燃料电池技术公司，业务模式与Bloom Energy较为接近，规模相对更小"
+        "ticker": "SMR",
+        "name": "NuScale Power",
+        "note": "模块化核能解决方案提供商，与Oklo同为核能侧电力主题代表，近期股价表现与BE存在主题联动"
       },
       {
-        "ticker": "GEV",
-        "name": "GE Vernova",
-        "note": "电网设备及发电解决方案供应商，受益于AI数据中心电力需求增长的大型电力设备标的"
-      },
-      {
-        "ticker": "VRT",
-        "name": "Vertiv",
-        "note": "数据中心基础设施及散热、供配电设备供应商，与Bloom Energy同属AI数据中心配套设施受益链条"
-      },
-      {
-        "ticker": "CEG",
-        "name": "Constellation Energy",
-        "note": "大型核电及清洁能源发电运营商，常被作为数据中心长期购电合作对象，用于对比传统与新型发电方案的定位差异"
+        "ticker": "MRVL",
+        "name": "Marvell Technology",
+        "note": "AI数据中心算力芯片供应商，近期因业绩指引及评级下调股价承压，可作为AI资本开支预期变化的对照指标"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-01T09:48:20.635803Z"
+    "generatedAt": "2026-12-02T16:39:19.556974Z"
   },
   "news": [
     {
-      "id": "BE-144245177",
-      "title": "Bloom Energy (BE) Just Had One of Its Biggest Days Yet",
+      "id": "BE-144299717",
+      "title": "Quanta Jumped 9%. Who Wins From The Permitting Bill?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=e48d2a788a023ad973b4e0fba4cd88b78608d7340d38f92a4382fe668d484be7",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=499eafd96936c011b1c0663c434a7aac0054b528e0dcc2819df90a3c4b042515",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144245178",
-      "title": "UBS spots golden buying opportunity in an energy stock down 50%",
+      "id": "BE-144299943",
+      "title": "Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=cd29efd4cfe6e66f09e62840aabf70cc6fb99f5d8f9bb81f28107a66b8cc006f",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=ba2f0393fb6e0e45b62df91e399d678323e2e02de8413426a5bdcc54dcf41c58",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144245139",
-      "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
+      "id": "BE-144299700",
+      "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=eec287ed04762eba337cb6ce7ff5bb53e661c78980bbce097c7d401598569fdd",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=31c96382ffbf72ab4bf5154849a7cfe7b7aeccbb5813c9c34b743e09e8053996",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144244435",
-      "title": "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: ‘We Got Conviction’",
+      "id": "BE-144299938",
+      "title": "Is Bloom Energy Stock Still A Buy Today?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-01",
-      "url": "https://finnhub.io/api/news?id=b8935bbfef59d6c4160ca8793de1b29fb52ca9384db84b7012df0598cc8cd1a7",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=8418c2a5ea943fbf62f0c6d0037206f41e89c7226944476e93c5897b060e0997",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144240727",
-      "title": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500",
+      "id": "BE-144299939",
+      "title": "Bloom Energy Is Down 53% From Its High. Here’s What It Takes to Get Back to the Peak.",
       "source": "Yahoo",
-      "publishedAt": "2026-11-30",
-      "url": "https://finnhub.io/api/news?id=a9910aceb492c5866cd207f3d1483cee1ffb061af3c1bae54faabc6716f9fd30",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=dd3fcb66a2e75b3ec169b78b7a18f7723503cd96e4d7657bd711263e66891e51",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144244436",
-      "title": "BE Stock Leaps As SpaceX Reportedly Chooses Bloom Systems To Power Starbase AI Campus",
+      "id": "BE-144299705",
+      "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?",
       "source": "Yahoo",
-      "publishedAt": "2026-11-30",
-      "url": "https://finnhub.io/api/news?id=ca1dd7d0a991d1560678d546e2596e5d75490b21d417acc44291f282c97c4a73",
+      "publishedAt": "2026-12-02",
+      "url": "https://finnhub.io/api/news?id=d39b3d5abc4e12d071830e7e6e6eaa28188cabfd5fb69cde6fd3062e67ef2435",
       "tags": [
         "BE"
       ]
