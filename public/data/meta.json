@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:40:27Z",
+  "generatedAt": "2026-12-03T20:58:47Z",
   "mode": "live",
   "sources": {
     "13f": "SEC EDGAR",
@@ -22,18 +22,18 @@
   ],
   "health": {
     "x": "ok",
-    "checkedAt": "2026-12-02T16:40:27Z",
+    "checkedAt": "2026-12-03T20:58:47Z",
     "maobidao": {
-      "lastPost": "2026-12-01",
+      "lastPost": "2026-12-02",
       "daysSince": 1,
       "stale": false
     }
   },
   "counts": {
     "people": 8,
-    "signals": 87,
-    "news": 41,
-    "ipos": 0,
+    "signals": 85,
+    "news": 42,
+    "ipos": 1,
     "stocks": 5
   },
   "disclaimer": "AI 分析基于公开数据生成，非投资建议。13F 有 ~45 天延迟。无真实来源的数据均留空。"

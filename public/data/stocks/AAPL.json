@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 351.63,
-  "change5dPct": -0.7,
-  "changeYtdPct": 11.6,
-  "marketCap": "$5.10T",
-  "pe": 38.6,
+  "price": 346.44,
+  "change5dPct": -2.6,
+  "changeYtdPct": 11.7,
+  "marketCap": "$5.02T",
+  "pe": 38.0,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-02",
-      "o": 307.46,
-      "h": 315.45,
-      "l": 306.69,
-      "c": 315.2
-    },
     {
       "t": "2026-06-03",
       "o": 314.18,
@@ -902,149 +895,156 @@
     },
     {
       "t": "2026-12-02",
-      "o": 352.01,
-      "h": 352.3,
+      "o": 352.07,
+      "h": 352.31,
       "l": 349.46,
-      "c": 351.63
+      "c": 350.95
+    },
+    {
+      "t": "2026-12-03",
+      "o": 349.4,
+      "h": 349.45,
+      "l": 343.72,
+      "c": 346.44
     }
   ],
   "thesis": {
     "bull": [
       {
-        "point": "黄仁勋近期多次公开表态看好苹果AI布局，相关言论一度带动苹果市值反超英伟达，显示产业链对其AI叙事预期改善"
+        "point": "黄仁勋多次公开表达对苹果AI布局的乐观看法,甚至称苹果市值一度逼近或超越英伟达,显示同行对其AI叙事仍有信心"
       },
       {
-        "point": "苹果在英国最高法院专利费案件中胜诉，505亿美元级别的费用主张被推翻并发回重审，降低了潜在的法律与现金流风险"
+        "point": "Evercore等机构指出HomeView等新产品有望带动持续萎缩的可穿戴设备业务回暖,打开新的增长点"
       },
       {
-        "point": "国会议员佩洛西在2025年12月30日出现对AAPL的新建仓记录，显示部分知情交易者在近期逢低有加仓动作"
+        "point": "公司现金流与软硬件生态系统依然稳固,服务业务持续增长,为后续AI相关资本开支提供缓冲"
       }
     ],
     "bear": [
       {
-        "point": "知名做空投资人迈克尔伯里被披露对苹果建立看空仓位，并质疑公司回购规模与账面表现之间的匹配度，引发市场对其资本配置效率的讨论"
+        "point": "国会议员佩洛西在2025年12月的PTR披露中多次减持AAPL仓位,释放出谨慎信号,尽管这仅反映个人交易行为而非基本面判断"
       },
       {
-        "point": "佩洛西同期披露同时存在多笔减持与退出记录，且自2024年底以来多次申报显示净方向偏向获利了结，跟踪者整体信号呈现多空交织而非单边看多"
+        "point": "回溯过去一年的披露记录,佩洛西对AAPL的交易多次表现为减持,显示部分政治人物对该股的持仓意愿在持续下降"
       },
       {
-        "point": "OpenAI指控苹果利用供应链影响力阻挠其硬件计划，若该摩擦持续发酵，可能影响苹果在生成式AI生态合作中的议价与合作关系"
+        "point": "相较英伟达等公司在生成式AI浪潮中的技术路线和产品落地节奏,市场对苹果AI战略能否如期兑现仍存在明显分歧"
       }
     ],
     "watch": [
       {
-        "point": "英伟达CEO黄仁勋在国会听证等公开场合的持续发声及其对AI硬件格局的表态，可能继续通过情绪传导影响苹果股价波动"
+        "point": "英伟达近期因国会听证会(涉及安全性与特朗普关联质询)引发科技股波动,需关注苹果供应链上下游(如台积电)相关联动"
       },
       {
-        "point": "半导体板块整体对AI交易情绪高度敏感（如英伟达中国相关调查、博通、超微等走势联动），苹果供应链上下游波动需持续跟踪"
+        "point": "HomeView等新硬件产品的具体发布时间表及市场实际反馈"
       },
       {
-        "point": "英国专利费案发回重审后的后续进展，以及与OpenAI供应链摩擦是否升级为更广泛的监管或商业纠纷"
+        "point": "近期芯片股与科技股整体行情走强,需观察其对AAPL估值与资金流向的外溢效应"
       }
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果是全球市值领先的科技公司之一，核心业务涵盖iPhone、Mac、iPad等硬件产品线及服务生态（App Store、iCloud、AppleCare等）。近期市场关注焦点集中在其AI能力布局进展、与上游芯片及合作伙伴关系动态，以及围绕资本配置与估值的争论。"
+        "body": "苹果是全球市值领先的科技公司之一,业务涵盖iPhone、Mac、可穿戴设备及服务生态(App Store、云服务、订阅等)。近期市场热议其市值与英伟达的排名变化,反映出投资者对其AI相关叙事的高度关注。"
+      },
+      {
+        "heading": "基本面",
+        "body": "公司硬件业务增长趋缓,可穿戴设备等品类面临需求压力,但服务业务保持稳健增长,整体现金流与盈利能力依然强劲,为研发与潜在AI投入提供支撑。"
+      },
+      {
+        "heading": "估值与市场情绪",
+        "body": "市场对苹果的估值已部分计入AI预期,黄仁勋等行业人士的正面评价进一步推高关注度,但也使股价对后续AI产品落地效果更为敏感,一旦预期落空可能引发估值回调压力。"
       },
       {
         "heading": "跟踪者动向解读",
-        "body": "公开披露显示，国会议员佩洛西在2025年底至2026年初对AAPL既有新建仓记录也有多笔减持与退出申报，整体信号呈现多空交织，而非清晰的单边方向。与此同时，英伟达CEO黄仁勋多次在公开场合对苹果AI前景发表乐观评价，一度带动苹果市值排名变化，这类言论型信号更多反映行业情绪而非直接持仓变化，需与公司基本面区分看待。"
+        "body": "公开披露显示,佩洛西在2025年12月末及此前多个时间点对AAPL进行了减持操作(trim),且过去一年的记录以减持为主。此类国会议员交易披露更多反映个人资产配置行为,不应被视为对公司基本面的直接判断,但可作为市场情绪的参考信号之一。"
       },
       {
-        "heading": "基本面与估值",
-        "body": "市场对苹果估值存在明显分歧：一方面做空人士如迈克尔伯里公开质疑其回购规模与盈利质量的匹配度，暗示存在估值偏高或资本配置效率的担忧；另一方面公司在专利诉讼等法律事项上取得阶段性胜利，减少了潜在的额外支出压力。整体来看，公司现金流与服务业务的稳定性仍是支撑估值的重要基础，但增长驱动力是否能由AI叙事持续兑现仍待观察。"
+        "heading": "风险因素",
+        "body": "主要风险包括:AI产品(如HomeView等)落地节奏与市场预期不匹配、硬件需求疲软持续、以及同业(英伟达等)在AI领域的快速进展可能削弱市场对苹果AI叙事的信心。此外科技股整体估值波动与地缘政治、监管听证等外部事件也会带来联动风险。"
       },
       {
-        "heading": "AI与产品线进展",
-        "body": "近期新闻显示，市场对苹果AI能力的预期有所升温，部分评论将其与历史上乔布斯回归后的转型相类比，反映出较高的期待值。但与此同时，苹果与OpenAI之间被曝出存在供应链层面的摩擦，OpenAI指控苹果利用供应链影响力干扰其硬件计划，显示苹果在AI生态合作关系中仍面临外部博弈与不确定性。"
-      },
-      {
-        "heading": "监管与法律事项",
-        "body": "苹果在英国最高法院的专利费纠纷中胜诉，原先高达约502亿美元的费用主张被推翻，案件发回重审，短期内降低了相关法律风险敞口。但后续重审结果仍存在不确定性，需持续关注该案及类似知识产权纠纷的进展。"
-      },
-      {
-        "heading": "风险与展望",
-        "body": "综合来看，苹果面临的主要不确定性包括：AI相关叙事能否转化为实际产品与财务表现、与OpenAI等生态伙伴关系的摩擦是否升级、半导体与AI板块整体情绪波动对股价的联动影响，以及资本配置策略（如回购）是否能持续获得市场认可。跟踪者信号本身呈现多空并存的状态，提示投资者应结合基本面独立判断，而非简单跟随单一信号。"
+        "heading": "近期催化剂与新闻解读",
+        "body": "近期新闻聚焦芯片股大涨、英伟达因国会听证会引发的股价波动,以及苹果HomeView产品被机构看好。整体科技股情绪偏向谨慎乐观,但分歧明显,投资者需持续跟踪AI相关产品发布与行业资本开支趋势。"
       }
     ],
     "comparables": [
       {
-        "ticker": "MSFT",
-        "name": "Microsoft Corporation",
-        "note": "同为大型科技平台型公司，在AI与云服务布局上与苹果形成对比，可用于观察AI叙事对不同商业模式公司估值的影响差异"
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "note": "AI算力领域龙头,黄仁勋近期多次公开评价苹果AI前景,两者在市值排名上形成对比"
       },
       {
-        "ticker": "NVDA",
-        "name": "NVIDIA Corporation",
-        "note": "AI硬件核心供应商，其CEO近期对苹果的公开评价及两家公司市值排名变化，使其成为观察AI产业链情绪传导的重要参照对象"
+        "ticker": "MSFT",
+        "name": "微软",
+        "note": "同为大型科技平台公司,在AI与云服务布局上与苹果形成竞争与参照"
       },
       {
         "ticker": "GOOGL",
-        "name": "Alphabet Inc",
-        "note": "在生成式AI与硬件生态方面与苹果存在竞合关系，可作为对比苹果AI战略执行进度的同业参考"
+        "name": "谷歌母公司Alphabet",
+        "note": "在生成式AI与硬件生态上与苹果存在直接竞争关系,可作为AI战略落地效果的对比对象"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-02T16:39:52.254530Z"
+    "generatedAt": "2026-12-03T20:58:12.031419Z"
   },
   "news": [
     {
-      "id": "AAPL-144299447",
-      "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+      "id": "AAPL-144332739",
+      "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=4fa16d121d291519e9e1243bbd8381b4a94f09111e4d35593423556b5b2bd3c7",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=1f490b8c3a0bc2223c2799c327f3b6df7be30600dbab8292852d0b771e29c982",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144299438",
-      "title": "His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One",
+      "id": "AAPL-144332736",
+      "title": "Meta considers smartphone and 'constellation' of other AI devices",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=0c2c1422c8ff03825172cb6287d85fdaefe6145d6703b4b53d7720eda9f57573",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=d6c5101c5e4429a62e823054d254504f955a327213dfa2aa01ed04e5626815dc",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144299439",
-      "title": "OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle",
+      "id": "AAPL-144332740",
+      "title": "Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=c72e6c14a7124942c71ff1037194b88f1cf6fd490274c1031d2fcaed142d26ef",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=d256e3e373496b608ef098751e64913e43aa1a91a9df7455d4a7a876e8ed3a3b",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144299443",
-      "title": "What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now",
+      "id": "AAPL-144332743",
+      "title": "Quantum warning sends Bitcoin to $52K",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=a6d763586c250cb7ccfef8d57c86d6f81976140a14a18b0619cfd084ee1d3dcc",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=f2cb7366a4c1dfce3f7efe3364b475a09baf4f1a24f9dd60b8e052a724febd24",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144299440",
-      "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows",
+      "id": "AAPL-144332741",
+      "title": "Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=0023fa941daaea80aede4e27584c97391804f941a054bf77e7ceac206d4f5a7f",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=e146db0a1da2bc560a176521f6007ad0e8a7301b23b5f3b1f434d3dc95720109",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144299441",
-      "title": "Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered",
+      "id": "AAPL-144332737",
+      "title": "Apple's HomeView Could Lift Shrinking Wearables, Evercore Says",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=885996a4684e8c292ba5bbfcb9de9509fd377684c459e96b56e582fd4e996a0f",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=02a26e6f08497eaf85057e9872b174eb7da7466e79670fa2e04f73ceae399521",
       "tags": [
         "AAPL"
       ]

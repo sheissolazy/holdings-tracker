@@ -3,21 +3,14 @@
   "name": "Bloom Energy",
   "exchange": "NYSE",
   "sector": "清洁能源",
-  "price": 223.26,
-  "change5dPct": 42.7,
-  "changeYtdPct": -26.3,
-  "marketCap": "$67.2B",
-  "pe": 131.5,
+  "price": 227.54,
+  "change5dPct": 48.8,
+  "changeYtdPct": -20.8,
+  "marketCap": "$68.8B",
+  "pe": 129.4,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
-    {
-      "t": "2026-06-02",
-      "o": 280.39,
-      "h": 305.11,
-      "l": 279.1,
-      "c": 302.85
-    },
     {
       "t": "2026-06-03",
       "o": 296.81,
@@ -903,130 +896,137 @@
     {
       "t": "2026-12-02",
       "o": 219.2,
-      "h": 226.25,
+      "h": 229.7,
       "l": 214.55,
-      "c": 223.26
+      "c": 225.79
+    },
+    {
+      "t": "2026-12-03",
+      "o": 231.74,
+      "h": 234.14,
+      "l": 224.21,
+      "c": 227.54
     }
   ],
   "thesis": {
     "bull": [
-      "SpaceX近期披露的4.3GW电力采购计划带动BE股价一周内大涨约43%，市场认为这验证了Bloom Energy燃料电池在AI数据中心和太空产业链侧配电场景中的议价能力和订单可见度",
-      "国会议员Pelosi在2026年7月分两笔新建仓买入BE股票并于8月披露，显示部分政治人物对AI驱动的电力基础设施主题持乐观态度，可能带来跟随资金关注",
-      "AI数据中心对电力的结构性需求持续外溢，推动市场重新评估分布式发电与燃料电池等「桥接」电力方案，Bloom Energy作为该赛道代表性标的受益于主题性资金轮动"
+      "AI数据中心对分布式、快速部署电力的需求激增，Bloom的SOFC燃料电池可绕开电网并网排队问题，公司近期因SpaceX等现场电力项目获得市场关注，订单可见度边际提升",
+      "公司股价年内累计上涨超过120%，反映市场对其在电网瓶颈主题下稀缺性的定价，国会议员Pelosi在2026年7月下旬新建BE多头仓位，显示部分资金在这一时点加大关注",
+      "若公司能将意向合作与在手订单顺利转化为长期合同和稳定交付，规模效应有望持续改善毛利率，支撑收入增长曲线维持高位"
     ],
     "bear": [
-      "股价距离此前高点仍回撤约53%，即便近期反弹45%，波动幅度巨大（市场讨论短期目标在150美元至300美元区间），显示估值分歧极大、交易层面投机性较强",
-      "燃料电池长期经济性与天然气价格、碳政策及补贴依赖性较高，一旦相关政策或大客户订单（如SpaceX合作细节）不及预期，此前涨幅存在快速回吐风险",
-      "同期半导体与AI硬件板块出现下修（如Marvell遭下调评级、英伟达相关新闻引发科技股承压），显示AI资本开支整体预期波动加大，可能间接影响下游电力需求测算的乐观假设"
+      "当前估值已隐含极高增长预期，一旦AI资本开支增速放缓或超大规模云厂商数据中心建设节奏低于预期，估值存在大幅重估风险，近期多篇报道显示市场对芯片与云厂商资本开支已有担忧情绪",
+      "客户与项目集中度较高，对少数大型数据中心客户及SpaceX等单一合作方依赖明显，任一大客户延迟、缩减或取消项目都可能带来收入波动",
+      "燃料电池行业历史上依赖税收抵免与补贴政策，政策不确定性叠加同业在同一数据中心能源赛道加速布局（如GE Vernova燃气轮机、Vertiv配电与散热方案），技术路线替代与竞争风险上升"
     ],
     "watch": [
-      "关注SpaceX 4.3GW电力采购协议的具体合同条款、分阶段交付时间表及是否有后续追加订单，这是决定本轮涨幅能否持续的核心催化剂",
-      "关注Pelosi等国会议员持仓披露后续是否有更多机构或政治人物跟进买入或卖出BE，作为市场情绪的辅助观察指标",
-      "关注核能（Oklo、NuScale）等竞品电力解决方案股价表现及政策/评级变化，判断资金是在AI电力主题内部轮动还是集中流入燃料电池细分赛道"
+      "后续季度在手订单与积压转化为收入的节奏，以及SpaceX等新签大单的落地进度与付款条款是否兑现预期",
+      "跟踪者公开披露的后续交易动向，观察是否有更多机构或政治人物申报层面的买入或卖出变化，以及这是否与公司基本面消息同步出现",
+      "同业比较标的如GE Vernova、Vertiv的股价与订单表现，判断资金是在追逐Bloom本身还是整个数据中心电力主题的板块轮动"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Bloom Energy是美国固体氧化物燃料电池（SOFC）技术供应商，主要为企业、数据中心及工业客户提供现场发电设备，近年来受益于AI驱动的数据中心电力需求增长，被市场归入「电力基础设施/AI配套」主题股"
+        "body": "Bloom Energy是一家总部位于美国的固体氧化物燃料电池技术公司，核心产品可提供分布式、不依赖电网并网排队的现场发电能力，近年还切入氢能电解槽业务，客户覆盖数据中心、工业设施与公用事业等领域"
       },
       {
-        "heading": "近期股价与新闻动态",
-        "body": "近期新闻显示BE股价一周内上涨约43%至45%，主要催化剂是市场传出SpaceX拟签署4.3GW级别的电力采购计划；同时也有报道指出股价仍较历史高点回撤53%，市场对后续走向存在150美元与300美元两种目标价分歧"
+        "heading": "业务驱动因素",
+        "body": "2026年以来，AI算力扩张带来的数据中心用电需求增速明显超过电网新增供给与并网审批速度，市场叙事逐渐转向电力才是新的瓶颈。近期新闻显示Bloom因SpaceX相关的现场电力需求获得关注，公司股价年内涨幅已超过120%，反映该主题性机会持续被资金追捧"
       },
       {
-        "heading": "跟踪者动向解读",
-        "body": "公开披露显示，美国国会议员Pelosi在2026年7月下旬两次新建仓买入BE股票，方向均为看多（long），于8月21日对外披露。此类国会交易披露具有滞后性，不构成择时依据，但可作为观察政治人物对该主题长期信心的参考信号"
+        "heading": "财务与估值",
+        "body": "公司历史上长期处于盈利能力爬坡阶段，当前市值隐含对收入增速与毛利率快速提升的乐观假设。市场内部对数据中心能源主题的最佳受益标的存在分歧，有评论认为相较于Bloom，资金更应关注Vertiv这类配套基础设施公司，说明Bloom当前估值相对同业并非毫无争议"
       },
       {
-        "heading": "行业与主题背景",
-        "body": "当前市场围绕AI算力扩张引发的电力缺口展开广泛讨论，相关标的包括核能概念股（Oklo、NuScale）及半导体/算力公司（英伟达、Marvell等），资金在这些主题之间存在轮动特征；同期半导体板块因英伟达相关新闻及中国市场审查消息出现承压，反映AI相关股票整体情绪波动较大"
+        "heading": "跟踪者与资金动向",
+        "body": "公开披露显示，Pelosi在2026年7月24日和7月28日分别新建了对BE的多头仓位，标记为新建仓且情绪倾向偏多，相关披露于8月21日公开。国会议员交易披露本身具有滞后性，仅反映某一时点的仓位变化，不构成对公司前景的独立验证，但可作为市场关注度上升的参考信号之一"
       },
       {
-        "heading": "多空分歧焦点",
-        "body": "多头逻辑集中于大型电力采购订单（如SpaceX传闻）带来的订单能见度与主题稀缺性；空头逻辑则聚焦于股价已出现剧烈波动（年内高点回撤超五成后又快速反弹），叠加AI资本开支预期本身存在不确定性，使得当前估值对未来订单兑现的容错空间较低"
+        "heading": "行业竞争格局",
+        "body": "在数据中心电力这一主题下，Bloom与GE Vernova的燃气轮机及电网设备、Vertiv的配电与散热方案等同台竞争资金与叙事空间。近期新闻提及GE Vernova因订单良好及SoftBank敞口担忧缓解而上涨，也有观点认为Vertiv是更被低估的相关受益标的，反映市场对燃料电池、燃气轮机与配套基础设施等不同技术路线的性价比判断存在分歧"
       },
       {
-        "heading": "风险提示",
-        "body": "需关注的风险包括：传闻中的大额采购协议未能如期落地或规模缩水、燃料电池行业补贴政策变化、天然气价格波动影响运营成本、以及整体AI相关资本开支预期若因宏观或监管因素下修，可能对当前主题性估值造成压制。以上内容仅为信息整理，不构成任何买卖建议"
+        "heading": "风险与催化剂展望",
+        "body": "短期潜在催化剂包括新订单公告、SpaceX等项目进展更新，以及超大规模云厂商资本开支指引的变化；主要风险则包括市场对AI资本开支增速放缓的担忧、燃料电池相关税收抵免等政策变动，以及在股价已大幅累计上涨后，任何不及预期的季度指引都可能引发剧烈回撤"
       }
     ],
     "comparables": [
       {
-        "ticker": "OKLO",
-        "name": "Oklo Inc",
-        "note": "小型模块化核反应堆概念股，同属AI数据中心电力需求主题，近期在评级下调背景下仍上涨，可与BE对比资金主题轮动情况"
+        "ticker": "GEV",
+        "name": "GE Vernova",
+        "note": "电网设备与燃气轮机提供商，受益于同一数据中心电力扩张主题，近期因订单良好及SoftBank敞口担忧缓解而上涨"
       },
       {
-        "ticker": "SMR",
-        "name": "NuScale Power",
-        "note": "模块化核能解决方案提供商，与Oklo同为核能侧电力主题代表，近期股价表现与BE存在主题联动"
+        "ticker": "VRT",
+        "name": "Vertiv",
+        "note": "数据中心配电与散热解决方案提供商，部分市场评论认为其是被低估的数据中心能源主题受益标的"
       },
       {
-        "ticker": "MRVL",
-        "name": "Marvell Technology",
-        "note": "AI数据中心算力芯片供应商，近期因业绩指引及评级下调股价承压，可作为AI资本开支预期变化的对照指标"
+        "ticker": "PLUG",
+        "name": "Plug Power",
+        "note": "氢能与燃料电池同业公司，可用于观察氢能板块整体估值与情绪的高波动分化"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-02T16:39:19.556974Z"
+    "generatedAt": "2026-12-03T20:57:40.269139Z"
   },
   "news": [
     {
-      "id": "BE-144299717",
-      "title": "Quanta Jumped 9%. Who Wins From The Permitting Bill?",
+      "id": "BE-144332817",
+      "title": "On-Site Power Demand Rises as Bloom Wins SpaceX Deal",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=499eafd96936c011b1c0663c434a7aac0054b528e0dcc2819df90a3c4b042515",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=b89acd6d25f14f049e2695182b7c13328bf0f5115635ae5ac85c87e72f0d3cfd",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144299943",
-      "title": "Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?",
+      "id": "BE-144332444",
+      "title": "Elon Musk's Starbase power plan takes a twist as one stock soars",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=ba2f0393fb6e0e45b62df91e399d678323e2e02de8413426a5bdcc54dcf41c58",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=b59ba480195a1de94b164b32a9bd924cd2f6c65e32e9c84fdff463c9c15465fa",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144299700",
-      "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good?",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=31c96382ffbf72ab4bf5154849a7cfe7b7aeccbb5813c9c34b743e09e8053996",
+      "id": "BE-144329254",
+      "title": "Hydrogen Stocks’ High-Beta Rally Exposes a Quality Divide",
+      "source": "ChartMill",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=15c5580ab931b9224f9f182a0452259c6b7b52c72b71011f5283002b4b5e8761",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144299938",
-      "title": "Is Bloom Energy Stock Still A Buy Today?",
+      "id": "BE-144329907",
+      "title": "While Everyone’s Talking About Bloom Energy, Smart Money Is Watching Vertiv",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=8418c2a5ea943fbf62f0c6d0037206f41e89c7226944476e93c5897b060e0997",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=b7d51df65cfc8f83103de07c8278a37c9454689e9a564e8bc08e726933d2ab24",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144299939",
-      "title": "Bloom Energy Is Down 53% From Its High. Here’s What It Takes to Get Back to the Peak.",
+      "id": "BE-144329908",
+      "title": "Bloom Energy Is Up Over 120% This Year. Can It Keep Running?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=dd3fcb66a2e75b3ec169b78b7a18f7723503cd96e4d7657bd711263e66891e51",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=7fc5c05f63154a4b2e017a3e1dd525b5e06c53b9db21d346ae422de8fa7967a3",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144299705",
-      "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?",
+      "id": "BE-144331517",
+      "title": "GE Vernova Soars 15% in a Week as Morgan Stanley Says “the Next Leg of the Bull Market Is Beginning”",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=d39b3d5abc4e12d071830e7e6e6eaa28188cabfd5fb69cde6fd3062e67ef2435",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=ff6b8b68f33e48425197d5d3a15efd0d575bce8931211ec7c07ee895b62f85d6",
       "tags": [
         "BE"
       ]

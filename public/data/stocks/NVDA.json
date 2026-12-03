@@ -3,21 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 151.27,
-  "change5dPct": -2.6,
-  "changeYtdPct": -32.1,
-  "marketCap": "$3.78T",
+  "price": 150.44,
+  "change5dPct": 0.8,
+  "changeYtdPct": -29.9,
+  "marketCap": "$3.65T",
   "pe": 16.2,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-02",
-      "o": 227.18,
-      "h": 232.28,
-      "l": 221.35,
-      "c": 222.82
-    },
     {
       "t": "2026-06-03",
       "o": 221.72,
@@ -902,141 +895,161 @@
     },
     {
       "t": "2026-12-02",
-      "o": 153.07,
-      "h": 153.27,
+      "o": 153.1,
+      "h": 153.43,
       "l": 149.22,
-      "c": 151.27
+      "c": 151.72
+    },
+    {
+      "t": "2026-12-03",
+      "o": 146.12,
+      "h": 152.33,
+      "l": 146.1,
+      "c": 150.43
     }
   ],
   "thesis": {
     "bull": [
-      "英伟达在数据中心AI芯片市场仍占据主导地位，近期密集官宣多元化布局：与CBRS的多年期合作、与SpaceX的轨道计算平台项目，以及对Aigen、Agility、Boston Dynamics、Rovex、Skild AI等「物理AI」机器人公司的投资或合作，显示其在训练推理芯片之外持续寻找新增长曲线",
-      "国会众议院前议长佩洛西本人及家庭账户在2025年底至2026年初多次新建NVDA多头仓位（2025-12-20、2025-12-30、2026-01-16新建），显示具备信息优势的政治人物整体仍维持对该股的长期多头配置",
-      "Cerebras因与英伟达达成合作消息股价单日上涨约17%，侧面反映市场仍将「与英伟达绑定」视为利好信号，行业生态对英伟达技术路线的依赖度依旧很高"
+      {
+        "point": "黄仁勋在国会听证会后持续推进物理AI与机器人布局，携手Boston Dynamics、Skild AI、Agility、Rovex等公司拓展算力之外的应用场景，打开新的增长曲线"
+      },
+      {
+        "point": "与SpaceX联合推出轨道计算平台，叠加与CBRS的多年期合作，显示英伟达正在把算力版图延伸到太空与电力基础设施等新领域"
+      },
+      {
+        "point": "半导体板块在2026年12月迎来自1997年以来最强开局，SMH等芯片ETF表现强劲，显示市场对AI算力长期需求的乐观情绪并未明显动摇"
+      }
     ],
     "bear": [
-      "CEO黄仁勋在国会的「马拉松式」听证交流被媒体视为导火索，其中关于中国市场或技术管控的表态被解读为潜在风险信号，当天英伟达股价下跌并带动纳斯达克及AMD、英特尔、博通、美光等半导体股集体走弱",
-      "有关英伟达对华业务的「China Probe」调查头条持续发酵，叠加Semafor报道英伟达可能对董事会进行「大幅调整」，公司治理与地缘政治合规层面的不确定性上升",
-      "特斯拉被报道在讨论若SpaceX相关AI芯片合作推进不顺，将转由英特尔代工其AI芯片，显示即便是英伟达生态内的重要客户也在评估「去英伟达化」的备选方案，长期大客户集中度与议价权存在边际松动迹象"
+      {
+        "point": "黄仁勋在国会听证会上被参议员沃伦等人质疑坦诚度与安全把控，相关报道称公司在安全问题上态度「cavalier」，监管与声誉风险上升"
+      },
+      {
+        "point": "媒体披露英伟达收到传票调查，消息公布后股价单日下跌约3%，显示市场对合规与法律风险的敏感度正在提升"
+      },
+      {
+        "point": "有报道称英伟达正考虑对董事会进行大规模改组，治理层面的不确定性叠加管理层更替传闻，可能在短期内影响机构投资者信心"
+      }
     ],
     "watch": [
-      "关注黄仁勋国会证词的完整文本及后续监管层表态，判断是否会演变为出口管制或对华销售政策的实质性收紧",
-      "跟踪英伟达董事会改组的具体进展（据Semafor报道处于酝酿阶段），治理层变动可能影响公司战略连续性与市场信心",
-      "关注AMD、博通、Marvell等竞争对手及CoWoS/光学互连（co-packaged optics）等供应链环节的动态，Marvell近期因Q4展望及评级下调走弱，需观察这是否反映AI资本开支增速放缓的更广泛信号，以及美联储利率路径变化对AI重资产板块估值的影响"
+      {
+        "point": "国会听证会的后续进展，包括是否引发新的立法或出口管制行动，以及这对英伟达对华业务和整体收入结构的潜在影响"
+      },
+      {
+        "point": "英伟达与Marvell、Lumentum、博通、AMD等公司在AI网络与光学互联领域的竞合变化，SMH与SOXX等指数的相对走势可作为行业情绪的参考"
+      },
+      {
+        "point": "佩洛西等政治人物此前多次新建及减持英伟达仓位，后续披露文件中是否出现进一步减持或加仓信号，值得持续跟踪"
+      }
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "英伟达是全球领先的GPU与AI加速计算芯片供应商，核心业务涵盖数据中心训练推理芯片、网络互连产品及软件生态（CUDA）。近期公司战略已从单纯芯片销售扩展至「物理AI」与机器人、太空计算等新兴场景，并通过与下游企业的资本或商业合作巩固生态位置，CEO黄仁勋在资本市场和政策层面的影响力持续受到关注"
+        "body": "英伟达（NVIDIA Corporation，NVDA）是全球领先的图形处理器与AI加速计算公司，核心业务覆盖数据中心GPU、网络互联芯片以及面向机器人与物理AI的计算平台。公司在生成式AI浪潮中占据算力基础设施的核心位置，客户涵盖各大云服务商与企业级用户，近期业务重心正从传统数据中心训练算力向物理AI、机器人及太空计算等新场景延伸。"
       },
       {
-        "heading": "跟踪者动向解读",
-        "body": "公开披露显示，佩洛西相关账户在2025年12月至2026年1月期间对NVDA呈现「新建多头为主、伴随部分减持」的滚动操作模式，2025年同期也出现过类似的年末减持、年初新建的节奏，这种模式更可能反映税务规划或仓位再平衡，而非单一方向的强烈择时信号。社交媒体层面的讨论热点集中在黄仁勋国会听证、公司密集的商业合作公告以及潜在董事会改组，情绪总体偏「观察」而非明确多空"
+        "heading": "近期业务动态",
+        "body": "公司近期密集发布合作消息，包括与CBRS达成多年期合作、与SpaceX联合推出轨道计算平台，并点名Aigen、Agility、Boston Dynamics、Rovex与Skild AI等机器人公司作为其物理AI布局的合作伙伴。与此同时，Rockwell Automation也宣布基于英伟达技术展示了面向工业自动化的安全离线智能体AI方案，显示英伟达的生态布局正在从云端训练向边缘与实体产业渗透。"
       },
       {
-        "heading": "近期催化剂与新闻梳理",
-        "body": "2026年12月1日，黄仁勋在国会的证词及随后被报道的「意外言论」成为当日科技股走弱的导火索之一，标题显示纳斯达克下跌、AI板块承压。同日公司还官宣了与CBRS的多年期合作、与SpaceX的轨道计算平台项目，以及物理AI领域的多家合作伙伴，信息量大且方向不完全一致，市场消化需要时间。此外英特尔因英伟达对华调查相关头条下跌约5%，显示行业联动效应明显"
+        "heading": "政策与监管环境",
+        "body": "黄仁勋近期出席国会听证会并发表开场陈词，但随后遭到参议员沃伦等人的连续追问，质疑其在安全问题上的坦诚度，相关报道称公司态度「cavalier」。市场消息还显示英伟达收到传票调查，叠加社交媒体上关于地缘政治与出口政策的讨论（包括黄仁勋关于美国对外提供AI生态系统的论述），反映监管层面的不确定性正在上升，也成为近期股价承压的直接诱因之一。"
       },
       {
-        "heading": "多头逻辑",
-        "body": "英伟达在AI算力基础设施中的生态壁垒（CUDA软件栈、网络互连、规模化供应链）短期内难以被颠覆，公司通过向机器人、太空计算等新场景延伸，试图打开数据中心之外的第二增长曲线。与Cerebras等潜在竞争对手的合作而非单纯对抗，也显示其在生态位上具备一定主导性和灵活性，长期资金（如部分国会议员账户）仍保持多头敞口"
+        "heading": "市场与资金面动态",
+        "body": "跟踪记录显示，佩洛西在过去一年多次新建英伟达多头仓位，同时也伴随阶段性减持，交易节奏呈现「建仓—获利了结—再建仓」的反复特征，说明即便是长期看多的参与者也在动态调整仓位。另一方面，受传票消息影响，英伟达股价一度下跌约3%，但半导体板块整体在2026年12月初录得自1997年以来最强开局，SMH等行业ETF表现强于个股，显示资金面对板块的信心仍强于对单一公司事件的担忧。"
       },
       {
-        "heading": "空头与风险逻辑",
-        "body": "黄仁勋国会证词相关的不确定言论、持续发酵的对华业务调查，叠加董事会可能改组的治理层变数，构成短期内叠加的多重风险事件，可能放大股价波动。同时特斯拉考虑英特尔作为AI芯片备选供应商、Marvell等竞争对手在光学互连等技术路线上的进展，提示英伟达并非没有潜在替代路径的竞争压力，而美联储利率及AI资本开支增速的宏观变量也可能压制板块整体估值倍数"
+        "heading": "竞争格局",
+        "body": "在AI基础设施领域，Marvell与Lumentum围绕光学互联展开整合（包括全股票并购），叠加STMicroelectronics收购光子学初创公司、Coherent与Applied Optoelectronics股价同步走强，显示光学网络环节正成为新的竞争焦点，可能部分替代或补充英伟达在互联环节的份额。与此同时，有分析指出AMD等竞争对手的表现需要结合整体芯片板块走势观察，而台积电作为晶圂代工核心供应商，其产能与定价也直接影响英伟达的成本结构与交付节奏。"
       },
       {
-        "heading": "估值与同业比较参考",
-        "body": "相较于AMD、英特尔、博通、Marvell等传统半导体竞争对手，以及Cerebras等新兴AI芯片厂商，英伟达的估值溢价主要建立在其生态与份额领先之上。近期新闻显示博通、Marvell、英特尔、美光等同业股价对英伟达相关头条呈现高度联动，说明市场仍将英伟达视为AI硬件板块的风向标，其治理、地缘政治及大客户动向的边际变化值得持续跟踪比较"
+        "heading": "风险与分歧总结",
+        "body": "市场对英伟达的分歧主要集中在两条线：一是其技术与商业生态是否能持续从数据中心训练算力扩展到物理AI、机器人及太空计算等新场景，从而维持高增长预期；二是国会听证、传票调查及潜在董事会改组等治理与监管事件，是否会从情绪性扰动演变为对公司治理与对华业务的实质性制约。短期股价对监管新闻的敏感度明显高于对合作消息的反应，表明市场情绪目前更偏向观望。"
       }
     ],
     "comparables": [
       {
         "ticker": "AMD",
-        "name": "超威半导体",
-        "note": "数据中心GPU及CPU领域的主要竞争对手，股价对英伟达相关消息高度联动"
-      },
-      {
-        "ticker": "INTC",
-        "name": "英特尔",
-        "note": "近期因英伟达对华调查头条下跌，同时被曝有望承接特斯拉的AI芯片代工需求"
+        "name": "Advanced Micro Devices",
+        "note": "数据中心GPU与AI加速芯片的主要竞争对手，股价表现常被用作衡量英伟达相对强弱的参照"
       },
       {
         "ticker": "AVGO",
-        "name": "博通",
-        "note": "AI定制芯片（ASIC）与网络互连领域竞争者，近期随AI板块波动走弱"
+        "name": "Broadcom",
+        "note": "在AI网络芯片与定制ASIC领域与英伟达存在竞合关系，是云厂商自研芯片浪潮中的受益者"
       },
       {
         "ticker": "MRVL",
-        "name": "Marvell",
-        "note": "光学互连与数据中心互连芯片厂商，近期因Q4展望不及预期及评级下调承压，反映行业对AI资本开支节奏的担忧"
+        "name": "Marvell Technology",
+        "note": "近期通过并购Lumentum强化光学互联能力，与英伟达在AI基础设施网络环节既合作又竞争"
       },
       {
-        "ticker": "CBRS",
-        "name": "Cerebras",
-        "note": "AI芯片新兴厂商，因与英伟达达成合作消息股价大涨，显示与英伟达绑定仍被市场视为正面信号"
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor",
+        "note": "英伟达最核心的晶圆代工供应商，其先进制程产能与良率直接影响英伟达产品交付"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-02T16:38:04.484268Z"
+    "generatedAt": "2026-12-03T20:56:01.360851Z"
   },
   "news": [
     {
-      "id": "NVDA-144299466",
-      "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
+      "id": "NVDA-144332747",
+      "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=baf982175245c346a26fe8dc1930a0c67065e925bf82510327c26a6458bc24f3",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=2d658db0b9fd28a6d6b805946f90aa571051897ddfb59d59d86c094829a0272f",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144299467",
-      "title": "What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning",
+      "id": "NVDA-144332748",
+      "title": "Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=c695a2ac283113d0d012f137d98b189ba27224b2125383d07f902d0436f16274",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=4459f4d9e08c78259a34cb899d4b34e90408457a43cb19cdc4e6080435bbb723",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144299468",
-      "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
+      "id": "NVDA-144332749",
+      "title": "Huang Says He Has No Idea Whether Trump Benefits Financially from His Return",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=f11dad0329dc8d0c023110b4130e44848bad9be39b9612cdc2cb2b622af02fc4",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=4b12e0c9706b7a586c573203decbd59c89139cb17cf56667e2902ef1a353d84f",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144299480",
-      "title": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price",
+      "id": "NVDA-144332750",
+      "title": "Watch: Sen. Warren Questions Huang’s Candor in Fiery Exchange",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=8312c74ade407d30d4deb0d64c9408930b743c18de3269bab5bd1f699f8927d2",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=bdae566c9a1eceacfe33379800b36eac6c2d80f72dbb3b31c795fd7739a7dab4",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144299469",
-      "title": "Nvidia Falls After CEO's Marathon Interview With Lawmakers",
+      "id": "NVDA-144332756",
+      "title": "1 Glaring Reason to Own SpaceX Stock in 2027",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=49ac0ee3dd2271cef528eda2dad1bfb969828a5cbefbda849ce3e3965259d0fa",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=da49ea033747629f1def4eab199b23f623a3dbc19ef7202fe99c11e8e74bcf87",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144299470",
-      "title": "CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock",
+      "id": "NVDA-144332746",
+      "title": "Why Jensen Huang's 2 main defenses don't really add up",
       "source": "Yahoo",
-      "publishedAt": "2026-12-02",
-      "url": "https://finnhub.io/api/news?id=66cfecce737e78726f2f0b179353397b2c5a2da07f235f61d912efd5c7d51e6c",
+      "publishedAt": "2026-12-03",
+      "url": "https://finnhub.io/api/news?id=a967fe82cc88884de0e0f384d74aebf658e983dedc01eef7ab93ebf8827a2d4e",
       "tags": [
         "NVDA"
       ]
