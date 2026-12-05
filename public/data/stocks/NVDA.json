@@ -3,21 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 150.57,
-  "change5dPct": 0.9,
-  "changeYtdPct": -31.1,
-  "marketCap": "$3.63T",
-  "pe": 16.2,
+  "price": 138.81,
+  "change5dPct": -7.8,
+  "changeYtdPct": -32.3,
+  "marketCap": "$3.35T",
+  "pe": 16.0,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-04",
-      "o": 213.91,
-      "h": 221.6,
-      "l": 210.97,
-      "c": 218.66
-    },
     {
       "t": "2026-06-05",
       "o": 214.53,
@@ -899,127 +892,139 @@
       "h": 152.33,
       "l": 146.1,
       "c": 150.57
+    },
+    {
+      "t": "2026-12-04",
+      "o": 140.05,
+      "h": 141.18,
+      "l": 136.51,
+      "c": 138.81
     }
   ],
   "thesis": {
     "bull": [
-      "公司基本面持续强劲：数据中心与AI算力需求旺盛，英伟达与SpaceX的轨道计算平台合作、与CBRS的多年期协作，以及在物理AI领域点名Aigen、Agility、Boston Dynamics、Rovex、Skild AI等生态布局，显示其在AI基础设施之外持续拓展新增长曲线",
-      "黄仁勋在国会听证会上的表态被部分市场观察者解读为对公司有利：其关于美国应主导全球AI技术栈、而非让中国主导的论述，若获得政策层面认可，可能有助于缓解出口管制带来的不确定性，并巩固英伟达在全球供应链中的核心地位",
-      "部分国会议员及其家属（如佩洛西）在近期披露的交易记录中持续买入或新建NVDA仓位，反映部分政治圈内人士对公司长期前景仍持乐观态度，可作为情绪面的参考信号之一"
+      "国会议员佩洛西在2025年底至2026年初多次新增NVDA多头仓位，显示部分知情投资者仍看好公司中长期前景",
+      "黄仁勋在国会听证中强调美国在全球AI基础设施建设中的战略地位，若其论述被政策制定者采纳，有望巩固NVDA在出口管制环境下的市场份额",
+      "高盛在股价下跌逾7%后仍维持正面评价，说明部分华尔街机构认为基本面并未恶化，调整更多是情绪与事件驱动"
     ],
     "bear": [
-      "OpenAI的收入进展被媒体报道未达内部目标，引发市场对AI支出可持续性及泡沫化的担忧，Nasdaq及AI相关股票普遍承压，NVDA作为AI算力核心受益股，估值对下游大客户资本开支预期的变化高度敏感",
-      "黄仁勋近期在参议院接受质询，涉及对华出口限制、先进芯片流向等敏感议题，监管与地缘政治不确定性可能持续压制股价表现，市场在听证会前出现NVDA股价下跌的情况即为直接反映",
-      "部分跟踪者的交易记录显示存在减持或退出动作（如2025年底及2025年12月的trim/exit记录），说明即便是长期看多的投资者也在分批锁定利润或控制仓位集中度，提示短期波动风险不可忽视"
+      "公司因调查黄仁勋个人事务而推迟SEC季度报告，并在新文件中指责自身管理层，治理层面的不确定性可能影响投资者信心与合规风险",
+      "OpenAI等下游客户增长预期被市场质疑，引发AI板块整体下挫，NVDA作为算力核心供应商对下游资本支出放缓高度敏感",
+      "佩洛西的交易记录中亦包含减持记录，叠加Marvell、博通等竞争对手财报显示数据中心业务增长但股价下跌，反映市场对AI硬件估值已出现分歧与获利回吐压力"
     ],
     "watch": [
-      "关注12月初美股就业数据（非农及其他劳动力市场指标）公布后，美联储政策路径预期变化对成长股估值的传导效应，这将直接影响NVDA等高估值AI股票的折现率敏感度",
-      "持续跟踪OpenAI等大型AI客户的实际资本开支与收入进展，若后续财报或行业数据显示AI支出放缓或ROI不及预期，可能进一步放大对英伟达订单可见度的质疑",
-      "关注黄仁勋国会听证会后续的政策动向，包括对华芯片出口规则是否调整、是否影响Dell等数据中心合作伙伴的采购节奏，以及竞争对手（如AMD、Marvell、博通）在AI芯片份额上的变化"
+      "Huang婚外事务调查的后续进展及SEC延迟申报文件的最终内容，可能影响公司治理评级与管理层稳定性预期",
+      "地缘政治与出口管制动态，包括黄仁勋在国会的证词及其关于美国对华AI芯片政策立场的表态，将持续影响NVDA海外收入预期",
+      "供应链动态，包括Coherent等激光元件供应商产能争夺信息，以及TSMC美国产能扩张进度，均可能影响NVDA未来产品交付节奏"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "英伟达是全球领先的图形处理器与AI加速计算芯片设计公司，业务已从传统游戏GPU扩展至数据中心、AI训练与推理芯片、自动驾驶及机器人物理AI等多个领域。近期公司宣布与SpaceX合作轨道计算平台、与CBRS达成多年期协作，并点名多家机器人公司作为物理AI生态伙伴，显示其正在从单一AI芯片供应商向更广泛的AI基础设施平台转型"
+        "body": "NVIDIA是全球领先的GPU与AI加速计算芯片设计公司，产品广泛应用于数据中心、游戏、专业可视化与自动驾驶等领域。公司凭借CUDA生态与数据中心GPU在AI训练与推理市场占据主导地位，近年收入与利润高度依赖超大规模云服务商与AI公司的资本支出。"
       },
       {
-        "heading": "业务与行业动态",
-        "body": "近期新闻显示半导体与AI板块整体波动加大，OpenAI收入报告被指未达内部预期，引发市场对AI投资回报周期的重新审视，带动英伟达、Marvell、博通等AI相关股票联动下跌。同时，应用材料公司对2027年芯片设备市场给出乐观预测，显示上游设备需求端仍具支撑，行业内部对AI周期强弱的判断出现分歧"
+        "heading": "近期动态",
+        "body": "近期最受关注的事件是公司因对黄仁勋个人事务展开内部调查而推迟SEC季度报告的提交，随后在新提交的文件中出现管理层被公司自身点名的情况，引发市场对治理透明度的担忧。与此同时，黄仁勋出席国会听证并就AI产业政策与地缘政治问题发表公开证词，成为市场关注焦点之一。"
       },
       {
-        "heading": "监管与地缘政治",
-        "body": "黄仁勋近期两次公开露面引发市场高度关注：一次是在国会就AI与国家安全议题作开场陈述，另一次是接受参议员质询，核心议题围绕对华芯片出口政策。黄仁勋提出的逻辑类比美国对中国稀土的依赖，主张让全球生态系统建立在美国技术栈之上更具战略优势，这一论述在政策制定者中的接受程度将直接影响未来出口管制的走向"
+        "heading": "行业与竞争环境",
+        "body": "AI硬件板块近期因OpenAI等下游客户的增长预期受到质疑而整体承压，纳斯达克相关AI概念股普跌。同行方面，博通、Marvell等公司财报显示数据中心业务仍在高速增长，但股价仍出现下跌，说明市场对高估值AI硬件板块的容忍度正在收窄。供应链层面，关于Coherent等激光元件产能被争夺的报道显示NVDA生态体系内上游供应仍存在瓶颈与博弈。"
       },
       {
         "heading": "跟踪者动向解读",
-        "body": "公开披露记录显示，部分国会议员（如佩洛西）在2025年底至2026年初多次新建NVDA多头仓位，但同期也存在减持记录，呈现买入与获利了结交替的模式，并非单向看多。社交平台上的评论者更多聚焦于黄仁勋的国会表态、以及英伟达通过参股Coherent间接影响EML/UHP激光器供应链的话题，反映市场对英伟达在上游关键组件上的话语权存在持续讨论"
+        "body": "公开披露显示，国会议员佩洛西在2025年末至2026年初的交易记录中既有新增多头仓位，也有减持操作，呈现多空交织而非单向押注的特征。社交媒体与公开证词方面的关注点集中在黄仁勋就地缘政治与AI产业政策的表态，以及围绕激光元件供应链的讨论，这些更偏向事件观察而非明确的方向性信号。"
       },
       {
-        "heading": "估值与情绪面",
-        "body": "近期有分析文章提出英伟达是否仍是「造富股」的疑问，同时巴菲特此前关于市场高估值的警告被重新提及，显示部分市场参与者对当前AI龙头股估值的可持续性持谨慎态度。与此同时，半导体ETF及AI芯片板块仍被部分媒体列为2026年底前值得关注的配置方向，显示多空观点并存、分歧明显"
+        "heading": "多空分歧焦点",
+        "body": "市场分歧主要集中在两方面：一是公司治理层面，SEC申报延迟与管理层互相指责事件对长期信任的影响程度尚不明确；二是下游需求层面，部分机构（如高盛）仍看好基本面，而OpenAI等客户增长预期的波动则引发对整体AI资本支出可持续性的担忧。此外，地缘政治与出口管制政策的演变也是影响海外收入预期的重要不确定因素。"
       },
       {
-        "heading": "可比公司与竞争格局",
-        "body": "在AI芯片及相关产业链中，博通、Marvell、AMD、Credo Technology等公司常被作为英伟达的对比标的，用以观察AI基础设施支出的扩散效应及竞争格局变化。此外，Dell等数据中心硬件集成商也被认为可能从英伟达出口规则调整中间接受益，显示AI产业链上下游联动紧密，英伟达的政策与需求变化会外溢至整个生态"
+        "heading": "后续关注点",
+        "body": "投资者可关注三类信号：一是公司治理调查的后续结论及其对管理层稳定性的影响；二是下游云服务商与AI公司资本支出指引的变化，尤其是财报季中的需求信号；三是美国对华出口管制政策及国会听证后续政策走向，这些都可能对NVDA估值与收入结构产生持续影响。"
       }
     ],
     "comparables": [
       {
-        "ticker": "AMD",
-        "name": "Advanced Micro Devices",
-        "note": "AI加速芯片主要竞争对手，市场常以其份额变化衡量英伟达的竞争压力"
-      },
-      {
         "ticker": "AVGO",
-        "name": "Broadcom",
-        "note": "定制AI芯片与网络互联方案提供商，近期财报前市场预期其AI增长被低估"
+        "name": "Broadcom Inc",
+        "note": "被部分报道视为规避NVDA治理与估值波动风险的AI硬件替代标的"
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "note": "数据中心互联与定制芯片厂商，股价与英伟达等AI芯片股联动性较高"
+        "note": "数据中心收入高速增长但股价同样承压，反映AI硬件板块整体估值分歧"
+      },
+      {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing",
+        "note": "NVDA核心代工伙伴，其美国产能扩张与地缘政治政策密切相关"
+      },
+      {
+        "ticker": "COHR",
+        "name": "Coherent Corp",
+        "note": "NVDA在光学与激光元件领域有相关股权与供应链关联，产能争夺影响上游供给"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-04T10:34:13.538352Z"
+    "generatedAt": "2026-12-05T02:49:41.946621Z"
   },
   "news": [
     {
-      "id": "NVDA-144354196",
-      "title": "Jensen Huang’s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+      "id": "NVDA-144369976",
+      "title": "Nvidia delays quarterly report over Huang’s affair",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=fe207bb6c965c75650a84037db5ec3c7db6ef1ce00ee606f842c74d873522271",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=dafcfc045137d73bc3e110eb67c1afc1462f24ee31897e5a2f3703a52656406a",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144354201",
-      "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+      "id": "NVDA-144369886",
+      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=86ce2cade39aaea712e5bb80f604e9605efffaa48ff7c7d8eab07aa8a12059d1",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=ba6f4af217d9bb919da870490f140ab4ef74a22e7c8f1585e489b6bd07e48c46",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144354178",
-      "title": "Warren Buffett's $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+      "id": "NVDA-144369978",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=13d7fbb85d07f143baff819567e5056c372b5eeaafb64823dc12a42ae7859f35",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=aa8f6a552be031bfbaa26ada48304326002be81a05d74c85203e55152f46cd1a",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144354198",
-      "title": "Is Nvidia Still a Millionaire-Maker Stock?",
+      "id": "NVDA-144369984",
+      "title": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=1beecfc8389eac147c314141aed38f45917928bb6a3e2a306bb2dddd754a56ea",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=789a9e0bae2194834a0d4d564d8026106a9b65efb1b511d123f0cfe551c5b735",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144354206",
-      "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
+      "id": "NVDA-144368880",
+      "title": "Is a Japan-Style Downturn Possible in the U.S.?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=e51bce26b271c500437682ecda4e3c51c761d07fac8d6cffe057516d7a7e0d79",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=2af4926adbbd187d0aee74566864f754aecb803cac60bd88eb3996ccc11e40b5",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144353491",
-      "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+      "id": "NVDA-144368879",
+      "title": "Review & Preview: Endless Volatility",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=cbeb83170c1677aa841308221f82998f8c67bfecd5cd8bf2f537156005fc0f67",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=7fa8c08b3d209408434412b45f7f66e15a8fb43cac0e0759f944798092999aff",
       "tags": [
         "NVDA"
       ]

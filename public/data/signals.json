@@ -365,6 +365,18 @@
   {
     "personId": "trump",
     "type": "social",
+    "asOf": "2026-12-04",
+    "sentiment": "watch",
+    "excerpt": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 ",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117729446464084522",
+    "ticker": "TSM",
+    "topics": [
+      "AI/芯片"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
     "asOf": "2026-12-03",
     "sentiment": "watch",
     "excerpt": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled t",
@@ -445,28 +457,70 @@
     ]
   },
   {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-11-26",
-    "sentiment": "watch",
-    "excerpt": "“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and nearly DOUBLING Q2’s 2.2% growth! The Trump Economy is ROARING, and the mainstream media can’t hide it anymore!” View image",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117682778730108467",
-    "ticker": "",
-    "topics": [
-      "经济数据"
-    ]
-  },
-  {
-    "personId": "musk",
+    "personId": "serenity",
     "type": "social",
     "asOf": "2026-12-04",
     "sentiment": "watch",
-    "excerpt": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB",
-    "postUrl": "https://x.com/elonmusk/status/2128796425622552680",
+    "excerpt": "Holy... I never thought we'd see $45K $BTC and $1.4K Ethereum again.\n\nTreasury companies like $MSTR are hurting even more\n\nWhat's the sentiment in chat around the ongoing crypto crash? https://t.co/Zyfgi0aHRg",
+    "postUrl": "https://x.com/aleabitoreddit/status/2128990047374565635",
+    "ticker": "BTC",
+    "topics": [
+      "加密"
+    ]
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-04",
+    "sentiment": "watch",
+    "excerpt": "Holy... I never thought we'd see $45K $BTC and $1.4K Ethereum again.\n\nTreasury companies like $MSTR are hurting even more\n\nWhat's the sentiment in chat around the ongoing crypto crash? https://t.co/Zyfgi0aHRg",
+    "postUrl": "https://x.com/aleabitoreddit/status/2128990047374565635",
+    "ticker": "MSTR",
+    "topics": [
+      "加密"
+    ]
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-04",
+    "sentiment": "watch",
+    "excerpt": "Woah, Shkreli claimed OpenAI shared P=BQP with US intelligence.\n\nHe’s also reporting:\n\n- P-256 CURVE has a practical break \n- ECDLP broken\n- Practical path to breaking elliptic curves is coming.\n\nBitcoin apparently didn’t like this news tod",
+    "postUrl": "https://x.com/aleabitoreddit/status/2128974579301589335",
     "ticker": "",
     "topics": [
       "加密"
     ]
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-04",
+    "sentiment": "watch",
+    "excerpt": "Just as I mentioned Cambridge (Chinese optical module maker) buying up merchant CW laser capacity... \n\nCIG also announced an expanded agreement with Casela today, a Chinese private laser supplier (who buys from $AXTI)\n\nfor laser supply proc",
+    "postUrl": "https://x.com/aleabitoreddit/status/2128829756334621065",
+    "ticker": "AXTI",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-04",
+    "sentiment": "watch",
+    "excerpt": "Just as I mentioned Cambridge (Chinese optical module maker) buying up merchant CW laser capacity... \n\nCIG also announced an expanded agreement with Casela today, a Chinese private laser supplier (who buys from $AXTI)\n\nfor laser supply proc",
+    "postUrl": "https://x.com/aleabitoreddit/status/2128829756334621065",
+    "ticker": "COHR",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-04",
+    "sentiment": "watch",
+    "excerpt": "Just as I mentioned Cambridge (Chinese optical module maker) buying up merchant CW laser capacity... \n\nCIG also announced an expanded agreement with Casela today, a Chinese private laser supplier (who buys from $AXTI)\n\nfor laser supply proc",
+    "postUrl": "https://x.com/aleabitoreddit/status/2128829756334621065",
+    "ticker": "LITE",
+    "topics": []
   },
   {
     "personId": "serenity",
@@ -686,96 +740,6 @@
     "excerpt": "$NVDA CEO Jensen Huang’s opening statement to congress today. https://t.co/RJRHBJyMsq",
     "postUrl": "https://x.com/aleabitoreddit/status/2127769183853355407",
     "ticker": "NVDA",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-01",
-    "sentiment": "watch",
-    "excerpt": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex and Skild AI for their Physical AI push ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127766265729294597",
-    "ticker": "NVDA",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-01",
-    "sentiment": "watch",
-    "excerpt": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex and Skild AI for their Physical AI push ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127766265729294597",
-    "ticker": "AMKR",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-01",
-    "sentiment": "watch",
-    "excerpt": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex and Skild AI for their Physical AI push ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127766265729294597",
-    "ticker": "CBRS",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-01",
-    "sentiment": "watch",
-    "excerpt": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex and Skild AI for their Physical AI push ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127766265729294597",
-    "ticker": "GLW",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-01",
-    "sentiment": "watch",
-    "excerpt": "$AEHR announces its very first order from OpenLight photonics.\n\n“The collaboration creates an opportunity to support broader adoption… across the expanding silicon photonics ecosystem.”\n\nOpenLight is a v cool company https://t.co/E06nWL62i7",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127760204393853424",
-    "ticker": "AEHR",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-11-30",
-    "sentiment": "watch",
-    "excerpt": "I’m so bullish on AI omg\n\n- “ $ANT to announce it has cracked advanced data protection encryption”\n\n- The Guardian understands Anthropic discovered a way to break a powerful form of encryption designed to be secure against future quantum co",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127526217817727056",
-    "ticker": "ANT",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-11-30",
-    "sentiment": "watch",
-    "excerpt": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggable player introductions.\n\n- Hyperscaler d",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127512596471562497",
-    "ticker": "AMZN",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-11-30",
-    "sentiment": "watch",
-    "excerpt": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggable player introductions.\n\n- Hyperscaler d",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127512596471562497",
-    "ticker": "JBL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-11-30",
-    "sentiment": "watch",
-    "excerpt": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggable player introductions.\n\n- Hyperscaler d",
-    "postUrl": "https://x.com/aleabitoreddit/status/2127512596471562497",
-    "ticker": "SIVE",
     "topics": []
   },
   {

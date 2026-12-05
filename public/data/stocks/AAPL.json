@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 346.85,
-  "change5dPct": -2.5,
-  "changeYtdPct": 11.4,
-  "marketCap": "$5.04T",
-  "pe": 38.0,
+  "price": 345.87,
+  "change5dPct": -3.5,
+  "changeYtdPct": 12.5,
+  "marketCap": "$5.03T",
+  "pe": 38.2,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-04",
-      "o": 313.23,
-      "h": 313.54,
-      "l": 309.65,
-      "c": 311.23
-    },
     {
       "t": "2026-06-05",
       "o": 312.86,
@@ -899,127 +892,134 @@
       "h": 349.49,
       "l": 343.72,
       "c": 346.85
+    },
+    {
+      "t": "2026-12-04",
+      "o": 349.76,
+      "h": 350.92,
+      "l": 344.27,
+      "c": 345.87
     }
   ],
   "thesis": {
     "bull": [
-      "苹果服务业务与生态系统粘性持续增强，现金流充裕，为股票回购、分红及研发投入提供弹性空间",
-      "英伟达CEO黄仁勋近期多次公开表达对苹果端侧AI前景的乐观看法，并被媒体拿来与1997年乔布斯回归后的苹果相类比，显示部分业内人士认为苹果存在被低估的AI叙事重估机会",
-      "在OpenAI营收增速不及预期引发AI板块普遍回调的背景下，苹果作为现金流雄厚、商业模式更为多元的硬件与服务巨头，相对部分纯AI概念股具备一定防御性"
+      "Apple在2026年市值一度超越Nvidia重登全球最高市值公司，反映市场对其长期生态护城河与现金流稳定性的认可，巴菲特旗下伯克希尔持有的AAPL仓位也被视为其历史回报最佳的案例之一",
+      "黄仁勋等行业人士多次公开表达对Apple AI能力的乐观预期，市场存在Apple在设备端AI与新一轮产品周期上实现反超的叙事空间",
+      "相较于Nvidia等AI硬件股近期因治理与业绩不确定性导致的剧烈波动，Apple业务结构更分散、现金流更稳健，在当前「无尽波动」的宏观环境中具备避风港属性"
     ],
     "bear": [
-      "有报道指出，苹果股价在加密推送（encryption push）相关事件后被部分分析认为可能较合理水平高估约31%，反映市场对其估值与基本面增长匹配度存在分歧",
-      "跟踪的国会议员交易披露显示，同一窗口内多笔记录为减持或退出（trim/exit），且过去一年多个披露周期中减持记录明显多于新增买入，提示部分知情交易者对短期走势态度偏谨慎",
-      "宏观层面美国就业数据公布在即，叠加AI资本支出可持续性担忧（OpenAI营收报道引发AI股普遍承压）及Nvidia在国会听证会上就AI芯片出口规则接受质询，苹果作为权重科技股可能受到板块联动情绪拖累"
+      "国会议员Pelosi相关披露显示近几个报告周期内对AAPL持续减持，尽管最新一期出现新建仓记录，但整体趋势偏向获利了结，信号方向并不一致，不能简单解读为强烈看多",
+      "AI板块情绪近期因OpenAI增长预期降温及Nvidia治理丑闻（延迟递交SEC季报、内部调查高管）而转弱，若市场对AI链条整体重新定价，Apple的AI叙事估值也可能受到拖累",
+      "Apple供应链高度依赖台积电，而特朗普政府对台积电市场地位及美国本土投资规模的言论凸显地缘政治与关税风险，叠加科技硬件板块近期普遍承压，存在外部冲击传导的可能性"
     ],
     "watch": [
-      "Nvidia CEO黄仁勋在国会听证会上关于AI芯片出口规则的表态及后续政策走向，可能影响苹果供应链成本及AI硬件布局节奏",
-      "NSA等机构加速推动量子安全加密升级的监管动向，及其对苹果设备加密技术路线、合规成本与相关资本市场叙事的潜在影响",
-      "即将公布的美国11月非农就业数据及其对利率预期、消费电子需求与苹果估值贴现率的传导效应"
+      "后续国会披露文件中Pelosi相关账户对AAPL的持仓方向是否延续减持，还是新建仓信号代表趋势反转，需要观察下一期PTR披露",
+      "Nvidia高管调查及延迟季报事件的后续进展，及其是否通过AI板块联动情绪影响Apple相关标的估值",
+      "关税与台积电产能布局的政策动向，以及这是否会影响Apple供应链成本结构或促使其加速供应链多元化"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果是全球市值最高的科技公司之一，业务涵盖iPhone、Mac、iPad等硬件产品及App Store、云服务、广告等高毛利服务业务。公司现金流充裕，长期通过大规模回购和分红回馈股东，同时近年持续加大在设备端AI（On-device AI）方面的研发投入，试图在生成式AI浪潮中巩固其生态系统护城河。"
+        "body": "Apple Inc是全球市值最高的科技公司之一，核心业务涵盖iPhone、Mac、iPad等硬件产品及服务生态（App Store、云服务、订阅类业务）。公司以高品牌忠诚度、强大现金流和庞大装机量基础著称，近期在AI相关叙事带动下市值表现波动，并一度重新登顶全球市值最高公司之位。"
       },
       {
-        "heading": "近期动态与催化剂",
-        "body": "近期市场关注点集中在AI板块整体情绪波动：OpenAI营收增长不及预期的报道一度引发AI相关股票普遍回调，同时Nvidia CEO黄仁勋出席国会听证会接受关于AI芯片出口规则的质询，相关表态被解读为对包括苹果在内下游科技公司具有外溢影响。另有报道称苹果近期的加密技术推送引发了关于其估值是否过高的讨论。"
+        "heading": "财务与业务",
+        "body": "Apple的服务业务占比持续提升，为其提供了相对稳定且高毛利的收入来源，部分缓冲硬件销售的周期性波动。公司现金储备充裕，长期被价值投资者（如伯克希尔哈撒韦）视为优质持仓标的，但硬件创新周期放缓及AI能力是否能转化为实际销量增长，仍是市场关注焦点。"
       },
       {
-        "heading": "多头逻辑",
-        "body": "支持苹果的观点主要基于其服务业务的持续扩张、庞大且粘性较高的用户生态，以及在AI叙事中被部分业内人士（如黄仁勋）视为潜在受益者的预期。看多者认为，一旦苹果在设备端AI整合上取得突破，有望复制历史上类似的估值重估行情，且其现金流和资本回报能力为股价提供一定支撑。"
+        "heading": "跟踪者动向解读",
+        "body": "公开披露显示，国会议员Pelosi相关账户在过去一年多次出现对AAPL的减持记录（2024年末、2025年10月、2025年12月均有trim/exit记录），但在最新一期披露中也出现了新建仓（new/long）记录，信号本身存在内部矛盾，可能反映账户内不同批次交易或对冲操作，不宜简单解读为单一方向的强烈信号。与此同时，Nvidia创始人黄仁勋多次在公开场合表达对Apple AI前景的乐观看法，这类第三方评论属于「watch」级别信息，更多反映行业人士预期而非直接持仓行为。"
       },
       {
-        "heading": "空头/风险因素",
-        "body": "看空或谨慎观点集中在估值层面：有分析认为近期催化事件后苹果股价可能较合理水平存在明显溢价。此外，宏观不确定性（就业数据、利率路径）、AI资本支出可持续性的质疑，以及监管层面（如加密合规要求）带来的潜在成本压力，均被视为需要关注的风险点。跟踪的部分知情交易记录也显示减持动作多于加仓。"
+        "heading": "行业与竞争",
+        "body": "当前科技板块热点集中在AI基础设施与大模型竞争，Nvidia、OpenAI、Anthropic等参与者的动态持续牵动整体科技股情绪。Apple在这一轮AI竞赛中更多被视为潜在受益者而非直接领跑者，其竞争优势仍主要体现在终端生态与品牌粘性上，而非底层AI模型能力。同时，Microsoft、Alphabet等同样具备庞大现金流和生态护城河的公司，构成了估值比较的重要参照。"
       },
       {
-        "heading": "跟踪者与知情交易信号解读",
-        "body": "公开披露显示，相关人士在近期及过去一年的多个披露周期中，针对苹果的交易记录呈现新增与减持并存、但减持记录占多数的格局，提示信号存在分歧，不宜单纯解读为一致看多或看空。黄仁勋作为行业人士的公开言论则更多属于对苹果AI前景的正面展望，但其表态并非直接的持仓变动信号，解读时需区分「言论」与「交易行为」两类不同性质的信息。"
+        "heading": "风险因素",
+        "body": "近期新闻显示AI板块整体情绪因OpenAI增长预期降温、Nvidia治理丑闻（高管行为调查导致延迟递交季报）而转弱，科技股估值的联动性意味着Apple也可能受到板块性情绪冲击。此外，地缘政治风险（如中东局势、对台积电的关税与产能政策言论）可能影响供应链稳定性和成本结构，这些风险不完全由公司自身基本面决定。"
       },
       {
-        "heading": "估值与同业比较",
-        "body": "将苹果与微软、谷歌母公司Alphabet及英伟达等大型科技公司对比，可以看到各家在AI叙事中的定位差异：苹果更多被视为AI应用与硬件生态的潜在受益方，而非AI基础设施或算力供应方。在近期AI板块估值普遍受到质疑的背景下，苹果的估值争议（如前述31%高估的说法）也反映出市场对其AI变现路径尚未形成一致预期。"
+        "heading": "估值与观点分歧",
+        "body": "市场对Apple的分歧主要集中在两点：一是其AI叙事能否真正兑现为产品销量与服务收入增长，乐观者引用黄仁勋式的公开看好作为支撑，谨慎者则认为这更多是行业人士的修辞而非实证；二是跟踪者持仓信号本身方向不一致（减持记录居多但近期出现新建仓），使得「聪明钱」信号的参考价值打了折扣。整体来看，Apple当前估值更多依赖其防御性现金流属性，而非AI爆发式增长预期。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
-        "name": "微软",
-        "note": "云服务与企业级AI布局更为领先，可与苹果在消费端与企业端AI商业化路径上形成对比"
+        "name": "Microsoft Corporation",
+        "note": "同样具备庞大现金流与生态护城河，AI布局更偏向云与企业软件，可作为「稳健型科技龙头」估值参照"
       },
       {
         "ticker": "GOOGL",
-        "name": "Alphabet（谷歌母公司）",
-        "note": "在搜索与AI模型研发上具备优势，与苹果在设备端AI整合速度上的差异常被市场拿来比较"
+        "name": "Alphabet Inc",
+        "note": "广告与云业务为主，AI模型能力布局深入，可用于比较Apple在AI技术自研深度上的相对差距"
       },
       {
         "ticker": "NVDA",
-        "name": "英伟达",
-        "note": "AI算力核心供应商，其CEO黄仁勋近期公开言论多次提及苹果，同时两者在近期全球市值排名上互有变化"
+        "name": "Nvidia Corporation",
+        "note": "近期因治理丑闻与季报延迟引发市场情绪波动，可作为AI板块情绪联动风险的参照标的"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-04T10:36:57.253945Z"
+    "generatedAt": "2026-12-05T02:51:49.915142Z"
   },
   "news": [
     {
-      "id": "AAPL-144348959",
-      "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+      "id": "AAPL-144368586",
+      "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=8d7cca1a8b38e864441db92287329b051c085768de64d019e2fdde341316114c",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=3638f5dac488ed2e6b9ac926daff041f8a5273b634874b4e44f5b796a9729cc2",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144343615",
-      "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+      "id": "AAPL-144366850",
+      "title": "Standard Chartered revises Bitcoin price targets on AI threats",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=f7990eb3177c82b2073302243dc6d73dd0a82e370c16a04c81cc369096952539",
+      "publishedAt": "2026-12-05",
+      "url": "https://finnhub.io/api/news?id=e0ef2896a0a85320342aed243a705acd40ab85911f4f24922b12f593019a398c",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144342293",
-      "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+      "id": "AAPL-144365498",
+      "title": "Warren Buffett: How He Did It",
       "source": "Yahoo",
       "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=497ce7b9aa4cb1ddb8753da5f5f819d724572c4181d4d1668303b0bcc5d37400",
+      "url": "https://finnhub.io/api/news?id=3925e63f93f05aadc86f2a68fbaea8ea9da6ced8710027728e98c215b743417c",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144340912",
-      "title": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+      "id": "AAPL-144365496",
+      "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
       "source": "Yahoo",
       "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=9784239d9187545ef7d4ff07245a066f984a9e92537e5aaa5a2dfaf886967d7a",
+      "url": "https://finnhub.io/api/news?id=32073df38e89fd167b1ca683781151a702c17d6d7c534422878f01da63fd5c1c",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144340300",
-      "title": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
+      "id": "AAPL-144365499",
+      "title": "Trump Says TSMC Has “Close to 100% of the Market.” Its $265 Billion U.S. Investment Has a Price",
       "source": "Yahoo",
       "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=81f3842a09ce62e5dd38d71b3cda25391271b87cbc014ed7df4d6b063731b06d",
+      "url": "https://finnhub.io/api/news?id=96167643eb66897ba3eaf2599f4908dbff211f01e5696468ddc72fdad8afffc7",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144339675",
-      "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
+      "id": "AAPL-144365497",
+      "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
       "source": "Yahoo",
       "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=fc7d438ed532ba8270b5c9aa835f69e3f7ad0944cf979fa2d8b72a38d3c1bbb2",
+      "url": "https://finnhub.io/api/news?id=ee1c614953385e062ae7d611abd48e9de28eae738d14e1ac1587f6496a2d8c10",
       "tags": [
         "AAPL"
       ]
