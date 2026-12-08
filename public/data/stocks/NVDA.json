@@ -3,21 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 138.81,
-  "change5dPct": -7.8,
-  "changeYtdPct": -32.3,
-  "marketCap": "$3.35T",
-  "pe": 16.0,
+  "price": 130.87,
+  "change5dPct": -14.2,
+  "changeYtdPct": -37.3,
+  "marketCap": "$3.15T",
+  "pe": 14.8,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-05",
-      "o": 214.53,
-      "h": 214.87,
-      "l": 204.33,
-      "c": 205.1
-    },
     {
       "t": "2026-06-08",
       "o": 210.18,
@@ -899,132 +892,134 @@
       "h": 141.18,
       "l": 136.51,
       "c": 138.81
+    },
+    {
+      "t": "2026-12-07",
+      "o": 129.68,
+      "h": 132.46,
+      "l": 126.54,
+      "c": 130.87
     }
   ],
   "thesis": {
     "bull": [
-      "国会议员佩洛西在2025年底至2026年初多次新增NVDA多头仓位，显示部分知情投资者仍看好公司中长期前景",
-      "黄仁勋在国会听证中强调美国在全球AI基础设施建设中的战略地位，若其论述被政策制定者采纳，有望巩固NVDA在出口管制环境下的市场份额",
-      "高盛在股价下跌逾7%后仍维持正面评价，说明部分华尔街机构认为基本面并未恶化，调整更多是情绪与事件驱动"
+      "中国12月贸易顺差创纪录达1.16万亿美元，官方表述AI相关需求是出口走强的重要推动力，侧面印证全球AI基础设施建设仍在加速，为英伟达数据中心芯片需求提供宏观佐证",
+      "产业链消息显示英伟达及下游大厂（如Google）持续锁定光模块、激光器等关键上游材料产能，显示公司在供应链话语权与议价能力上仍具备优势，类似此前在EML/UHP激光器上的操作",
+      "多篇评论认为近期针对半导体与AI板块的恐慌情绪可能被过度放大，预计2027年行业基本面仍有支撑，若市场情绪修复，当前股价回调或被视为阶段性而非趋势性拐点"
     ],
     "bear": [
-      "公司因调查黄仁勋个人事务而推迟SEC季度报告，并在新文件中指责自身管理层，治理层面的不确定性可能影响投资者信心与合规风险",
-      "OpenAI等下游客户增长预期被市场质疑，引发AI板块整体下挫，NVDA作为算力核心供应商对下游资本支出放缓高度敏感",
-      "佩洛西的交易记录中亦包含减持记录，叠加Marvell、博通等竞争对手财报显示数据中心业务增长但股价下跌，反映市场对AI硬件估值已出现分歧与获利回吐压力"
+      "公司10-Q季度报告出现延迟，据报道部分董事会成员希望在周三截止日前争取更多时间，这与正在进行的投资者诉讼相互叠加，增加了短期信息不确定性",
+      "董事会因Jensen Huang重新出任相关安排being投资者起诉，诉状直指管理层「言辞可信度」受到质疑，治理层面的负面叙事可能持续压制估值倍数",
+      "近期美股科技板块普遍下跌，多篇报道将英伟达列为拖累大盘与纳斯达克转弱的主要个股之一，反映市场对AI资本开支可持续性与估值泡沫的担忧正在升温"
     ],
     "watch": [
-      "Huang婚外事务调查的后续进展及SEC延迟申报文件的最终内容，可能影响公司治理评级与管理层稳定性预期",
-      "地缘政治与出口管制动态，包括黄仁勋在国会的证词及其关于美国对华AI芯片政策立场的表态，将持续影响NVDA海外收入预期",
-      "供应链动态，包括Coherent等激光元件供应商产能争夺信息，以及TSMC美国产能扩张进度，均可能影响NVDA未来产品交付节奏"
+      "跟踪者交易记录显示同一议员账户在数周内出现「新建仓」与「减持」交替的信号，方向并不一致，需结合申报时间差与交易规模谨慎解读，不宜简单视为单一多空信号",
+      "多篇报道提示12月9日可能是英伟达投资者关注的重要时间节点，具体催化事件（财报、产品发布或监管进展）尚待确认，建议持续跟踪官方公告",
+      "存储芯片价格出现结构性上涨，据报道三星第四季度DRAM合约价环比上调约20%，其中HBM与服务器DRAM涨幅最大，需关注此类上游成本变化对英伟达及其客户资本开支节奏的潜在影响"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "NVIDIA是全球领先的GPU与AI加速计算芯片设计公司，产品广泛应用于数据中心、游戏、专业可视化与自动驾驶等领域。公司凭借CUDA生态与数据中心GPU在AI训练与推理市场占据主导地位，近年收入与利润高度依赖超大规模云服务商与AI公司的资本支出。"
+        "body": "英伟达（NVDA）是全球领先的图形处理器（GPU）与AI加速计算芯片设计公司，产品广泛应用于数据中心、游戏、专业可视化与自动驾驶等领域。近年来公司业绩与股价高度受益于生成式AI与大模型训练推理需求的爆发式增长，数据中心业务已成为公司收入与盈利的主要驱动力。公司在高端AI芯片市场占据主导地位，但也因此成为AI产业链景气度、地缘政治出口管制与监管审查的核心焦点"
       },
       {
-        "heading": "近期动态",
-        "body": "近期最受关注的事件是公司因对黄仁勋个人事务展开内部调查而推迟SEC季度报告的提交，随后在新提交的文件中出现管理层被公司自身点名的情况，引发市场对治理透明度的担忧。与此同时，黄仁勋出席国会听证并就AI产业政策与地缘政治问题发表公开证词，成为市场关注焦点之一。"
+        "heading": "近期业务与治理动态",
+        "body": "近期市场关注的焦点并非单纯的产品或订单进展，而是公司治理与披露层面的不确定性。多家媒体报道英伟达10-Q季度报告出现延迟，原因与部分董事会成员希望争取更多审议时间有关，恰逢投资者针对Jensen Huang重新出任相关安排提起诉讼，诉状质疑管理层表态的可信度。此外，有关英伟达向特朗普相关活动捐款被部分参议员批评为「付费换利益」的报道，为公司在政治敏感议题上的曝光增加了一层舆论风险"
       },
       {
-        "heading": "行业与竞争环境",
-        "body": "AI硬件板块近期因OpenAI等下游客户的增长预期受到质疑而整体承压，纳斯达克相关AI概念股普跌。同行方面，博通、Marvell等公司财报显示数据中心业务仍在高速增长，但股价仍出现下跌，说明市场对高估值AI硬件板块的容忍度正在收窄。供应链层面，关于Coherent等激光元件产能被争夺的报道显示NVDA生态体系内上游供应仍存在瓶颈与博弈。"
+        "heading": "产业链与供应链观察",
+        "body": "社交媒体与渠道检查信息显示，AI算力产业链上游的紧张态势仍在延续，光模块、激光器、GaAs衬底等关键材料和零部件出现产能被大客户提前锁定的现象，据称Google已锁定约2000万只光学DSP产能分配给模块合作伙伴，并被类比为英伟达此前通过入股Coherent等方式锁定EML/UHP激光器产能的策略。同时，存储芯片价格上涨（三星DRAM合约价环比上调约20%，HBM与服务器DRAM涨幅最大）可能传导至下游服务器与数据中心的整体资本开支结构，需观察其对英伟达客户采购节奏的影响"
       },
       {
-        "heading": "跟踪者动向解读",
-        "body": "公开披露显示，国会议员佩洛西在2025年末至2026年初的交易记录中既有新增多头仓位，也有减持操作，呈现多空交织而非单向押注的特征。社交媒体与公开证词方面的关注点集中在黄仁勋就地缘政治与AI产业政策的表态，以及围绕激光元件供应链的讨论，这些更偏向事件观察而非明确的方向性信号。"
+        "heading": "竞争格局",
+        "body": "AMD、Marvell（MRVL）等公司在定制化AI芯片与网络互联领域持续推进，市场出现「AMD是否面临与英伟达类似的中国市场问题」的讨论，分析师普遍认为影响程度有限。与此同时，Cathie Wood旗下ARK Invest加仓AMD并押注其在物理AI（Physical AI）领域的布局（如与Robotec的合作），显示部分资金在寻找英伟达之外的AI算力生态分散配置标的。光通信相关公司（如Lumentum）因并购传闻与AI基础设施需求受到关注，反映产业链多环节均在经历估值与情绪的同步波动"
       },
       {
-        "heading": "多空分歧焦点",
-        "body": "市场分歧主要集中在两方面：一是公司治理层面，SEC申报延迟与管理层互相指责事件对长期信任的影响程度尚不明确；二是下游需求层面，部分机构（如高盛）仍看好基本面，而OpenAI等客户增长预期的波动则引发对整体AI资本支出可持续性的担忧。此外，地缘政治与出口管制政策的演变也是影响海外收入预期的重要不确定因素。"
+        "heading": "宏观与地缘政治",
+        "body": "中国12月贸易顺差创纪录达1.16万亿美元，官方与媒体将AI相关出口动能列为重要推动因素，显示全球范围内AI基础设施建设的外溢效应仍在持续。与此同时，围绕英伟达芯片出口管制、对华销售政策的地缘政治讨论仍在延续，据报道Jensen Huang提出「美国应主动推动全球以美系技术栈为基础构建AI生态」的论点，类比美国在稀土资源上对中国的依赖，试图为维持甚至放宽对华芯片出口提供论据。美国国内财政僵局（政府停摆风险、两党在拨款法案上的分歧）亦为宏观风险偏好增添不确定性"
       },
       {
-        "heading": "后续关注点",
-        "body": "投资者可关注三类信号：一是公司治理调查的后续结论及其对管理层稳定性的影响；二是下游云服务商与AI公司资本支出指引的变化，尤其是财报季中的需求信号；三是美国对华出口管制政策及国会听证后续政策走向，这些都可能对NVDA估值与收入结构产生持续影响。"
+        "heading": "市场情绪与跟踪者动向",
+        "body": "近期美股科技股普遍承压，多篇报道将英伟达列为拖累纳斯达克与标普500指数走弱的主要个股，部分评论认为市场正对AI资本开支的可持续性与相关个股估值进行重新定价，但也有观点认为当前「芯片恐慌」情绪可能被过度放大，预计2027年行业基本面仍有支撑。国会议员相关的NVDA交易申报显示买入与卖出信号交替出现，结合申报存在延迟披露的特性，建议将其作为辅助参考而非直接交易依据。社交媒体上的产业链观察者持续跟踪光学、存储等细分环节的产能与定价变化，这些「隐性」指标可能比财报更早反映行业景气度拐点"
       }
     ],
     "comparables": [
       {
-        "ticker": "AVGO",
-        "name": "Broadcom Inc",
-        "note": "被部分报道视为规避NVDA治理与估值波动风险的AI硬件替代标的"
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "note": "在数据中心GPU与定制AI芯片领域对英伟达构成最直接竞争，近期获ARK Invest加仓并拓展物理AI布局，市场在讨论其对华业务风险是否与英伟达类似"
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "note": "数据中心收入高速增长但股价同样承压，反映AI硬件板块整体估值分歧"
+        "note": "专注于定制化AI芯片（ASIC）与高速互联方案，被视为超大规模云厂商自研芯片浪潮中的受益者之一，近期因并购Lumentum与业绩展望受到市场关注"
       },
       {
-        "ticker": "TSM",
-        "name": "Taiwan Semiconductor Manufacturing",
-        "note": "NVDA核心代工伙伴，其美国产能扩张与地缘政治政策密切相关"
-      },
-      {
-        "ticker": "COHR",
-        "name": "Coherent Corp",
-        "note": "NVDA在光学与激光元件领域有相关股权与供应链关联，产能争夺影响上游供给"
+        "ticker": "LITE",
+        "name": "Lumentum Holdings",
+        "note": "光通信与光模块供应商，受AI数据中心对高速光互联需求拉动，同时也是观察产业链上游产能紧张与定价权变化的重要样本"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-05T02:49:41.946621Z"
+    "generatedAt": "2026-12-08T07:01:29.607162Z"
   },
   "news": [
     {
-      "id": "NVDA-144369976",
-      "title": "Nvidia delays quarterly report over Huang’s affair",
+      "id": "NVDA-144413405",
+      "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
       "source": "Yahoo",
-      "publishedAt": "2026-12-05",
-      "url": "https://finnhub.io/api/news?id=dafcfc045137d73bc3e110eb67c1afc1462f24ee31897e5a2f3703a52656406a",
+      "publishedAt": "2026-12-08",
+      "url": "https://finnhub.io/api/news?id=ce9caffb21b66687c3e325305938484a477a26001f356d706ced31f8ad499573",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144369886",
-      "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+      "id": "NVDA-144413413",
+      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
       "source": "Yahoo",
-      "publishedAt": "2026-12-05",
-      "url": "https://finnhub.io/api/news?id=ba6f4af217d9bb919da870490f140ab4ef74a22e7c8f1585e489b6bd07e48c46",
+      "publishedAt": "2026-12-08",
+      "url": "https://finnhub.io/api/news?id=27627e554a36b93c20026ddc445b147f6f4e9015475f1e21f84ac6f068cfaf10",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144369978",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "id": "NVDA-144413406",
+      "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
       "source": "Yahoo",
-      "publishedAt": "2026-12-05",
-      "url": "https://finnhub.io/api/news?id=aa8f6a552be031bfbaa26ada48304326002be81a05d74c85203e55152f46cd1a",
+      "publishedAt": "2026-12-08",
+      "url": "https://finnhub.io/api/news?id=a55f22259a4751c035c54575ed91875531d6454452ab1a38d9a635b107c7a168",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144369984",
-      "title": "Nebius Group (NBIS) is Losing Big Ahead of This Crucial Event",
+      "id": "NVDA-144413407",
+      "title": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
       "source": "Yahoo",
-      "publishedAt": "2026-12-05",
-      "url": "https://finnhub.io/api/news?id=789a9e0bae2194834a0d4d564d8026106a9b65efb1b511d123f0cfe551c5b735",
+      "publishedAt": "2026-12-08",
+      "url": "https://finnhub.io/api/news?id=3b433901220f11ff044e8d8af83d924264959acc6722f0be6e8fa938a2dcc31d",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144368880",
-      "title": "Is a Japan-Style Downturn Possible in the U.S.?",
+      "id": "NVDA-144413410",
+      "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
       "source": "Yahoo",
-      "publishedAt": "2026-12-05",
-      "url": "https://finnhub.io/api/news?id=2af4926adbbd187d0aee74566864f754aecb803cac60bd88eb3996ccc11e40b5",
+      "publishedAt": "2026-12-08",
+      "url": "https://finnhub.io/api/news?id=213237c654503aec3234869ffbf53bc2fc5752b1db9caddae27eb2ba940c7a1d",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144368879",
-      "title": "Review & Preview: Endless Volatility",
+      "id": "NVDA-144413408",
+      "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
       "source": "Yahoo",
-      "publishedAt": "2026-12-05",
-      "url": "https://finnhub.io/api/news?id=7fa8c08b3d209408434412b45f7f66e15a8fb43cac0e0759f944798092999aff",
+      "publishedAt": "2026-12-08",
+      "url": "https://finnhub.io/api/news?id=8ab8a6bd09ff07efd8c1ff8a4af681e216e1b81a903a5e8e0264fd2066d3920e",
       "tags": [
         "NVDA"
       ]

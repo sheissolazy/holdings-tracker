@@ -3,21 +3,14 @@
   "name": "Bloom Energy",
   "exchange": "NYSE",
   "sector": "清洁能源",
-  "price": 215.51,
-  "change5dPct": 32.2,
-  "changeYtdPct": -18.2,
-  "marketCap": "$63.7B",
-  "pe": 124.1,
+  "price": 195.27,
+  "change5dPct": 1.5,
+  "changeYtdPct": -23.0,
+  "marketCap": "$57.7B",
+  "pe": 110.9,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
-    {
-      "t": "2026-06-05",
-      "o": 280.0,
-      "h": 280.41,
-      "l": 252.08,
-      "c": 263.61
-    },
     {
       "t": "2026-06-08",
       "o": 265.5,
@@ -899,137 +892,82 @@
       "h": 221.11,
       "l": 208.82,
       "c": 215.51
+    },
+    {
+      "t": "2026-12-07",
+      "o": 201.49,
+      "h": 202.0,
+      "l": 189.64,
+      "c": 195.27
     }
   ],
   "thesis": {
-    "bull": [
-      "数据中心与AI算力扩张带来电力缺口，Bloom Energy的固体氧化物燃料电池可实现快速、离网式部署，契合媒体报道中「电力建设赶不上算力需求」的行业叙事",
-      "媒体报道显示公司当前面临的主要矛盾是产能爬坡速度而非订单不足，说明下游需求端较为旺盛，若新产能顺利释放，收入确认节奏有望加快",
-      "国会议员佩洛西在2026年7月下旬两次新建BE多头仓位并于8月21日披露，显示部分对信息较敏感的投资者在同一时间窗口内选择建仓，可作为情绪面的参考信号"
-    ],
-    "bear": [
-      "燃料电池系统主要燃料仍以天然气为主，其「清洁能源」属性与碳排放叙事存在争议，一旦监管或补贴政策收紧，估值逻辑可能受冲击",
-      "产能爬坡涉及工厂建设、设备调试与供应链协同，执行风险较高，若交付进度不及预期，可能导致订单确认与收入兑现出现延迟",
-      "近期AI与算力板块整体波动加剧，英伟达等权重股因治理与增长预期问题大跌，OpenAI增长质疑拖累纳斯达克，若市场对AI资本开支的乐观情绪降温，电力设备类关联标的估值弹性可能被压缩"
-    ],
-    "watch": [
-      "跟踪公司新工厂及产能扩张项目的实际投产时间表，判断媒体所述「需求强劲但产能受限」的局面能否如期缓解",
-      "关注国会议员及其他受披露义务约束人士后续是否继续增持或减持BE，以及披露节奏变化",
-      "关注数据中心电网接入排队与「离网」供电政策动态，这是决定燃料电池类资产需求弹性的关键外部变量"
-    ],
-    "sections": [
-      {
-        "heading": "公司概览",
-        "body": "Bloom Energy是一家总部位于美国的固体氧化物燃料电池制造商，产品主要用于为数据中心、工业设施等提供分布式、可快速部署的电力解决方案。近年来随着AI算力扩张带来的用电需求激增，公司被市场视为缓解电网接入瓶颈的潜在受益者之一，多篇报道将其与数据中心「离网」供电趋势联系在一起"
-      },
-      {
-        "heading": "跟踪者动向解读",
-        "body": "公开披露显示，众议院议员南希·佩洛西在2026年7月24日与7月28日分别新建了BE的多头仓位，并于8月21日完成披露。两笔交易时间相近且均为新建仓位，可能反映相关人士在该时间窗口对公司基本面或行业趋势形成了较为一致的正面判断，但国会议员交易披露存在滞后性，不能等同于实时的买卖建议，仅可作为情绪与关注度的参考指标"
-      },
-      {
-        "heading": "行业与新闻背景",
-        "body": "近期新闻热点集中在AI算力板块的剧烈波动：英伟达因管理层调查推迟财报、股价连续下跌，OpenAI增长前景受到质疑，纳斯达克承压。与此同时，多篇报道聚焦「数据中心建设商正加速转向离网电力」以及Bloom Energy「有需求但产能能否跟上」的主题，显示行业对电力基础设施缺口的关注度正在上升，这为燃料电池类公司提供了叙事支撑，但也意味着其股价与整体AI硬件板块情绪高度联动"
-      },
-      {
-        "heading": "多头逻辑",
-        "body": "多头观点主要基于两条线：一是结构性需求，AI算力扩张导致传统电网扩容速度跟不上数据中心用电增长，燃料电池等分布式发电方案具备部署周期短的优势；二是订单与产能的错配报道暗示公司并不缺订单，只要产能释放节奏跟上，收入增长具备想象空间。此外部分政治人物的建仓行为也被部分投资者视为情绪面的佐证"
-      },
-      {
-        "heading": "空头逻辑",
-        "body": "空头观点则强调执行与估值风险：燃料电池本质上仍依赖天然气，长期「清洁能源」定位存在争议，监管或补贴环境变化可能影响经济性；产能扩张涉及重资产投入与复杂的工程交付，一旦爬坡进度不及预期，市场可能重新评估增长假设；同时公司股价与AI算力板块整体情绪高度相关，近期英伟达、OpenAI相关的负面消息已引发科技股普遍承压，若该情绪延续，BE估值也可能承压"
-      },
-      {
-        "heading": "风险与展望",
-        "body": "整体来看，Bloom Energy所处的赛道受益于AI驱动的电力需求增长这一中长期趋势，但短期股价波动与AI硬件板块情绪、产能爬坡执行情况、以及天然气燃料属性带来的政策不确定性密切相关。投资者在关注公司基本面改善信号的同时，也需要留意宏观与行业层面的情绪切换风险，本分析不构成任何买卖建议"
-      }
-    ],
-    "comparables": [
-      {
-        "ticker": "PLUG",
-        "name": "Plug Power",
-        "note": "氢燃料电池与电解槽制造商，同属清洁能源发电设备赛道，但技术路线与盈利能力差异较大"
-      },
-      {
-        "ticker": "FCEL",
-        "name": "FuelCell Energy",
-        "note": "另一家固体氧化物燃料电池厂商，业务规模相对较小，可作为行业景气度的参照"
-      },
-      {
-        "ticker": "GEV",
-        "name": "GE Vernova",
-        "note": "电网与发电设备综合供应商，受益于数据中心用电需求增长的大型电力基础设施标的"
-      },
-      {
-        "ticker": "VST",
-        "name": "Vistra",
-        "note": "综合电力生产商，受数据中心用电需求与电价上涨主题影响，可作为传统电力资产的对照"
-      },
-      {
-        "ticker": "CEG",
-        "name": "Constellation Energy",
-        "note": "核电为主的发电企业，同样受益于数据中心对稳定清洁电力的长期需求，常与分布式发电方案进行对比"
-      }
-    ],
-    "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-05T02:51:09.704450Z"
+    "bull": [],
+    "bear": [],
+    "watch": [],
+    "sections": [],
+    "comparables": [],
+    "model": "（分析暂不可用）",
+    "generatedAt": null,
+    "unavailable": true
   },
   "news": [
     {
-      "id": "BE-144365726",
-      "title": "This stock rose 35% on SpaceX anointment, with 62% potential upside, one analyst says",
+      "id": "BE-144412445",
+      "title": "Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=9c605ce91317371ccac14b41168d94c4c825baa471eeb5636b0af68c822ae6d2",
+      "publishedAt": "2026-12-08",
+      "url": "https://finnhub.io/api/news?id=ace1025ae863c9313c5f9a629d3b4fa1ac96e1bf01bb77f64bd84e9ca62344f5",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144365255",
-      "title": "This Is the Year's Top Stock -- and It's Not Even Close",
+      "id": "BE-144407086",
+      "title": "Here's the Milestone That Would Change My Mind About Bloom Energy Stock",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=7eb5cf2db13fb880b4d08db8efccf24cde6e84650320ffca18f6b02210fd2f68",
+      "publishedAt": "2026-12-07",
+      "url": "https://finnhub.io/api/news?id=7c1b4a3005670ef39864aa22dc7c5773916aa3e4a070e579f19092520b5781e5",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144365350",
-      "title": "Why Data Center Builders Are Rushing to Go Off-Grid",
+      "id": "BE-144406006",
+      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=7b773c0c1c9a750029f6e51a163fb2f40a6da37098de86bde27864a4aab38e46",
+      "publishedAt": "2026-12-07",
+      "url": "https://finnhub.io/api/news?id=1ade0d1ff5a4dcb00b2d3114179c3cdcaddd658197cd66b313721c69f9e3a7b0",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144365015",
-      "title": "Bloom Energy Has the Demand. Can It Build Fast Enough to Take Advantage?",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=0f75384d35e224c03c90dad757f14c3394ed59292d852604938f0e6a0234ea26",
+      "id": "BE-144406779",
+      "title": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+      "source": "ChartMill",
+      "publishedAt": "2026-12-07",
+      "url": "https://finnhub.io/api/news?id=b12773636dca0662a33e9a9cacc9202545ea67c2b354ae2dd4487c345dad0173",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144364860",
-      "title": "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=ad86efd0994b421b52861d3d8970d81160bcd20c6cd1a463787618766062a05a",
+      "id": "BE-144406774",
+      "title": "S&P 500 Top Movers: Gainers and Losers for Dec. 7, 2026",
+      "source": "ChartMill",
+      "publishedAt": "2026-12-07",
+      "url": "https://finnhub.io/api/news?id=742d6e5ea5144ce77f45231cd00d715fb2fff87154db1bc5f96778aaa76d20fd",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144365081",
-      "title": "Elon Musk Says SpaceX Declined Eminent Domain, 'Pressure Tactics' to Buy Texas Homes for Starship Facility as Few Residents Held Out: ‘True’",
+      "id": "BE-144407340",
+      "title": "Bloom Energy Is Up 60% on a SpaceX Contract That Doesn’t Exist Yet",
       "source": "Yahoo",
-      "publishedAt": "2026-12-04",
-      "url": "https://finnhub.io/api/news?id=10e35f32637a90037e9e7407a243ca4fc7c32640005af87a7ddc1bc4a8925785",
+      "publishedAt": "2026-12-07",
+      "url": "https://finnhub.io/api/news?id=0b95805d3db09968a42041adc055726c5a6a14114e5964b9109fc7b1baa0e214",
       "tags": [
         "BE"
       ]
