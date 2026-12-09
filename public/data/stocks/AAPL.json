@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 349.46,
-  "change5dPct": -1.3,
-  "changeYtdPct": 15.9,
-  "marketCap": "$5.08T",
-  "pe": 38.1,
+  "price": 354.05,
+  "change5dPct": 0.8,
+  "changeYtdPct": 21.9,
+  "marketCap": "$5.15T",
+  "pe": 38.7,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-08",
-      "o": 308.74,
-      "h": 317.4,
-      "l": 301.17,
-      "c": 301.54
-    },
     {
       "t": "2026-06-09",
       "o": 300.28,
@@ -899,145 +892,134 @@
       "h": 352.16,
       "l": 345.33,
       "c": 349.46
+    },
+    {
+      "t": "2026-12-08",
+      "o": 350.63,
+      "h": 354.7,
+      "l": 348.16,
+      "c": 354.05
     }
   ],
   "thesis": {
     "bull": [
-      {
-        "point": "iPhone与服务业务基本盘稳固，知名空头型基金经理Steve Eisman公开表示即便估值不便宜也不愿卖出苹果股票，显示部分机构投资者仍将其视为核心仓位"
-      },
-      {
-        "point": "Pelosi在2025年12月30日的新披露中出现对AAPL的新增多头仓位（new/long），表明至少有部分政治人物在近期逢低加仓"
-      },
-      {
-        "point": "在英伟达等AI芯片股因诉讼、10-Q延迟和市场情绪波动而大幅回撤的背景下，苹果作为现金流稳定、非纯AI叙事驱动的大型科技股，在板块轮动中可能获得资金避险性青睐"
-      }
+      "苹果股价在近期纳斯达克整体回调中表现抗跌，持续维持在历史高点附近3%以内，显示机构与被动资金对其盈利稳定性和现金流的认可，报道显示重仓科技指数基金（如VGT）中苹果仍占据显著权重",
+      "国会议员佩洛西披露的交易记录中出现2025年12月30日「新建多头」仓位，表明部分建制内投资者在该时点仍愿意新增苹果配置",
+      "市场评论将苹果与历史上乔布斯回归后十年间股价大幅上涨的案例类比，反映部分投资者对苹果未来创新周期（包括AI端侧与服务生态）仍存在重估预期"
     ],
     "bear": [
-      {
-        "point": "同一份2026年1月披露文件中，Pelosi同时记录了对AAPL仓位的减持（exit/trim），叠加2025年10月与2025年初多次trim记录，显示该交易者近一年整体呈持续减仓倾向，而非单纯加仓"
-      },
-      {
-        "point": "市场对估值偏贵已有共识性讨论（相关报道称「苹果股票很贵」），若AI与科技板块整体风险偏好继续收缩（如英伟达股价下跌拖累纳斯达克），高估值的苹果同样可能承压"
-      },
-      {
-        "point": "Siri相关2.5亿美元集体诉讼和解仍在推进，反映公司在AI/语音助手竞争力与合规方面持续面临外部监督与声誉风险"
-      }
+      "同一批披露文件中同时出现多笔「减持/清仓」记录，时间跨度覆盖2025年12月30日、12月24日、10月22日直至2024年12月31日，显示该政治人物账户过去一年整体呈持续净卖出苹果的趋势，与同期的新建仓记录方向相互矛盾",
+      "Cloudflare服务中断事件期间苹果被标记为受影响方，暴露公司对第三方云基础设施的依赖风险，叠加联储议息前整体科技股抛售压力，市场波动性上升",
+      "有财经评论文章预测到2027年底将有两家公司市值超过苹果，且近期报道称英伟达市值已反超苹果位居全球第二，反映市场对苹果在AI算力叙事中相对地位被边缘化的担忧"
     ],
     "watch": [
-      {
-        "point": "英伟达近期因董事会诉讼、10-Q延期和Jensen Huang相关言论成为市场焦点，并被多篇报道与苹果做市值对比（「英伟达市值现居全球第二，次于苹果」），需关注AI硬件板块情绪是否外溢影响苹果估值"
-      },
-      {
-        "point": "中国12月外贸数据显示由AI需求拉动出口创纪录贸易顺差，同时中美贸易休战即将到期，苹果在华供应链与终端市场双重敞口值得持续跟踪"
-      },
-      {
-        "point": "Siri和解金2.5亿美元的索赔截止日为2026年12月21日，后续赔付规模与舆论影响可作为短期观察点"
-      }
+      "美联储即将公布的利率决议及特朗普对联储决策施压的相关报道，宏观流动性环境变化可能影响苹果等大市值科技股的估值倍数",
+      "苹果与英伟达市值排名的相对变化值得持续关注，作为市场对两家公司成长叙事相对定价的风向标",
+      "国会议员交易披露存在申报延迟（披露日期与实际交易日期相隔数周），且同一份文件中买卖方向并存，需结合后续季度披露进一步确认其仓位变化是否具有持续性"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果（AAPL）是全球市值领先的消费电子与服务公司，核心业务涵盖iPhone硬件、Mac与穿戴设备，以及持续增长的服务业务（App Store、广告、订阅等）。在当前报道背景下，苹果仍被多次与英伟达并列提及为全球市值最高公司之一，反映其在大型科技板块中的权重地位。"
+        "body": "苹果（AAPL）是全球市值最高的科技公司之一，核心业务涵盖iPhone、Mac、iPad等硬件产品线，以及快速增长的服务业务（App Store、iCloud、Apple Music等）。公司以强劲的现金流、品牌忠诚度及生态系统粘性著称，是众多被动指数基金和机构投资组合的核心重仓标的"
+      },
+      {
+        "heading": "近期市场表现",
+        "body": "尽管近期纳斯达克指数整体出现回调，苹果股价仍维持在历史高点附近3%以内，显示出相对抗跌的特性。有报道测算了按当前股息水平获得特定年度现金分红所需持有的股份数量，说明市场对其股息稳定性的关注度较高"
+      },
+      {
+        "heading": "行业与竞争格局",
+        "body": "近期科技板块新闻焦点集中在AI算力与半导体领域，英伟达市值一度反超苹果位居全球第二，相关报道引用英伟达高管言论将其与历史上苹果股价暴涨案例类比。苹果虽非直接的AI芯片厂商，但其端侧AI布局与生态整合能力仍是市场评估其长期竞争力的重要维度"
       },
       {
         "heading": "跟踪者动向解读",
-        "body": "公开披露显示，知名政治人物Pelosi在2025年12月30日的交易记录中同时出现新增多头与减持两类标注，且结合2025年10月及2025年初的多次trim记录，整体呈现「短期内有加仓动作、但中长期趋势偏减持」的混合信号，并非单一方向的强烈表态，市场解读时应避免简单化为纯多或纯空。"
+        "body": "公开披露记录显示，国会议员佩洛西账户在过去约一年内对苹果的操作呈现多空交织的特征：2025年12月30日同时出现「新建多头」与「减持」记录，此前10月及2024年末也多次出现减持记录。这种混合信号可能反映仓位再平衡操作，而非单一方向的强烈看法，不宜简单解读为一致性信号"
       },
       {
-        "heading": "行业与宏观环境",
-        "body": "近期新闻焦点集中在英伟达：董事会诉讼、10-Q延迟、Jensen Huang相关争议性言论，以及由此引发的纳斯达克和半导体板块整体下挫。与此同时有分析认为「芯片恐慌被过度放大」，预期2027年情绪可能修复。中国外贸数据显示AI需求驱动出口创纪录顺差，而中美贸易休战临近到期，为依赖中国供应链与市场的苹果带来双重变量。"
+        "heading": "近期事件与舆情",
+        "body": "苹果近期被媒体提及与Cloudflare服务中断事件相关，暴露其对第三方云基础设施的依赖；同时也有报道聚焦其在被动基金持仓中的权重，以及相关股息现金流话题。整体舆情呈现多空观点并存的格局，缺乏单一明确催化剂"
       },
       {
-        "heading": "多空分歧焦点",
-        "body": "多头逻辑集中于苹果现金流与品牌护城河的稳定性，以及在AI硬件股剧烈波动时作为「防御性科技资产」的相对吸引力；空头逻辑则聚焦于估值已处于历史偏高水平、Siri等AI相关产品竞争力受外部诉讼与舆论质疑，以及若科技板块整体风险偏好收缩，高估值资产同样难以独善其身。两类观点在近期报道中均有体现，尚未形成一致结论。"
-      },
-      {
-        "heading": "潜在催化剂与风险点",
-        "body": "短期关注点包括Siri集体诉讼2.5亿美元和解金的2026年12月21日索赔截止日、中美贸易休战到期后的政策走向，以及英伟达相关事件是否进一步扩散至整个科技与半导体板块情绪。长期则需观察苹果在AI功能整合（如Siri升级）、供应链多元化及服务业务增长的持续性。"
-      },
-      {
-        "heading": "可比公司观察",
-        "body": "在当前市场叙事中，苹果常与英伟达并列讨论全球市值排名，二者业务模式差异巨大（消费电子与服务 vs AI算力硬件），但同受科技板块整体情绪影响；微软作为另一家市值体量相近、同样具备硬件与服务双重业务结构的公司，也常被用作估值与增长对比基准。"
+        "heading": "风险与展望",
+        "body": "宏观层面，美联储利率决议及政治层面对联储决策的干预报道可能影响整体科技股估值；行业层面，英伟达等公司在AI叙事中的市值提升可能分散市场对苹果的关注度；公司层面，第三方基础设施依赖及消费电子周期性需求仍是需持续观察的风险点。整体来看，多空分歧并存，需结合后续财报及宏观数据进一步评估"
       }
     ],
     "comparables": [
       {
         "ticker": "NVDA",
         "name": "英伟达",
-        "note": "近期因董事会诉讼、10-Q延迟及市场情绪波动股价大幅回撤，常与苹果并列比较全球市值排名，但业务模式以AI算力硬件为主，与苹果的消费电子与服务模式存在本质差异"
+        "note": "近期市值一度反超苹果，是AI算力叙事中的核心受益者，与苹果在全球市值排名上形成直接对比"
       },
       {
         "ticker": "MSFT",
         "name": "微软",
-        "note": "同为市值领先的大型科技公司，兼具软件、硬件与云服务业务，常作为苹果估值与盈利质量的对比基准"
+        "note": "同为全球市值最高的科技公司之一，在被动指数基金（如VGT）中与苹果并列为重仓权重股"
       },
       {
-        "ticker": "AMD",
-        "name": "超威半导体",
-        "note": "与英伟达同属AI芯片板块，近期被分析师认为相对英伟达在中国市场风险较小，可作为观察AI硬件板块整体情绪的参照"
+        "ticker": "GOOGL",
+        "name": "Alphabet（谷歌母公司）",
+        "note": "同属大型科技平台公司，在AI布局与服务生态方面与苹果存在竞争与对比关系"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-08T07:03:17.063561Z"
+    "generatedAt": "2026-12-09T05:25:20.641865Z"
   },
   "news": [
     {
-      "id": "AAPL-144413404",
-      "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+      "id": "AAPL-144431124",
+      "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09",
+      "url": "https://finnhub.io/api/news?id=82d4ecc5659ceba3b2725583eb7e6f21ebd881b961895d26f526136e5ca1439f",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "AAPL-144431125",
+      "title": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09",
+      "url": "https://finnhub.io/api/news?id=b0ce9eabbc81cc8d4be9c09745699bde76e07f40b9df82a66816148e82c58487",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "AAPL-144429229",
+      "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09",
+      "url": "https://finnhub.io/api/news?id=ed19feba6c87edb2e40aa7789b37f6270e45ea024713579030508396c6f7a2f4",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "AAPL-144428449",
+      "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-09",
+      "url": "https://finnhub.io/api/news?id=c88babe05fb2c8559442dd254594c5f2462b15e6dd061c91ccb0f9379b798670",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "AAPL-144425031",
+      "title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
       "source": "Yahoo",
       "publishedAt": "2026-12-08",
-      "url": "https://finnhub.io/api/news?id=8418eaa3d7e03530ba83b06cde2b88c1101fe1bc390bedd3c9131c2126d39535",
+      "url": "https://finnhub.io/api/news?id=c6fc440e73d9af8a9c2a7b95b2b4e06b794535fc7fd02e1ce54a3c09d63f8e11",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144413403",
-      "title": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+      "id": "AAPL-144425032",
+      "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
       "source": "Yahoo",
       "publishedAt": "2026-12-08",
-      "url": "https://finnhub.io/api/news?id=fd7c1fb61909c836167a6f9b47954fdea6e1525786cacebc717e0cf9871e172c",
-      "tags": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "AAPL-144412357",
-      "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-08",
-      "url": "https://finnhub.io/api/news?id=d2af85fb164e42a1d7e7035726e84052ba58afebfa609b3ddc8e5f5b015f3a0e",
-      "tags": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "AAPL-144412358",
-      "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-08",
-      "url": "https://finnhub.io/api/news?id=89359386b82686cf74bfa92449495dcc6932d4e3fca6c0e9dd34eedbfe86393b",
-      "tags": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "AAPL-144407055",
-      "title": "Apple Stock Is Expensive. Don’t Sell It.",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-07",
-      "url": "https://finnhub.io/api/news?id=9a4f9fc8270cc6a7a96f89c751e9cd7edebdec7ae070a12bef34ba54ade772a7",
-      "tags": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "AAPL-144407056",
-      "title": "iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-07",
-      "url": "https://finnhub.io/api/news?id=671e7f2761ee79747f11acbc1873f50e5ec3378d1c9dc856cbc578f2329d5c88",
+      "url": "https://finnhub.io/api/news?id=82bf56c54c766c817e09eb05bfd77112a9d8d026f3904e0213d82a6a3a2766e2",
       "tags": [
         "AAPL"
       ]

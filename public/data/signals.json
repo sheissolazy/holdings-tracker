@@ -365,6 +365,30 @@
   {
     "personId": "trump",
     "type": "social",
+    "asOf": "2026-12-08",
+    "sentiment": "watch",
+    "excerpt": "To Members of the Federal Reserve Board: These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous,",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117753510317091760",
+    "ticker": "",
+    "topics": [
+      "美联储/利率",
+      "通胀",
+      "经济数据"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
+    "asOf": "2026-12-08",
+    "sentiment": "watch",
+    "excerpt": "Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to “a Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.” A very ",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117750459401151560",
+    "ticker": "NVDA",
+    "topics": []
+  },
+  {
+    "personId": "trump",
+    "type": "social",
     "asOf": "2026-12-06",
     "sentiment": "watch",
     "excerpt": "RT @ realDonaldTrump U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HO",
@@ -401,26 +425,54 @@
     ]
   },
   {
-    "personId": "trump",
+    "personId": "musk",
     "type": "social",
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-08",
     "sentiment": "watch",
-    "excerpt": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled t",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117723302346950955",
-    "ticker": "NVDA",
+    "excerpt": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today!\n\nThat’s our goal with Grok and Optimus: making a future that you love.",
+    "postUrl": "https://x.com/elonmusk/status/2130391088187982112",
+    "ticker": "",
     "topics": []
   },
   {
-    "personId": "trump",
+    "personId": "musk",
     "type": "social",
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-08",
     "sentiment": "watch",
-    "excerpt": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories , Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don’t want to pay ",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117714915643228448",
-    "ticker": "",
-    "topics": [
-      "关税/贸易"
-    ]
+    "excerpt": "China really is incredible!\n\nWe need to step up our game in America in many areas, solar being particularly critical. \n\nTesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/yea",
+    "postUrl": "https://x.com/elonmusk/status/2130387112579182788",
+    "ticker": "TSLA",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-08",
+    "sentiment": "watch",
+    "excerpt": "Fun to see my idea get validated months later!\n\nChina’s Nonferrous Metals Industry now names high purity red phosphorus\n\nAs the principal constraint over their InP supply chain ($AXTI and others).\n\nI shared an idea earlier this year that it",
+    "postUrl": "https://x.com/aleabitoreddit/status/2130454177151373720",
+    "ticker": "AXTI",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-08",
+    "sentiment": "watch",
+    "excerpt": "Fun to see my idea get validated months later!\n\nChina’s Nonferrous Metals Industry now names high purity red phosphorus\n\nAs the principal constraint over their InP supply chain ($AXTI and others).\n\nI shared an idea earlier this year that it",
+    "postUrl": "https://x.com/aleabitoreddit/status/2130454177151373720",
+    "ticker": "COHR",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-08",
+    "sentiment": "watch",
+    "excerpt": "Fun to see my idea get validated months later!\n\nChina’s Nonferrous Metals Industry now names high purity red phosphorus\n\nAs the principal constraint over their InP supply chain ($AXTI and others).\n\nI shared an idea earlier this year that it",
+    "postUrl": "https://x.com/aleabitoreddit/status/2130454177151373720",
+    "ticker": "LITE",
+    "topics": []
   },
   {
     "personId": "serenity",
@@ -802,36 +854,6 @@
     "excerpt": "I have a feeling that the bears calling for the end of the AI trade with $NBIS to $SNDK\n\nAre going back into hibernation soon. https://t.co/YnFW3ygDJP",
     "postUrl": "https://x.com/aleabitoreddit/status/2128562700288712733",
     "ticker": "SNDK",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-02",
-    "sentiment": "watch",
-    "excerpt": "The NSA advises: \"Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems\"\n\nPQC Chips and Hardware are going to be a major surprise in the cybersecurity trade now. https://t.co/xJ8uLJZhkZ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2128384798020534696",
-    "ticker": "",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-02",
-    "sentiment": "watch",
-    "excerpt": "Little late on $MRVL note but industry read through:\n\n- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward\n\nThis is probably going to get interpreted negatively by everyone in headlines. Despite $MRVL previo",
-    "postUrl": "https://x.com/aleabitoreddit/status/2128064270047035672",
-    "ticker": "MRVL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-02",
-    "sentiment": "watch",
-    "excerpt": "Little late on $MRVL note but industry read through:\n\n- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward\n\nThis is probably going to get interpreted negatively by everyone in headlines. Despite $MRVL previo",
-    "postUrl": "https://x.com/aleabitoreddit/status/2128064270047035672",
-    "ticker": "LITE",
     "topics": []
   },
   {
