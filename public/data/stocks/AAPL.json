@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 354.05,
-  "change5dPct": 0.8,
-  "changeYtdPct": 21.9,
-  "marketCap": "$5.15T",
+  "price": 352.27,
+  "change5dPct": 0.4,
+  "changeYtdPct": 20.8,
+  "marketCap": "$5.12T",
   "pe": 38.7,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-09",
-      "o": 300.28,
-      "h": 300.75,
-      "l": 287.78,
-      "c": 290.55
-    },
     {
       "t": "2026-06-10",
       "o": 290.74,
@@ -899,127 +892,134 @@
       "h": 354.7,
       "l": 348.16,
       "c": 354.05
+    },
+    {
+      "t": "2026-12-09",
+      "o": 353.56,
+      "h": 353.85,
+      "l": 348.14,
+      "c": 352.27
     }
   ],
   "thesis": {
     "bull": [
-      "苹果股价在近期纳斯达克整体回调中表现抗跌，持续维持在历史高点附近3%以内，显示机构与被动资金对其盈利稳定性和现金流的认可，报道显示重仓科技指数基金（如VGT）中苹果仍占据显著权重",
-      "国会议员佩洛西披露的交易记录中出现2025年12月30日「新建多头」仓位，表明部分建制内投资者在该时点仍愿意新增苹果配置",
-      "市场评论将苹果与历史上乔布斯回归后十年间股价大幅上涨的案例类比，反映部分投资者对苹果未来创新周期（包括AI端侧与服务生态）仍存在重估预期"
+      "英伟达CEO黄仁勋近期公开表达对苹果的乐观看法，称苹果已成为全球市值第二高的公司，并以1997年乔布斯回归苹果后公司价值大幅提升作类比，暗示市场对苹果潜在转型或增长机会抱有期待",
+      "作为超大型科技公司，苹果现金流稳定、品牌与生态护城河深厚，持续吸引知名机构与billionaire级投资者关注，即便估值不低仍有资金愿意配置",
+      "苹果庞大的设备安装基数为其在端侧AI、服务订阅等高毛利业务上提供了潜在的增量空间，若AI功能落地顺利可能支撑长期盈利能力"
     ],
     "bear": [
-      "同一批披露文件中同时出现多笔「减持/清仓」记录，时间跨度覆盖2025年12月30日、12月24日、10月22日直至2024年12月31日，显示该政治人物账户过去一年整体呈持续净卖出苹果的趋势，与同期的新建仓记录方向相互矛盾",
-      "Cloudflare服务中断事件期间苹果被标记为受影响方，暴露公司对第三方云基础设施的依赖风险，叠加联储议息前整体科技股抛售压力，市场波动性上升",
-      "有财经评论文章预测到2027年底将有两家公司市值超过苹果，且近期报道称英伟达市值已反超苹果位居全球第二，反映市场对苹果在AI算力叙事中相对地位被边缘化的担忧"
+      "知名跟踪对象（如佩洛西）在近期及过去一年中多次出现减持或退出AAPL仓位的披露记录，显示部分政治人物对该仓位持谨慎或获利了结态度，而非持续加仓",
+      "市场评论指出苹果当前估值偏贵，有报道标题直接提出「为何苹果在估值昂贵情况下仍吸引billionaire投资者」的疑问，反映多空分歧与估值担忧并存",
+      "宏观与地缘政治层面存在不确定性，包括中东局势持续紧张、美国对华相关产业政策（如延长对中国汽车禁令）、美联储利率路径等，均可能通过消费需求、供应链成本或资本市场风险偏好间接影响苹果"
     ],
     "watch": [
-      "美联储即将公布的利率决议及特朗普对联储决策施压的相关报道，宏观流动性环境变化可能影响苹果等大市值科技股的估值倍数",
-      "苹果与英伟达市值排名的相对变化值得持续关注，作为市场对两家公司成长叙事相对定价的风向标",
-      "国会议员交易披露存在申报延迟（披露日期与实际交易日期相隔数周），且同一份文件中买卖方向并存，需结合后续季度披露进一步确认其仓位变化是否具有持续性"
+      "黄仁勋针对苹果的连续公开表态值得持续关注，需观察是否仅为言论层面的看好，还是预示英伟达与苹果在AI芯片、生态合作等方面出现实质性进展",
+      "美国正在审查AWS、微软等公司是否协助中国获取先进AI芯片与模型，需关注该监管动向是否扩展至苹果供应链或其海外业务合规环境",
+      "美联储近期利率决定及对2027年的展望将影响整体科技股估值中枢和消费电子需求预期，需留意后续议息会议及消费电子需求数据的变化"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果（AAPL）是全球市值最高的科技公司之一，核心业务涵盖iPhone、Mac、iPad等硬件产品线，以及快速增长的服务业务（App Store、iCloud、Apple Music等）。公司以强劲的现金流、品牌忠诚度及生态系统粘性著称，是众多被动指数基金和机构投资组合的核心重仓标的"
+        "body": "苹果公司（AAPL）是全球市值领先的消费电子与科技服务公司，核心业务涵盖iPhone、Mac、iPad等硬件产品，以及App Store、iCloud、Apple Music等订阅与服务业务。公司以强大的品牌忠诚度、垂直整合的软硬件生态系统以及庞大的全球安装设备基数著称，服务业务占收入比重持续提升，是公司盈利能力和估值支撑的重要来源之一。"
       },
       {
-        "heading": "近期市场表现",
-        "body": "尽管近期纳斯达克指数整体出现回调，苹果股价仍维持在历史高点附近3%以内，显示出相对抗跌的特性。有报道测算了按当前股息水平获得特定年度现金分红所需持有的股份数量，说明市场对其股息稳定性的关注度较高"
-      },
-      {
-        "heading": "行业与竞争格局",
-        "body": "近期科技板块新闻焦点集中在AI算力与半导体领域，英伟达市值一度反超苹果位居全球第二，相关报道引用英伟达高管言论将其与历史上苹果股价暴涨案例类比。苹果虽非直接的AI芯片厂商，但其端侧AI布局与生态整合能力仍是市场评估其长期竞争力的重要维度"
+        "heading": "近期动态",
+        "body": "近期公开信息显示，英伟达CEO黄仁勋多次在公开场合提及苹果，既谈到苹果在全球市值排名中的位置变化，也以历史案例类比苹果可能迎来的转型机遇，相关言论引发市场和媒体的关注与讨论。与此同时，整体科技与半导体板块因AI资本开支前景、地缘政治及监管环境变化而出现分歧明显的报道基调，苹果作为行业龙头之一也被纳入相关讨论框架之中。"
       },
       {
         "heading": "跟踪者动向解读",
-        "body": "公开披露记录显示，国会议员佩洛西账户在过去约一年内对苹果的操作呈现多空交织的特征：2025年12月30日同时出现「新建多头」与「减持」记录，此前10月及2024年末也多次出现减持记录。这种混合信号可能反映仓位再平衡操作，而非单一方向的强烈看法，不宜简单解读为一致性信号"
+        "body": "公开披露记录显示，知名政治人物佩洛西在2025年底至2026年初期间对AAPL仓位进行了多次调整，既有新建仓记录，也有多笔标注为减持或退出的交易，且在过去一年的多个披露周期中反复出现减持动作。这种交易模式本身并不构成明确的方向性信号，更多反映出该仓位处于持续再平衡或部分获利兑现的状态，投资者在解读此类跟踪信息时应结合披露的滞后性和交易动机的不确定性审慎看待。"
       },
       {
-        "heading": "近期事件与舆情",
-        "body": "苹果近期被媒体提及与Cloudflare服务中断事件相关，暴露其对第三方云基础设施的依赖；同时也有报道聚焦其在被动基金持仓中的权重，以及相关股息现金流话题。整体舆情呈现多空观点并存的格局，缺乏单一明确催化剂"
+        "heading": "多空观点",
+        "body": "看多逻辑主要集中在苹果作为超大型科技公司的现金流确定性、生态黏性以及在端侧AI应用上的潜在增量机会，部分知名投资人的持续关注也被视为对公司长期价值的某种背书。看空或谨慎的声音则主要围绕估值水平是否已充分反映未来增长预期，以及部分知名投资者近期减持行为所反映出的获利了结倾向。整体来看，市场对苹果的分歧更多体现在估值合理性与增长可持续性的平衡上，而非对公司基本面本身的根本质疑。"
       },
       {
-        "heading": "风险与展望",
-        "body": "宏观层面，美联储利率决议及政治层面对联储决策的干预报道可能影响整体科技股估值；行业层面，英伟达等公司在AI叙事中的市值提升可能分散市场对苹果的关注度；公司层面，第三方基础设施依赖及消费电子周期性需求仍是需持续观察的风险点。整体来看，多空分歧并存，需结合后续财报及宏观数据进一步评估"
+        "heading": "风险因素",
+        "body": "主要风险包括：宏观与地缘政治层面，中东地区局势、全球能源价格波动、中美贸易与科技政策（如相关车辆与芯片领域的限制性措施）可能通过供应链成本或终端需求间接传导至苹果业务；货币政策层面，美联储利率路径及其对消费电子需求和成长股估值中枢的影响仍存在不确定性；此外，AI相关资本开支是否出现「平台期」或收缩的担忧也在近期科技股报道中反复出现，若该担忧蔓延至消费电子需求端，可能对苹果的增长预期产生扰动。"
+      },
+      {
+        "heading": "可比公司参考",
+        "body": "在超大型科技与AI生态相关公司中，微软、谷歌母公司Alphabet以及英伟达常被作为苹果的可比参照对象，分别代表了云计算与企业软件、广告与AI模型、AI芯片与算力基础设施等不同but相关联的增长叙事，便于投资者在比较估值水平、增长驱动因素和风险敞口时建立参考框架。"
       }
     ],
     "comparables": [
       {
-        "ticker": "NVDA",
-        "name": "英伟达",
-        "note": "近期市值一度反超苹果，是AI算力叙事中的核心受益者，与苹果在全球市值排名上形成直接对比"
-      },
-      {
         "ticker": "MSFT",
         "name": "微软",
-        "note": "同为全球市值最高的科技公司之一，在被动指数基金（如VGT）中与苹果并列为重仓权重股"
+        "note": "云计算与企业软件龙头，AI基础设施投入规模大，常与苹果同列超大型科技股估值比较对象"
       },
       {
         "ticker": "GOOGL",
-        "name": "Alphabet（谷歌母公司）",
-        "note": "同属大型科技平台公司，在AI布局与服务生态方面与苹果存在竞争与对比关系"
+        "name": "Alphabet",
+        "note": "广告与AI模型业务为核心，近期被部分报道列为AI投资重点关注对象之一"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "note": "AI芯片与算力龙头，其CEO黄仁勋近期公开言论涉及对苹果的评价，两者在AI生态叙事上存在交叉关注"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-09T05:25:20.641865Z"
+    "generatedAt": "2026-12-10T09:19:20.407383Z"
   },
   "news": [
     {
-      "id": "AAPL-144431124",
-      "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+      "id": "AAPL-144487597",
+      "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-10",
+      "url": "https://finnhub.io/api/news?id=5aef0c6f6afe6783779d354db69d6d110715ca188a478097ded06d77af37bd7c",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "AAPL-144470786",
+      "title": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
       "source": "Yahoo",
       "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=82d4ecc5659ceba3b2725583eb7e6f21ebd881b961895d26f526136e5ca1439f",
+      "url": "https://finnhub.io/api/news?id=3056344ac8e5338f7aa311c5122348efe427bd1789cedf7a3b440691e9ea9cbc",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144431125",
-      "title": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+      "id": "AAPL-144470787",
+      "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
       "source": "Yahoo",
       "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=b0ce9eabbc81cc8d4be9c09745699bde76e07f40b9df82a66816148e82c58487",
+      "url": "https://finnhub.io/api/news?id=a076b7240cf3c439db18846f60fc9ef4d629ce89e71d299176e74a67409d76b8",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144429229",
-      "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+      "id": "AAPL-144470785",
+      "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
       "source": "Yahoo",
       "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=ed19feba6c87edb2e40aa7789b37f6270e45ea024713579030508396c6f7a2f4",
+      "url": "https://finnhub.io/api/news?id=6ba1e7e76a92a3ade32dc323e8b419b8e8cb6edaf988bb2ab3dec1a9a28425d1",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144428449",
-      "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+      "id": "AAPL-144470788",
+      "title": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
       "source": "Yahoo",
       "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=c88babe05fb2c8559442dd254594c5f2462b15e6dd061c91ccb0f9379b798670",
+      "url": "https://finnhub.io/api/news?id=2c85072cffc6c6d6075419bcb4f79a20d060fa082c4024eafaa71849f1716372",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144425031",
-      "title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+      "id": "AAPL-144470789",
+      "title": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-08",
-      "url": "https://finnhub.io/api/news?id=c6fc440e73d9af8a9c2a7b95b2b4e06b794535fc7fd02e1ce54a3c09d63f8e11",
-      "tags": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "AAPL-144425032",
-      "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-08",
-      "url": "https://finnhub.io/api/news?id=82bf56c54c766c817e09eb05bfd77112a9d8d026f3904e0213d82a6a3a2766e2",
+      "publishedAt": "2026-12-09",
+      "url": "https://finnhub.io/api/news?id=ccbe54b6b0f0ce399d3ba13f00e30d40e1a9fb4220f869b57cc7f15917743a66",
       "tags": [
         "AAPL"
       ]

@@ -3,21 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 129.86,
-  "change5dPct": -17.1,
-  "changeYtdPct": -37.6,
-  "marketCap": "$3.13T",
-  "pe": 13.9,
+  "price": 132.82,
+  "change5dPct": -12.5,
+  "changeYtdPct": -33.7,
+  "marketCap": "$3.20T",
+  "pe": 13.8,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-09",
-      "o": 210.62,
-      "h": 211.4,
-      "l": 199.34,
-      "c": 208.19
-    },
     {
       "t": "2026-06-10",
       "o": 204.43,
@@ -899,132 +892,144 @@
       "h": 132.93,
       "l": 128.75,
       "c": 129.86
+    },
+    {
+      "t": "2026-12-09",
+      "o": 129.96,
+      "h": 134.39,
+      "l": 128.76,
+      "c": 132.82
     }
   ],
   "thesis": {
     "bull": [
-      "AI算力需求依旧强劲，云厂商持续上调资本开支指引，Blackwell及后续平台在数据中心GPU市场的订单可见度较高，为英伟达营收和盈利提供支撑",
-      "公司通过对Coherent等上游厂商的策略性投资，在EML/UHP激光器、光学互联及HBM先进封装供应链中掌握关键话语权，供给端护城河持续强化",
-      "在美国政治层面，英伟达被部分议员和白宫定位为「超级智能竞赛」中的战略资产，特朗普公开表态支持，佩洛西在2025至2026年多次新建NVDA多头头寸，显示部分政治内部人士维持看多立场"
+      "英伟达在数据中心GPU与AI加速器市场仍保持事实上的垂直整合优势，CUDA生态和网络互联（NVLink/Infiniband）构成较深的护城河，广达、台积电等供应链伙伴持续扩产，台积电11月营收同比大增64%显示上游晶圆产能仍在爬坡，侧面印证AI硬件需求未见明显退坡",
+      "国会议员对冲基金持仓披露显示佩洛西在2025年底至2026年初多次新建NVDA多头仓位，叠加特朗普在社交媒体上公开为英伟达辩护、反对参议院对其业务的限制性提案，显示公司在政治层面仍获得一定支持，短期内面临的出口管制等政策风险被部分抵消",
+      "存储芯片供应商已将2026年第四季度DRAM合约价环比上调约20%，HBM与服务器DRAM涨幅最大，这通常被解读为下游AI服务器需求旺盛、整体产业链仍处于供不应求状态，对英伟达的平台级销售具有间接支撑"
     ],
     "bear": [
-      "国会内部对英伟达对华芯片出口政策存在明显分歧，部分参议员推动限制措施，若出口管制进一步收紧，将直接冲击其在中国及相关市场的收入预期",
-      "跟踪者交易记录显示佩洛西在新建多头的同时也多次出现trim与exit记录（如2025年12月及2024年12月），说明即便是长期看多的政治内部人士也在阶段性获利了结，提示当前估值已不便宜",
-      "上游供应链持续吃紧，DRAM/HBM合约价格环比上涨约两成，光学DSP与CW激光器产能被谷歌等大客户提前锁定，叠加谷歌、OpenAI等核心客户加速自研ASIC（如TPU），长期存在需求替代与毛利率被侵蚀的双重风险"
+      "知名空头迈克尔伯里公开质疑英伟达对客户的「延迟付款/供应商融资」安排，认为存在收入质量和客户集中度风险，尽管部分分析师（如Gene Munster）将最新10-Q中的披露视为利好，市场对这一会计与融资安排的解读仍存在明显分歧",
+      "多篇近期评论文章（如「半导体与AI：这场火车事故已经玩过头了」「读懂这轮AI抛售」「超大规模云厂商远没有你想象的那么安全」）集中质疑AI资本支出的可持续性，Vertiv因AI支出担忧一周下跌12%，显示市场开始担忧云厂商资本开支可能出现「平台期」甚至放缓，这会直接冲击英伟达的订单增长预期",
+      "ARK Invest等部分知名机构投资者近期减持NVDA（同时减持AMD、PLTR等AI相关标的），转而加仓其他主题个股，叠加佩洛西披露中也存在部分仓位的退出/减持记录，显示即便在长期看多者中，获利回吐或仓位再平衡的声音正在增多"
     ],
     "watch": [
-      "美联储12月议息会议结果及后续政策路径，对纳斯达克及高估值成长科技股的影响，近期科技股已出现明显回调",
-      "DRAM、HBM及光学元件（GaAs衬底、CW激光器）供给紧张与价格上涨的演变节奏，以及谷歌、OpenAI等大客户在光模块与激光器产能上的锁定行为是否持续升级",
-      "国会及白宫在对华芯片出口限制问题上的最新立法博弈，特别是参议员推动限制措施与总统公开表态支持英伟达之间的张力走向"
+      "美国政府正在调查AWS、微软是否在客户合规审查上存在漏洞，变相使中国企业绕道获取英伟达等先进AI芯片与模型的访问权限，若调查升级可能引发新一轮出口管制收紧，需持续关注相关监管动态",
+      "社交媒体上有分析指出谷歌等超大规模云厂商正通过锁定全球大部分光学收发器/DSP产能及GaAs衬底供应来为自身AI基础设施建立壁垒，这种「卡脖子」行为可能重塑数据中心光互联供应链格局，进而影响英伟达服务器方案的交付节奏和成本结构，需关注后续产能分配进展",
+      "Marvell以约115亿美元收购Lumentum并押注AI连接线/光模块业务，同时博通CEO对AI基础设施需求表态积极，这些竞争对手在网络互联环节的动作可能影响英伟达NVLink/以太网方案的市场份额，需跟踪后续产品与客户导入进展"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "英伟达是全球领先的GPU与AI加速计算平台供应商，产品线覆盖数据中心、游戏、专业视觉与自动驾驶等领域，当前核心增长引擎为面向超大规模云厂商的数据中心GPU及配套网络互联方案。公司市值长期位居全球前列，被市场视为本轮AI基础设施建设周期中最核心的受益标的之一"
+        "body": "英伟达是全球数据中心GPU与AI加速计算平台的主导供应商，产品线覆盖训练与推理芯片、高速互联（NVLink、Infiniband）、软件生态（CUDA）及系统级解决方案。公司收入高度集中于数据中心/AI业务，主要客户为微软、谷歌、亚马逊、Meta等超大规模云厂商，以及通过代工伙伴台积电实现的先进制程产能绑定。"
       },
       {
-        "heading": "业务与竞争格局",
-        "body": "数据中心业务占公司营收主体，Blackwell及后续平台持续放量，客户集中在微软、谷歌、亚马逊、Meta等大型云厂商。竞争层面，AMD、博通（AVGO）、Marvell（MRVL）等厂商在GPU及定制ASIC网络芯片上形成追赶，谷歌、OpenAI等客户亦在加速自研芯片，长期竞争格局存在边际变化的可能"
+        "heading": "增长驱动与基本面",
+        "body": "台积电11月销售额同比大增64%显示先进制程产能利用率维持高位，为英伟达新一代芯片出货提供支撑；但围绕最新10-Q披露的供应商融资/延迟付款安排，市场出现分歧：部分分析师（Gene Munster）视为积极信号，而迈克尔伯里等空头则质疑其收入质量与客户集中度风险，这一会计细节正成为多空交锋的焦点。"
       },
       {
-        "heading": "财务与估值",
-        "body": "公司近年营收和利润增速显著高于半导体行业平均水平，自由现金流充沛，但当前估值已充分反映市场对AI算力长期高增长的预期，对营收不及预期或毛利率波动较为敏感。近期纳斯达克科技股整体回调，反映市场对高估值成长股的risk-off情绪有所升温"
+        "heading": "供应链与产能",
+        "body": "存储芯片价格（DRAM、HBM）在2026年第四季度出现约20%的环比上涨，反映上游供应紧张，对英伟达系统级产品的成本和供货节奏均有影响。同时有市场观察指出谷歌等云厂商正主动锁定光学DSP和GaAs衬底产能，试图在光互联环节建立自身议价权，这类「上游卡位」行为若扩散，可能改变英伟达及其生态伙伴在数据中心网络环节的供应链话语权。"
       },
       {
-        "heading": "政策与监管",
-        "body": "对华出口管制是影响公司中国区收入的核心变量，国会内部对相关限制存在分歧，部分参议员推动收紧措施，而白宫及总统本人则多次公开表态支持英伟达的战略地位。此外，中国已批准部分美国镓出口，供应链地缘政治因素仍在持续演变中"
+        "heading": "政策与地缘政治风险",
+        "body": "美国国会内部对英伟达的态度出现分化：特朗普公开反对部分参议员对英伟达业务的限制性立场，称其为「变革性公司」；同时美国政府正调查AWS、微软是否存在合规漏洞使中国企业变相获取先进AI芯片与模型访问权限，相关调查结果可能进一步影响对华芯片出口政策，是未来数月需要重点关注的政策变量。"
       },
       {
-        "heading": "跟踪者动向解读",
-        "body": "公开披露显示，佩洛西在2024年末至2026年初多次新建NVDA多头头寸，同期也存在trim及exit记录，呈现「逢高部分兑现、逢低新建」的交易模式，并非单向持续加码。社交媒体层面，多位关注半导体供应链的观察者聚焦DRAM/HBM涨价、光学元件产能争夺等中游供给侧变量，这些因素可能通过成本端影响英伟达及其客户的盈利能力"
+        "heading": "资金与持仓动向",
+        "body": "国会议员层面，佩洛西在2025年底至2026年初的披露中呈现「新建多头为主、同时存在部分减持」的混合信号，并非单边加仓。机构层面，ARK Invest近期减持NVDA等AI相关标的转而加仓其他主题股票，显示部分长期成长型投资者在高位选择再平衡仓位，而非一致性看多。社交媒体上的供应链分析师则更多聚焦产业基本面（存储涨价、光学产能争夺），整体情绪偏向观察而非明确多空表态。"
       },
       {
-        "heading": "风险总结",
-        "body": "综合来看，英伟达的多空分歧主要集中在三方面：一是对华出口政策的不确定性，二是上游关键材料（HBM、光学元件）供给瓶颈是否侵蚀毛利，三是核心客户自研芯片对长期需求结构的潜在冲击。叠加当前偏高的估值水平，短期内若宏观流动性或AI资本开支预期出现边际变化，股价波动可能被放大"
+        "heading": "估值与风险总结",
+        "body": "当前市场围绕AI资本支出可持续性的辩论趋于激烈，「半导体与AI抛售」「超大规模云厂商没那么安全」等评论反映部分投资者担忧云厂商资本开支可能见顶或放缓，这是英伟达估值面临的核心风险点。与此同时，产业链数据（台积电销售、存储涨价）仍指向短期需求未明显转弱。总体而言，公司面临的是「短期产业数据偏强、长期资本开支可持续性与政策监管存在不确定性」的多空交织局面，投资者需持续跟踪云厂商资本开支指引、出口管制调查进展及10-Q中融资安排的后续披露。"
       }
     ],
     "comparables": [
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices",
-        "note": "数据中心GPU及加速计算领域的直接竞争对手，追赶英伟达的生态护城河"
+        "note": "数据中心GPU/AI加速器的主要竞争对手，近期同样被ARK Invest减持，可用于观察资金在AI硬件板块内部的轮动"
       },
       {
         "ticker": "AVGO",
-        "name": "Broadcom",
-        "note": "在定制ASIC及网络互联芯片领域对英伟达的通用GPU方案构成替代性竞争"
+        "name": "Broadcom Inc",
+        "note": "定制AI芯片（ASIC）与网络互联供应商，CEO近期对AI基础设施需求表态积极，是英伟达在网络互联和定制芯片领域的潜在竞争与合作对象"
+      },
+      {
+        "ticker": "TSM",
+        "name": "台湾积体电路制造公司",
+        "note": "英伟达最主要的晶圆代工伙伴，其月度销售数据是观察英伟达产能与需求的重要先行指标"
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "note": "押注以太网AI网络与定制芯片，近期在光互联及Cable产品上与英伟达供应链生态存在竞合关系"
+        "note": "通过收购Lumentum加码AI连接线与光模块业务，是英伟达数据中心网络互联生态中的重要供应链参与者兼潜在竞争者"
       },
       {
-        "ticker": "MU",
-        "name": "Micron Technology",
-        "note": "HBM及DRAM核心供应商，其涨价趋势直接影响英伟达的成本结构，是上游供应链观察的重要标的"
+        "ticker": "GOOGL",
+        "name": "Alphabet Inc",
+        "note": "既是英伟达的大客户，也在自研TPU及锁定光学/衬底产能方面展现出对上游供应链议价权的争夺，是观察超大规模云厂商资本开支与自研芯片替代趋势的关键标的"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-09T05:23:04.680344Z"
+    "generatedAt": "2026-12-10T09:16:38.179120Z"
   },
   "news": [
     {
-      "id": "NVDA-144431124",
-      "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+      "id": "NVDA-144487613",
+      "title": "GE Vernova Expects $250 Billion in Orders Waiting to Be Filled by the End of 2027. Here's What That Could Mean for the Stock.",
       "source": "Yahoo",
-      "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=82d4ecc5659ceba3b2725583eb7e6f21ebd881b961895d26f526136e5ca1439f",
+      "publishedAt": "2026-12-10",
+      "url": "https://finnhub.io/api/news?id=1c8c0ccc3ebe7a5575db6c506a5055d92bc4156dab134cef664ab3cc806004b5",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144431135",
-      "title": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
+      "id": "NVDA-144487597",
+      "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
       "source": "Yahoo",
-      "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=7fa9dfa5ee77f652fe36e04772608c2ce785a654486214af3ef3a453162ad752",
+      "publishedAt": "2026-12-10",
+      "url": "https://finnhub.io/api/news?id=5aef0c6f6afe6783779d354db69d6d110715ca188a478097ded06d77af37bd7c",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144431134",
-      "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
+      "id": "NVDA-144487608",
+      "title": "Michael Burry Names His Suspect In Nvidia’s Pay-Later Mystery — Gene Munster Calls The 10-Q A ‘Material Positive’",
       "source": "Yahoo",
-      "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=75280a10f26fef86c0602fb32d1a54ab8d885a70bb2ff65d7ca83396e31d4740",
+      "publishedAt": "2026-12-10",
+      "url": "https://finnhub.io/api/news?id=d26cf69ccc6124aaf1e26035f37b1c863337028097b155c4e3bbd962facaf350",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144431137",
-      "title": "Trump's Consumer Watchdog Has Imposed Just $1 in Penalties, House Democrats Say. What Has It Cost Americans?",
+      "id": "NVDA-144487609",
+      "title": "Broadcom CEO Hock Tan Just Delivered Great News for AI Investors",
       "source": "Yahoo",
-      "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=01271bfbd34f583e4ac897d90b936e225cf9cea9c69c3dfa190985338956f9ba",
+      "publishedAt": "2026-12-10",
+      "url": "https://finnhub.io/api/news?id=cca3206f1ca7352292f48effbc9c4a1bd45889a89da818ffc4da423d2d468e2d",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144430058",
-      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+      "id": "NVDA-144487579",
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much by the end of 2027",
       "source": "Yahoo",
-      "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=5c49571a475b51d8492c60c0fd80466948f40acac0ff0705cf9a1624685a7346",
+      "publishedAt": "2026-12-10",
+      "url": "https://finnhub.io/api/news?id=01686437fd94167b0a25469b8287d288f387a3850a7dc6b54aff7eaf92d06eb4",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144430072",
-      "title": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+      "id": "NVDA-144485939",
+      "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
       "source": "Yahoo",
-      "publishedAt": "2026-12-09",
-      "url": "https://finnhub.io/api/news?id=f964c8dab6b0328e0be9c20d9ea5c5ab1d2ad8e364a32ae13a39b3f7c54d5bed",
+      "publishedAt": "2026-12-10",
+      "url": "https://finnhub.io/api/news?id=24dc7a740d2399b8abdef18d8a4b1d6b95bde21264cc6dee1cb2629b94624e96",
       "tags": [
         "NVDA"
       ]
