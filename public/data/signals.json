@@ -365,6 +365,31 @@
   {
     "personId": "trump",
     "type": "social",
+    "asOf": "2026-12-10",
+    "sentiment": "watch",
+    "excerpt": "THE FED IS KILLING THE MARKET!!! President DJT",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117764851076599104",
+    "ticker": "",
+    "topics": [
+      "美联储/利率"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
+    "asOf": "2026-12-10",
+    "sentiment": "watch",
+    "excerpt": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, a",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117763600257404139",
+    "ticker": "",
+    "topics": [
+      "美联储/利率",
+      "大盘/宏观"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
     "asOf": "2026-12-09",
     "sentiment": "watch",
     "excerpt": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used t",
@@ -426,16 +451,44 @@
     ]
   },
   {
-    "personId": "trump",
+    "personId": "musk",
     "type": "social",
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-11",
     "sentiment": "watch",
-    "excerpt": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 ",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117729446464084522",
-    "ticker": "TSM",
-    "topics": [
-      "AI/芯片"
-    ]
+    "excerpt": "Tesla has superhuman vision",
+    "postUrl": "https://x.com/elonmusk/status/2131301200020848782",
+    "ticker": "TSLA",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-10",
+    "sentiment": "watch",
+    "excerpt": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: ",
+    "postUrl": "https://x.com/aleabitoreddit/status/2131183143814357063",
+    "ticker": "AAPL",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-10",
+    "sentiment": "watch",
+    "excerpt": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: ",
+    "postUrl": "https://x.com/aleabitoreddit/status/2131183143814357063",
+    "ticker": "MU",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-10",
+    "sentiment": "watch",
+    "excerpt": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: ",
+    "postUrl": "https://x.com/aleabitoreddit/status/2131183143814357063",
+    "ticker": "SKHY",
+    "topics": []
   },
   {
     "personId": "serenity",
@@ -782,42 +835,6 @@
     "postUrl": "https://x.com/aleabitoreddit/status/2129209352020275701",
     "ticker": "GOOGL",
     "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-04",
-    "sentiment": "watch",
-    "excerpt": "Holy... I never thought we'd see $45K $BTC and $1.4K Ethereum again.\n\nTreasury companies like $MSTR are hurting even more\n\nWhat's the sentiment in chat around the ongoing crypto crash? https://t.co/Zyfgi0aHRg",
-    "postUrl": "https://x.com/aleabitoreddit/status/2128990047374565635",
-    "ticker": "BTC",
-    "topics": [
-      "加密"
-    ]
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-04",
-    "sentiment": "watch",
-    "excerpt": "Holy... I never thought we'd see $45K $BTC and $1.4K Ethereum again.\n\nTreasury companies like $MSTR are hurting even more\n\nWhat's the sentiment in chat around the ongoing crypto crash? https://t.co/Zyfgi0aHRg",
-    "postUrl": "https://x.com/aleabitoreddit/status/2128990047374565635",
-    "ticker": "MSTR",
-    "topics": [
-      "加密"
-    ]
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-04",
-    "sentiment": "watch",
-    "excerpt": "Woah, Shkreli claimed OpenAI shared P=BQP with US intelligence.\n\nHe’s also reporting:\n\n- P-256 CURVE has a practical break \n- ECDLP broken\n- Practical path to breaking elliptic curves is coming.\n\nBitcoin apparently didn’t like this news tod",
-    "postUrl": "https://x.com/aleabitoreddit/status/2128974579301589335",
-    "ticker": "",
-    "topics": [
-      "加密"
-    ]
   },
   {
     "personId": "jensen",
