@@ -3,21 +3,14 @@
   "name": "Bloom Energy",
   "exchange": "NYSE",
   "sector": "清洁能源",
-  "price": 180.31,
-  "change5dPct": -20.6,
-  "changeYtdPct": -27.6,
-  "marketCap": "$53.3B",
-  "pe": 104.0,
+  "price": 175.94,
+  "change5dPct": -18.4,
+  "changeYtdPct": -32.4,
+  "marketCap": "$52.0B",
+  "pe": 100.6,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
-    {
-      "t": "2026-06-11",
-      "o": 239.71,
-      "h": 252.82,
-      "l": 232.82,
-      "c": 248.88
-    },
     {
       "t": "2026-06-12",
       "o": 246.0,
@@ -899,133 +892,139 @@
       "h": 194.8,
       "l": 179.81,
       "c": 180.31
+    },
+    {
+      "t": "2026-12-11",
+      "o": 180.0,
+      "h": 181.33,
+      "l": 170.91,
+      "c": 175.94
     }
   ],
   "thesis": {
     "bull": [
-      "AI 数据中心对现场供电需求强劲：调研显示过半企业在推进现场供电，Bloom 的固体氧化物燃料电池可绕开电网接入瓶颈；德州电网运营商剔除18个数据中心项目也凸显并网排队的稀缺性，利好自带电源方案",
-      "业绩与股价动能强：今年以来股价已翻倍以上，有分析师上调评级并认为上行空间被低估；近期两大客户贡献约69%营收，说明大客户订单规模与落地能力在放大",
-      "政策与资金面存在潜在支撑：美国众议院推动结束对伊战争、油价下挫，若地缘风险缓和可能降低宏观不确定性；Nvidia 10-Q 与博通强劲财报在一定程度上缓解了市场对 AI 资本开支的担忧",
-      "跟踪者动向偏多：佩洛西相关披露显示 2026年7月24日与28日有两笔新建仓买入 BE，可作为情绪参考，但披露存在滞后且不代表基本面结论"
+      "AI 数据中心对现场供电的需求强劲，Bloom 固体氧化物燃料电池可绕开电网并网瓶颈，快速部署，订单与产能扩张故事获市场认可，近期有分析称股价已大幅上涨并上调目标价",
+      "佩洛西披露于2026年7月24日及28日两次新建仓买入 BE（PTR 文件，2026-08-21 披露），被部分投资者视为政策与AI基础设施主题的正面信号，但仅为披露信息且存在滞后",
+      "Broadcom、Coherent 等 AI 链公司近期业绩与分析师评论显示 AI 资本开支仍在增长，若数据中心建设延续，对 BE 的需求侧形成支撑"
     ],
     "bear": [
-      "客户集中度极高：两大客户占上季度营收约69%，任一客户推迟或削减订单都会显著冲击收入，可见性与议价能力存疑",
-      "估值与情绪脆弱：股价已大幅上涨，有数据称交易价格约为 GuruFocus 公允价值的三倍；在 AI 融资担忧、美联储偏鹰的环境下，近期单日跌幅达6%至7%，高贝塔属性明显",
-      "AI 需求链条存在不确定性：Nvidia 警告 AI 建设者在获取土地与电力上面临困难，Ciena、Credo 等 AI 网络股同步下挫，若超大规模厂商削减资本开支，Bloom 的订单增长逻辑会被削弱"
+      "估值与波动：股价在上涨后对市场情绪高度敏感，新闻显示近期在大盘上涨时仍下跌，AI 板块抛售时回撤风险较大",
+      "AI 周期担忧升温：有观点称 AI 交易最好的时期已过，OpenAI 波动、芯片需求订单削减传闻等可能拖累数据中心投资，进而影响 BE 订单",
+      "公司历史上盈利能力与现金流较弱，规模扩张依赖资本投入与融资，天然气成本、监管与竞争（燃气轮机、其他分布式电源）也可能压缩利润率"
     ],
     "watch": [
-      "客户集中度变化与新签订单：关注除前两大客户以外的新客户占比、积压订单及交付节奏",
-      "毛利率与现金流：关注产能扩张、成本下降与盈利能力能否随收入规模同步改善，以及融资与稀释情况",
-      "宏观与 AI 资本开支信号：美联储利率路径、债券收益率、超大规模厂商资本开支指引，以及电网并网政策与现场供电监管变化"
+      "季度订单、积压订单与交付节奏，以及大客户（数据中心、能源公司）合同的落地与续约情况",
+      "毛利率、自由现金流、产能扩张进度及是否需要再融资或稀释股权",
+      "AI 资本开支趋势（大型云厂商指引、OpenAI 等融资动态）、利率与天然气价格走势，以及后续政治人物持仓披露变化"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Bloom Energy 是美国固体氧化物燃料电池（Bloom Energy Server）制造商，产品可为数据中心、工业与商业用户提供现场分布式发电，燃料可用天然气或氢气。近年业务重心明显向 AI 数据中心供电倾斜。"
+        "body": "Bloom Energy 是美国固体氧化物燃料电池（SOFC）系统制造商，产品称为 Energy Server，可用天然气或氢气等燃料在现场发电，主要客户包括数据中心、零售、制造业及公用事业相关企业。公司商业模式包括设备销售、服务合同与部分融资租赁安排。"
       },
       {
-        "heading": "近期催化与市场情绪",
-        "body": "近期市场整体风险偏好下降，AI 相关股票随美联储偏鹰预期与 AI 融资忧虑而回调，Bloom 单日下跌约6%至7%，但年内累计涨幅仍超过一倍。同时有调研与分析文章强调现场供电趋势，也有分析师上调评级，多空叙事并存。"
-      },
-      {
-        "heading": "多头逻辑",
-        "body": "多头认为电网并网周期长、容量紧张，数据中心运营商愿意为快速可得的现场电源付费；德州电网剔除部分数据中心项目、Nvidia 提示土地与电力获取困难，都被视为对 Bloom 方案的需求佐证。大客户订单带来收入放量，若产能与成本改善兑现，盈利弹性可期。"
-      },
-      {
-        "heading": "空头逻辑",
-        "body": "空头关注营收高度集中于两大客户、估值显著高于部分公允价值模型，以及股价对 AI 情绪的高度敏感。若 AI 资本开支放缓或融资环境收紧，需求与估值可能同时承压；此外燃料电池相较并网电力的成本、燃料价格与监管变化也构成不确定性。"
+        "heading": "近期动态与市场情绪",
+        "body": "近期新闻显示 BE 股价呈现高波动：一方面有文章提到其年内涨幅显著并讨论下一个目标价，另一方面也有报道称其在大盘上涨时下跌，并讨论其在抛售中的风险。整体市场处于 AI 主题分歧阶段，科技股有反弹也有明显回撤。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "披露显示佩洛西相关交易于2026年7月24日和28日新增 BE 多头仓位，倾向看多。此类披露通常滞后于交易，且受申报区间与个人配置偏好影响，仅宜作为市场情绪的辅助参考，不构成对公司基本面的验证。"
+        "body": "据披露文件，佩洛西相关交易于2026年7月24日和28日买入 BE，均标记为新建仓，披露日为2026年8月21日。需注意此类披露有最长45天延迟，交易规模为区间值，且不代表后续仍持有，也不构成对基本面的验证。"
+      },
+      {
+        "heading": "多头逻辑",
+        "body": "多头认为电网并网周期长、电力短缺，AI 数据中心需要快速上线的自备电源，Bloom 的技术路径成熟且可模块化扩产，订单能见度较高。若产能扩张与成本下降兑现，营收增速与利润率有改善空间。"
+      },
+      {
+        "heading": "空头逻辑",
+        "body": "空头认为当前估值已计入较高增长预期，对 AI 资本开支周期高度敏感；若云厂商放缓投入或融资环境收紧，订单可能延后。此外燃气价格、补贴政策变化、竞品技术以及公司盈利质量与资本开支压力，也是主要不确定因素。"
       },
       {
         "heading": "风险与不确定性",
-        "body": "主要风险包括客户集中、订单与交付的季度波动、AI 产业链情绪逆转、宏观利率与美联储路径、地缘政治引发的能源价格变动，以及技术与成本竞争。信息来源以新闻标题为主，细节需结合公司财报与公告进一步核实。"
+        "body": "主要不确定性包括宏观与地缘因素（油价、中东局势）、利率变化、AI 板块情绪反转、政策与税收抵免调整，以及公司执行风险。以上信息来源于公开新闻与披露，未经独立核实，不构成投资建议。"
       }
     ],
     "comparables": [
       {
         "ticker": "GEV",
         "name": "GE Vernova",
-        "note": "燃气轮机与电力设备供应商，同样受益于数据中心电力需求，但业务体量更大、客户更分散"
+        "note": "燃气轮机与电力设备龙头，同样受益于数据中心电力需求，规模更大、业务更多元"
       },
       {
         "ticker": "CAT",
         "name": "Caterpillar",
-        "note": "提供数据中心备用与现场发电设备（发电机组、燃气发电），与 Bloom 在现场供电领域存在竞争"
+        "note": "提供数据中心备用与现场发电设备（发电机组、燃气轮机），近期股价大幅回落，可作为分布式电源竞争与情绪参照"
       },
       {
         "ticker": "PLUG",
         "name": "Plug Power",
-        "note": "氢能与燃料电池同业，技术路线相近，但盈利状况与客户结构差异明显"
+        "note": "同属氢能与燃料电池板块，商业化与盈利压力可作对比"
       },
       {
         "ticker": "VRT",
         "name": "Vertiv",
-        "note": "数据中心电力与散热基础设施供应商，与 AI 资本开支周期高度相关，可作为需求端对比"
+        "note": "数据中心电力与散热基础设施供应商，反映 AI 数据中心资本开支需求"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-11T10:49:32.514425Z"
+    "generatedAt": "2026-12-12T10:55:16.215697Z"
   },
   "news": [
     {
-      "id": "BE-144529509",
-      "title": "Bloom Energy: I May Have Underestimated The Upside (Rating Upgrade)",
-      "source": "SeekingAlpha",
+      "id": "BE-144546351",
+      "title": "Bloom Energy (BE) Stock Sinks As Market Gains: Here's Why",
+      "source": "Yahoo",
       "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=0f2d5732fffebfdd446a4ddf9aa903dc6bee7938ca4b418a3f895d50eea891ff",
+      "url": "https://finnhub.io/api/news?id=816476863d99748c1c45ebc1d5070f3c04288adb9d5990a378c34a464b96f849",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144510304",
-      "title": "Bloom Energy (BE) Survey Finds More Than Half Of Firms Pursuing Onsite Power",
+      "id": "BE-144545123",
+      "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
       "source": "Yahoo",
-      "publishedAt": "2026-12-10",
-      "url": "https://finnhub.io/api/news?id=7c5f296885c7c8380a3bb996b9c40e2613aaa50af1e39a26ba0207b67840db0c",
+      "publishedAt": "2026-12-11",
+      "url": "https://finnhub.io/api/news?id=6c5d0bf7dc1b4914706c9e2b2c2ecd3e57efc0ff4974efc2893cb13868a1f9b3",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144510305",
-      "title": "2 Customers Made Up 69% of Bloom Energy's Revenue Last Quarter. Is That a Warning Sign or a Moat?",
+      "id": "BE-144537269",
+      "title": "Bloom Energy Stock Is Up Over 83%. Here’s the Next Price Target",
       "source": "Yahoo",
-      "publishedAt": "2026-12-10",
-      "url": "https://finnhub.io/api/news?id=29d0f4c36dc27ddb5f5253d1c2105950f1a6f13840020a327458fca41e3456c6",
+      "publishedAt": "2026-12-11",
+      "url": "https://finnhub.io/api/news?id=7a7481d3e74fa5f5b98518902017526ab7ea8b07d40251e434dd0d605fe9a50d",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144509045",
-      "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+      "id": "BE-144536256",
+      "title": "How Risky Is Bloom Energy Stock In A Sell-Off?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-10",
-      "url": "https://finnhub.io/api/news?id=c114688950f8949a5574dc5f32fe27782fab1c8481720f6e6ad065cb1e8114be",
+      "publishedAt": "2026-12-11",
+      "url": "https://finnhub.io/api/news?id=5ff9606287897627b22bf5d3e85466e8053bc7c4bf73596ff0db199535243304",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144508024",
-      "title": "Bloom Energy Slides 6% as the AI Trade Unravels, but the Fuel Cell Maker Has Still More Than Doubled This Year",
+      "id": "BE-144536078",
+      "title": "SpaceX Stock Is a Haven In This Brutal AI Selloff",
       "source": "Yahoo",
-      "publishedAt": "2026-12-10",
-      "url": "https://finnhub.io/api/news?id=da18ec3685f40f64c38051a8b50f4d605131b16a4ebec7ff259e6a63b78c8a6a",
+      "publishedAt": "2026-12-11",
+      "url": "https://finnhub.io/api/news?id=867c25aa31ed4e4f66db2cea71f70dbc3df8c2bab75a715cd52fb705f288c580",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144508025",
-      "title": "Bloom Energy Stocks Fall 3.42% While Trading Triple GuruFocus Fair Value",
+      "id": "BE-144536159",
+      "title": "Every OpenAI Wobble “Ultimately Does Hit Shares of Oracle,” per David Faber, Even With $130 Billion in Cash",
       "source": "Yahoo",
-      "publishedAt": "2026-12-10",
-      "url": "https://finnhub.io/api/news?id=e946f1381c2f497096db1e3111570c8a7639539585d63a30caf9c761aba6a1d6",
+      "publishedAt": "2026-12-11",
+      "url": "https://finnhub.io/api/news?id=f1557db29db4e3f0fc6f12d32e611d4c8e9f5c07b63b413549f7722328b370b5",
       "tags": [
         "BE"
       ]

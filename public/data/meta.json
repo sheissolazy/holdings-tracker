@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:50:08Z",
+  "generatedAt": "2026-12-12T10:55:50Z",
   "mode": "live",
   "sources": {
     "13f": "SEC EDGAR",
@@ -22,11 +22,11 @@
   ],
   "health": {
     "x": "ok",
-    "checkedAt": "2026-12-11T10:50:08Z",
+    "checkedAt": "2026-12-12T10:55:50Z",
     "maobidao": {
-      "lastPost": "2026-12-09",
-      "daysSince": 2,
-      "stale": true
+      "lastPost": "2026-12-11",
+      "daysSince": 1,
+      "stale": false
     }
   },
   "counts": {

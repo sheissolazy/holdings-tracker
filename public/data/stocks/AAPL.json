@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 341.43,
-  "change5dPct": -1.6,
-  "changeYtdPct": 15.5,
-  "marketCap": "$4.96T",
-  "pe": 37.9,
+  "price": 338.65,
+  "change5dPct": -2.1,
+  "changeYtdPct": 16.3,
+  "marketCap": "$4.92T",
+  "pe": 37.5,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-11",
-      "o": 293.72,
-      "h": 297.0,
-      "l": 289.59,
-      "c": 295.63
-    },
     {
       "t": "2026-06-12",
       "o": 296.03,
@@ -899,132 +892,139 @@
       "h": 351.78,
       "l": 340.87,
       "c": 341.43
+    },
+    {
+      "t": "2026-12-11",
+      "o": 341.42,
+      "h": 342.35,
+      "l": 338.15,
+      "c": 338.65
     }
   ],
   "thesis": {
     "bull": [
-      "苹果生态与服务业务具备高粘性与高毛利，装机量庞大，带来持续、可预期的现金流；新闻中其市值仍居全球首位，Berkshire约760亿美元持仓也体现长期资金对其质量属性的认可",
-      "大规模回购与分红持续回馈股东，在市场因AI融资担忧与美联储偏鹰而波动时，被视为偏防御的「质量避风港」，相对AI基础设施链条的资本开支风险敞口较小",
-      "端侧AI与自研芯片有望驱动换机周期，同时不必像云厂商那样承担巨额算力资本开支，AI投入的财务压力相对可控"
+      "苹果年内股价上涨约29%，市值重回全球第一梯队，Dan Ives 等看多者将其列为2027年AI受益股，认为终端设备与服务生态具备AI变现空间",
+      "庞大的活跃设备基础与高粘性生态系统支撑服务业务持续增长，服务收入毛利率显著高于硬件，有助于提升整体利润率与现金流稳定性",
+      "在AI板块高波动、芯片股剧烈回撤的背景下，苹果相对偏防御的现金流属性与持续回购可能吸引追求稳健的资金"
     ],
     "bear": [
-      "估值处于高位，市值已被英伟达逼近，若利率上行或美联储转鹰，高估值质量股面临估值压缩；有观点提示拥挤的「质量避风港」易受债券轮动冲击",
-      "硬件销售仍占收入大头，增长依赖换机周期；中国市场竞争、供应链地缘风险以及关税与监管（应用商店抽成、搜索分成协议）可能压制利润率",
-      "AI战略相对云端对手偏保守，若端侧AI体验不及预期或依赖外部模型，可能削弱差异化；存储等零部件成本上行也可能挤压毛利"
+      "股价年内大幅上涨后估值已处于历史较高区间，对增长放缓或换机周期不及预期的容错空间收窄",
+      "AI产品进展与竞争对手相比的节奏、对第三方模型的依赖，以及存储等零部件成本上行，可能压制毛利率与产品差异化",
+      "监管压力（应用商店分成、反垄断）、关税与地缘风险（供应链集中于亚洲、中东局势与油价波动）可能影响服务收入与硬件成本"
     ],
     "watch": [
-      "下一季度财报中iPhone销量、服务收入增速与毛利率走向，以及中国区表现",
-      "美联储政策路径、长端利率与AI融资情绪对大型科技股估值的传导",
-      "监管与诉讼进展（应用商店政策、谷歌搜索分成），以及存储价格与供应链成本变化"
+      "下一季度iPhone销量与换机周期表现，以及中国市场需求和份额变化",
+      "服务业务增速、毛利率走势，以及应用商店相关监管与诉讼的结果",
+      "AI功能落地节奏与资本开支变化，以及存储等关键零部件价格对毛利率的影响"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果公司设计并销售iPhone、Mac、iPad、可穿戴设备，并经营App Store、iCloud、Apple Music、AppleCare及支付等服务业务，形成软硬件一体的封闭生态。公司以高端定位、品牌力和庞大活跃设备装机量著称，是全球市值最高的公司之一。"
+        "body": "苹果公司是全球领先的消费电子与服务企业，核心产品包括iPhone、Mac、iPad、可穿戴设备，以及App Store、iCloud、Apple Music、广告与支付等服务。公司依靠软硬件一体化的封闭生态建立品牌与用户粘性，并通过大规模回购与分红回馈股东。"
       },
       {
-        "heading": "商业模式与盈利结构",
-        "body": "收入由硬件与服务两大块构成：iPhone贡献最大份额，服务业务占比较小但毛利率显著更高，持续提升整体利润率。自研芯片、供应链管理与规模效应支撑盈利能力，同时通过回购降低股本，增厚每股收益。"
-      },
-      {
-        "heading": "近期市场环境",
-        "body": "近期新闻显示市场因美联储偏鹰与AI融资担忧而回落，AI相关个股波动加剧，债券获得避险买盘，被称为「质量避风港」的大型股也被提示存在向债券轮动的风险。苹果与英伟达的市值排名成为市场关注点，新闻称英伟达已居第二，仅次于苹果。"
+        "heading": "近期动态与市场情绪",
+        "body": "近期新闻显示，苹果年内涨幅约29%，Dan Ives 将其与亚马逊、微软、谷歌并列为2027年AI赢家；同时市场出现AI交易降温、芯片股波动加剧的讨论。11月下旬英伟达市值一度逼近苹果，使苹果的全球市值排名成为舆论焦点。整体情绪偏积极但对AI周期存在分歧。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "披露显示佩洛西家族相关申报在2024年底至2025年底多次出现苹果的卖出（减持）记录，2025年12月30日的申报同时含有新建仓与退出两类记录，方向并不一致，且披露存在滞后，信号意义有限。其他跟踪者提及苹果多为市值排名或行业话题，并非针对苹果基本面的明确观点。"
+        "body": "佩洛西披露的多份交易申报显示，其在2024年底至2025年底期间多次出现AAPL减持类交易，2025年12月30日另有一笔被标记为新建多头的记录，方向并不一致，可能涉及期权或不同账户操作，信号解读需谨慎。Serenity 的社交动态主要围绕存储器长期供货协议，仅作为观察项；Jensen Huang 相关内容多为媒体对其言论与苹果估值对比的报道，并非对苹果的直接判断。议员申报存在时滞，不宜视为实时信号。"
       },
       {
         "heading": "多空分歧",
-        "body": "多方强调现金流稳定、生态护城河、回购支撑和相对低的AI资本开支负担；空方关注高估值、硬件增长放缓、监管与关税压力以及AI落地节奏。分歧核心在于：苹果究竟是防御型质量资产，还是在利率与估值压力下同样脆弱的高估值大盘股。"
+        "body": "多方强调生态粘性、服务业务的高毛利、稳定现金流以及AI在终端侧的潜在变现；空方则指出年内涨幅后估值偏高、AI进展相对落后或依赖外部合作、监管与关税风险，以及存储涨价带来的成本压力。分歧核心在于：苹果是否能在AI周期中获得增量收入，还是主要作为避险型大盘权重股随市场估值波动。"
       },
       {
-        "heading": "风险与不确定性",
-        "body": "主要不确定性包括宏观利率与流动性、AI投资情绪反复、中国市场需求、供应链与地缘政治、反垄断及应用商店监管，以及存储等关键零部件价格波动。本分析基于公开信息，不构成投资建议，也不含任何买卖指令。"
+        "heading": "主要风险",
+        "body": "风险包括：换机周期延长与中国市场竞争加剧；应用商店分成与反垄断监管可能压缩服务利润；供应链集中于亚洲，受关税、地缘冲突及能源价格波动影响；存储等零部件涨价推高成本；以及整体市场对科技股估值重估带来的回撤风险。"
+      },
+      {
+        "heading": "后续观察要点",
+        "body": "建议关注下一次财报中的iPhone与服务收入增速、毛利率指引、中国区表现、AI功能的用户采用与商业化路径、资本回报规模，以及监管裁决与关税政策变化。同时留意市场风格在防御与周期因子之间的切换，对大市值科技股估值的影响。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
         "name": "微软",
-        "note": "同为超大型科技平台，软件与云业务占比更高，AI资本开支和变现路径与苹果的端侧策略形成对照"
+        "note": "同为大市值科技平台，AI变现路径更偏企业端与云服务，与苹果的终端消费路径形成对比"
       },
       {
         "ticker": "GOOGL",
-        "name": "Alphabet",
-        "note": "与苹果在移动系统、搜索分成和AI模型上既合作又竞争，监管风险相近"
+        "name": "谷歌（Alphabet）",
+        "note": "在移动操作系统与AI模型上与苹果既竞争又合作，同时与苹果存在搜索分成关系"
       },
       {
         "ticker": "NVDA",
         "name": "英伟达",
-        "note": "市值与苹果接近，AI算力龙头，受AI投资周期影响更大，估值与波动特征不同"
+        "note": "AI硬件核心受益者，市值与苹果竞逐全球前列，估值与周期波动性显著高于苹果"
       },
       {
         "ticker": "005930.KS",
         "name": "三星电子",
-        "note": "智能手机直接竞争对手，同时是苹果存储等零部件供应商，兼具竞争与供应链关系"
+        "note": "智能手机直接竞争对手，同时是存储器等关键零部件供应商"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-11T10:49:49.818084Z"
+    "generatedAt": "2026-12-12T10:55:32.463726Z"
   },
   "news": [
     {
-      "id": "AAPL-144530417",
-      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "id": "AAPL-144565489",
+      "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=f0bc43d7b1a800a4e2c72be0c1b3495a7f3869bb00ae38f013b8ce60faf90d84",
+      "publishedAt": "2026-12-12",
+      "url": "https://finnhub.io/api/news?id=32eea7da6b765eed706c5cd762473d0206b070e6b1282f131b2c5b8317b17b96",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144523607",
-      "title": "Does Board Refresh Change The Bull Case For Insulet (PODD)?",
+      "id": "AAPL-144555882",
+      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
       "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=746ddc0a524754763a3fc0bc00976e6b20ba7e1086fa768fb7269b3d19e217ce",
+      "publishedAt": "2026-12-12",
+      "url": "https://finnhub.io/api/news?id=54876dc7cd594323cb3d542e02391197a14942a6c04a20ccae3e28b14f050d41",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144516249",
-      "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+      "id": "AAPL-144546070",
+      "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
       "source": "Yahoo",
       "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=1e78a129ee88f1ee1eaa837038f3f592281aa64aed6cc44877a181b46cd84edc",
+      "url": "https://finnhub.io/api/news?id=080f9d186fd3267131ff7f1bc430a6f46f007244629c95e3427ebeb627663642",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144514889",
-      "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=0dc5255ca847fe77c3dc137dfe14373a188ca1f51b5fcba28225afefec04206a",
-      "tags": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "AAPL-144519519",
-      "title": "Top 50 High-Quality Dividend Growth Stocks For December 2026",
+      "id": "AAPL-144552011",
+      "title": "ACV: Expect Continued Weakness Among Many Of The Fund's Holdings",
       "source": "SeekingAlpha",
       "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=3bbddccdd3636ba244a3bf482ace73f017ce196fb15892857cddb260a2dde586",
+      "url": "https://finnhub.io/api/news?id=a4adc6eb9942bd18d3cb5857091debf1dd63a6d72bff597befeb61ce5b324426",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144513367",
-      "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+      "id": "AAPL-144546071",
+      "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
       "source": "Yahoo",
       "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=22e6b27eccb774ae3808d4491c911ccafcf020fd4337eea7301db0e7c1a8a244",
+      "url": "https://finnhub.io/api/news?id=1ae2d594f44a3ee1aba1074fa48506b91688711ee1c917c2d44b1be1cff21730",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "AAPL-144546072",
+      "title": "Anthropic is winning as cracks emerge in the AI boom",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-11",
+      "url": "https://finnhub.io/api/news?id=284278d9e38d4c5dd8456180ad3a573e69578bb9522e54ea5c9ae72d18d6cc12",
       "tags": [
         "AAPL"
       ]
