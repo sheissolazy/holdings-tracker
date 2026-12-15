@@ -365,6 +365,30 @@
   {
     "personId": "trump",
     "type": "social",
+    "asOf": "2026-12-13",
+    "sentiment": "watch",
+    "excerpt": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117781302313107589",
+    "ticker": "",
+    "topics": [
+      "通胀"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
+    "asOf": "2026-12-12",
+    "sentiment": "watch",
+    "excerpt": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117774979047142021",
+    "ticker": "",
+    "topics": [
+      "通胀"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
     "asOf": "2026-12-10",
     "sentiment": "watch",
     "excerpt": "THE FED IS KILLING THE MARKET!!! President DJT",
@@ -438,26 +462,93 @@
     ]
   },
   {
-    "personId": "trump",
+    "personId": "serenity",
     "type": "social",
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-14",
     "sentiment": "watch",
-    "excerpt": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117740018274005457",
-    "ticker": "",
-    "topics": [
-      "美联储/利率",
-      "通胀"
-    ]
+    "excerpt": "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program.\n\nViasat also has an additional $1B in satellite purchase options. \n\nCool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of ",
+    "postUrl": "https://x.com/aleabitoreddit/status/2132475146422391275",
+    "ticker": "RKLB",
+    "topics": []
   },
   {
-    "personId": "musk",
+    "personId": "serenity",
     "type": "social",
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-14",
     "sentiment": "watch",
-    "excerpt": "Tesla Reality View is so beautiful",
-    "postUrl": "https://x.com/elonmusk/status/2131656444990640444",
-    "ticker": "TSLA",
+    "excerpt": "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program.\n\nViasat also has an additional $1B in satellite purchase options. \n\nCool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of ",
+    "postUrl": "https://x.com/aleabitoreddit/status/2132475146422391275",
+    "ticker": "VSAT",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-14",
+    "sentiment": "watch",
+    "excerpt": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Phys",
+    "postUrl": "https://x.com/aleabitoreddit/status/2132387979599712460",
+    "ticker": "NVDA",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-14",
+    "sentiment": "watch",
+    "excerpt": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Phys",
+    "postUrl": "https://x.com/aleabitoreddit/status/2132387979599712460",
+    "ticker": "AXTI",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-14",
+    "sentiment": "watch",
+    "excerpt": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Phys",
+    "postUrl": "https://x.com/aleabitoreddit/status/2132387979599712460",
+    "ticker": "SIVE",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-14",
+    "sentiment": "watch",
+    "excerpt": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:\n\nSuch your Chai Discovery/Isomorphic Labs in biotech or Unitree/Phys",
+    "postUrl": "https://x.com/aleabitoreddit/status/2132387979599712460",
+    "ticker": "SNDK",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-12",
+    "sentiment": "watch",
+    "excerpt": "All right time to do some crowdsourcing for research:\n\n- What’s your favorite private company that you can’t invest in yet? (Eg. Isomorphic, Sambanova, Highlanders, Relativity Space etc)\n\n- What public company do you think markets don’t kno",
+    "postUrl": "https://x.com/aleabitoreddit/status/2131739085182235127",
+    "ticker": "",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-12",
+    "sentiment": "watch",
+    "excerpt": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n\nSo I think the world will enter into th",
+    "postUrl": "https://x.com/aleabitoreddit/status/2131707875428831390",
+    "ticker": "AMZN",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-12",
+    "sentiment": "watch",
+    "excerpt": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n\nSo I think the world will enter into th",
+    "postUrl": "https://x.com/aleabitoreddit/status/2131707875428831390",
+    "ticker": "GOOGL",
     "topics": []
   },
   {
@@ -673,172 +764,6 @@
     "topics": []
   },
   {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that:  \n\n- \"It could not be determined how severe the newly discovered weakness in ellipic curve cryptography is\"\n\n- \"Some of the people familiar with t",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130112049921589381",
-    "ticker": "BTC",
-    "topics": [
-      "加密"
-    ]
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that:  \n\n- \"It could not be determined how severe the newly discovered weakness in ellipic curve cryptography is\"\n\n- \"Some of the people familiar with t",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130112049921589381",
-    "ticker": "CRCL",
-    "topics": [
-      "加密"
-    ]
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (consistent with previous exceptions)\n\n- ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130085192387940411",
-    "ticker": "MRVL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (consistent with previous exceptions)\n\n- ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130085192387940411",
-    "ticker": "NVDA",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (consistent with previous exceptions)\n\n- ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130085192387940411",
-    "ticker": "AMD",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (consistent with previous exceptions)\n\n- ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130085192387940411",
-    "ticker": "INTC",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the world's GaAs substrates (for lasers), v",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129943157307793810",
-    "ticker": "NVDA",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the world's GaAs substrates (for lasers), v",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129943157307793810",
-    "ticker": "AMD",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the world's GaAs substrates (for lasers), v",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129943157307793810",
-    "ticker": "AVGO",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-07",
-    "sentiment": "watch",
-    "excerpt": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the world's GaAs substrates (for lasers), v",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129943157307793810",
-    "ticker": "AXTI",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-06",
-    "sentiment": "watch",
-    "excerpt": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease significantly before 2029”\n\n- “Global shipm",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129570968603656671",
-    "ticker": "COHR",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-06",
-    "sentiment": "watch",
-    "excerpt": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease significantly before 2029”\n\n- “Global shipm",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129570968603656671",
-    "ticker": "LITE",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-06",
-    "sentiment": "watch",
-    "excerpt": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease significantly before 2029”\n\n- “Global shipm",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129570968603656671",
-    "ticker": "MXL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-05",
-    "sentiment": "watch",
-    "excerpt": "$AXTI at UBS: \n\n- \"Really, there's only three indium phosphide core suppliers in the world\" (AXT, Sumitomo, JX)\n\n- \"Some of the people we're dealing with right now are telling us to expect, from scale-out to scale-up, we need to be looking ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129442822977958041",
-    "ticker": "AXTI",
-    "topics": [
-      "IPO/财报"
-    ]
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-05",
-    "sentiment": "watch",
-    "excerpt": "马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降\n\n我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号\n\n马斯克还说, SpaceX 迫切希望租到更多算力，用来运行自家的前沿模型 Grok https://t.co/m4Od262bVl",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129333094318854452",
-    "ticker": "NBIS",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-05",
-    "sentiment": "watch",
-    "excerpt": "马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降\n\n我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号\n\n马斯克还说, SpaceX 迫切希望租到更多算力，用来运行自家的前沿模型 Grok https://t.co/m4Od262bVl",
-    "postUrl": "https://x.com/aleabitoreddit/status/2129333094318854452",
-    "ticker": "SPCX",
-    "topics": []
-  },
-  {
     "personId": "jensen",
     "type": "statement",
     "asOf": "2026-11-30",
@@ -905,16 +830,6 @@
     "sentiment": "watch",
     "excerpt": "Nvidia's CEO Jensen Huang Just Called Marvell Technology The Next Trillion-Dollar Company. But Is It the Better Stock to Buy?",
     "postUrl": "https://finnhub.io/api/news?id=dd22f8b926fae6c54b8123a239409a6a7ee1af47f0e98aa4b4a184986eeacfb8",
-    "topics": [],
-    "ticker": "MRVL"
-  },
-  {
-    "personId": "jensen",
-    "type": "statement",
-    "asOf": "2026-06-15",
-    "sentiment": "watch",
-    "excerpt": "Jensen Huang Says Marvell Technology Is the Next Trillion-Dollar Company. How Quickly Can It Get There?",
-    "postUrl": "https://finnhub.io/api/news?id=59a96d39ed2c545ea44b630cdfdfcebebcfd8cc650c72fd3f95e0a569a75460b",
     "topics": [],
     "ticker": "MRVL"
   }

@@ -3,21 +3,14 @@
   "name": "Bloom Energy",
   "exchange": "NYSE",
   "sector": "清洁能源",
-  "price": 175.94,
-  "change5dPct": -18.4,
-  "changeYtdPct": -32.4,
-  "marketCap": "$52.0B",
-  "pe": 100.6,
+  "price": 178.51,
+  "change5dPct": -5.4,
+  "changeYtdPct": -35.0,
+  "marketCap": "$52.2B",
+  "pe": 102.5,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
-    {
-      "t": "2026-06-12",
-      "o": 246.0,
-      "h": 269.23,
-      "l": 245.0,
-      "c": 260.22
-    },
     {
       "t": "2026-06-15",
       "o": 272.99,
@@ -899,132 +892,146 @@
       "h": 181.33,
       "l": 170.91,
       "c": 175.94
+    },
+    {
+      "t": "2026-12-14",
+      "o": 176.46,
+      "h": 186.68,
+      "l": 174.8,
+      "c": 176.65
+    },
+    {
+      "t": "2026-12-15",
+      "o": 178.19,
+      "h": 184.55,
+      "l": 177.22,
+      "c": 178.51
     }
   ],
   "thesis": {
     "bull": [
-      "AI 数据中心对现场供电的需求强劲，Bloom 固体氧化物燃料电池可绕开电网并网瓶颈，快速部署，订单与产能扩张故事获市场认可，近期有分析称股价已大幅上涨并上调目标价",
-      "佩洛西披露于2026年7月24日及28日两次新建仓买入 BE（PTR 文件，2026-08-21 披露），被部分投资者视为政策与AI基础设施主题的正面信号，但仅为披露信息且存在滞后",
-      "Broadcom、Coherent 等 AI 链公司近期业绩与分析师评论显示 AI 资本开支仍在增长，若数据中心建设延续，对 BE 的需求侧形成支撑"
+      "Pelosi 披露的申报显示 2026 年 7 月 24 日与 28 日两笔新增买入 BE，属政界人士的看多信号，但申报存在延迟且仅反映交易区间，不宜视作基本面证据",
+      "AI 数据中心电力短缺主题升温，机构关注度上升；有报道称 SpaceX 的 4.3GW 燃料电池计划推动股价单日上涨约 3.6%，显示现场发电需求被市场认可",
+      "有分析认为公司增长逻辑建立在已预测的产能扩张兑现之上，若订单转化与产能爬坡顺利，营收规模与规模效应有望继续释放"
     ],
     "bear": [
-      "估值与波动：股价在上涨后对市场情绪高度敏感，新闻显示近期在大盘上涨时仍下跌，AI 板块抛售时回撤风险较大",
-      "AI 周期担忧升温：有观点称 AI 交易最好的时期已过，OpenAI 波动、芯片需求订单削减传闻等可能拖累数据中心投资，进而影响 BE 订单",
-      "公司历史上盈利能力与现金流较弱，规模扩张依赖资本投入与融资，天然气成本、监管与竞争（燃气轮机、其他分布式电源）也可能压缩利润率"
+      "估值与预期较高，增长论点依赖交付与扩产按计划兑现，任何延迟或毛利率不及预期都可能引发显著回撤",
+      "AI 交易整体出现分化：近期新闻显示科技股估值重估、预期下调、存储与芯片板块大幅回落，以及 Oracle 的债务与建设资金担忧，AI 资本开支放缓会传导至数据中心电力需求",
+      "燃料电池面临天然气价格、政策补贴（如税收抵免）变化，以及与燃气轮机、电池储能、核能等替代方案的竞争，SpaceX 等大型计划能否落地并转化为订单仍存不确定性"
     ],
     "watch": [
-      "季度订单、积压订单与交付节奏，以及大客户（数据中心、能源公司）合同的落地与续约情况",
-      "毛利率、自由现金流、产能扩张进度及是否需要再融资或稀释股权",
-      "AI 资本开支趋势（大型云厂商指引、OpenAI 等融资动态）、利率与天然气价格走势，以及后续政治人物持仓披露变化"
+      "后续季度订单、积压订单与交付量，以及产品毛利率和经营现金流的改善情况",
+      "大客户（数据中心运营商、云厂商及 SpaceX 等项目）的合同落地进度，及 AI 资本开支整体趋势",
+      "政策与融资环境：利率走向、清洁能源补贴变化，以及公司可转债融资与股权稀释情况"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Bloom Energy 是美国固体氧化物燃料电池（SOFC）系统制造商，产品称为 Energy Server，可用天然气或氢气等燃料在现场发电，主要客户包括数据中心、零售、制造业及公用事业相关企业。公司商业模式包括设备销售、服务合同与部分融资租赁安排。"
+        "body": "Bloom Energy 是固体氧化物燃料电池（SOFC）系统制造商，其 Energy Server 可使用天然气或氢气现场发电，客户涵盖数据中心、医疗、零售及工业用户，近年增长重心转向为 AI 数据中心提供不依赖电网的分布式电力。"
       },
       {
-        "heading": "近期动态与市场情绪",
-        "body": "近期新闻显示 BE 股价呈现高波动：一方面有文章提到其年内涨幅显著并讨论下一个目标价，另一方面也有报道称其在大盘上涨时下跌，并讨论其在抛售中的风险。整体市场处于 AI 主题分歧阶段，科技股有反弹也有明显回撤。"
+        "heading": "近期催化与市场情绪",
+        "body": "近期新闻聚焦 AI 数据中心电力主题与机构关注度上升，并有报道称 SpaceX 的 4.3GW 燃料电池计划带动股价上涨。同时，大盘出现年末动能不足、科技股估值压缩、存储和芯片板块回落等迹象，市场对 AI 链条的信心并不一致，BE 的走势既受主题驱动，也受整体风险偏好影响。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "据披露文件，佩洛西相关交易于2026年7月24日和28日买入 BE，均标记为新建仓，披露日为2026年8月21日。需注意此类披露有最长45天延迟，交易规模为区间值，且不代表后续仍持有，也不构成对基本面的验证。"
+        "body": "根据公开申报，Pelosi 在 2026 年 7 月 24 日及 28 日有两笔 BE 买入记录，标记为新增持仓，申报日期为 8 月 21 日。国会议员申报披露的是金额区间且存在时滞，信息价值有限，不能替代对公司基本面的独立判断。"
       },
       {
-        "heading": "多头逻辑",
-        "body": "多头认为电网并网周期长、电力短缺，AI 数据中心需要快速上线的自备电源，Bloom 的技术路径成熟且可模块化扩产，订单能见度较高。若产能扩张与成本下降兑现，营收增速与利润率有改善空间。"
+        "heading": "多空核心分歧",
+        "body": "多方认为 AI 负载增长使电网接入成为瓶颈，现场发电具备时间优势，订单与产能扩张可支撑高增长；空方则指出估值已反映较多乐观预期，AI 资本开支存在周期性风险，并且技术路线、燃料成本和政策依赖带来不确定性。分歧的关键在于订单能否持续转化为可盈利的收入。"
       },
       {
-        "heading": "空头逻辑",
-        "body": "空头认为当前估值已计入较高增长预期，对 AI 资本开支周期高度敏感；若云厂商放缓投入或融资环境收紧，订单可能延后。此外燃气价格、补贴政策变化、竞品技术以及公司盈利质量与资本开支压力，也是主要不确定因素。"
+        "heading": "风险因素",
+        "body": "主要风险包括：客户集中度与大型项目落地不确定性；制造扩产与供应链执行风险；天然气价格及碳排放相关监管；补贴政策调整；融资稀释；以及 AI 资本开支降温或数据中心建设资金紧张对需求的冲击。宏观层面，通胀数据、利率路径及地缘因素（如能源价格波动）亦会影响估值。"
       },
       {
-        "heading": "风险与不确定性",
-        "body": "主要不确定性包括宏观与地缘因素（油价、中东局势）、利率变化、AI 板块情绪反转、政策与税收抵免调整，以及公司执行风险。以上信息来源于公开新闻与披露，未经独立核实，不构成投资建议。"
+        "heading": "估值与后续观察",
+        "body": "市场对 BE 的定价高度依赖未来多年的增长预期，对订单、毛利率与现金流的小幅偏离都可能引发较大波动。建议持续跟踪季度交付、积压订单、盈利质量以及与同业的相对估值，并结合 AI 电力需求的实际兑现情况评估增长的可持续性。"
       }
     ],
     "comparables": [
       {
         "ticker": "GEV",
         "name": "GE Vernova",
-        "note": "燃气轮机与电力设备龙头，同样受益于数据中心电力需求，规模更大、业务更多元"
+        "note": "燃气轮机与电力设备龙头，同样受益于数据中心电力需求，是现场发电的主要替代路线"
       },
       {
         "ticker": "CAT",
         "name": "Caterpillar",
-        "note": "提供数据中心备用与现场发电设备（发电机组、燃气轮机），近期股价大幅回落，可作为分布式电源竞争与情绪参照"
+        "note": "提供数据中心备用及主电源发电机组与燃气发电设备，与 BE 在分布式电力上存在竞争"
       },
       {
         "ticker": "PLUG",
         "name": "Plug Power",
-        "note": "同属氢能与燃料电池板块，商业化与盈利压力可作对比"
+        "note": "氢能与燃料电池同业，业务模式与盈利状况不同，常被用作清洁能源主题的对照"
       },
       {
         "ticker": "VRT",
         "name": "Vertiv",
-        "note": "数据中心电力与散热基础设施供应商，反映 AI 数据中心资本开支需求"
+        "note": "数据中心电力与散热基础设施供应商，反映 AI 数据中心资本开支景气度"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-12T10:55:16.215697Z"
+    "generatedAt": "2026-12-15T15:19:35.318128Z"
   },
   "news": [
     {
-      "id": "BE-144546351",
-      "title": "Bloom Energy (BE) Stock Sinks As Market Gains: Here's Why",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=816476863d99748c1c45ebc1d5070f3c04288adb9d5990a378c34a464b96f849",
+      "id": "BE-144619370",
+      "title": "Bloom Energy (NYSE:BE): Affordable Growth Case Rests on Delivering Forecast Expansion",
+      "source": "ChartMill",
+      "publishedAt": "2026-12-15",
+      "url": "https://finnhub.io/api/news?id=8e560571aa115216162cc13582e75410b3306742de3abecf43e8592203f273e1",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144545123",
-      "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=6c5d0bf7dc1b4914706c9e2b2c2ecd3e57efc0ff4974efc2893cb13868a1f9b3",
+      "id": "BE-144619149",
+      "title": "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
+      "source": "ChartMill",
+      "publishedAt": "2026-12-15",
+      "url": "https://finnhub.io/api/news?id=73050b5d3401512d635cee6d29576cd0e69a9d2ccd5fdecb0a323c1ff90a69cc",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144537269",
-      "title": "Bloom Energy Stock Is Up Over 83%. Here’s the Next Price Target",
+      "id": "BE-144620447",
+      "title": "Aalo Atomics Expands Executive Leadership Team to Speed Commercial Deployment of Nuclear Power Plants",
       "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=7a7481d3e74fa5f5b98518902017526ab7ea8b07d40251e434dd0d605fe9a50d",
+      "publishedAt": "2026-12-15",
+      "url": "https://finnhub.io/api/news?id=d52f5e23ce3cf9fda8664c95b96c6e5064338f289dbcec5fc575c1489d29f334",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144536256",
-      "title": "How Risky Is Bloom Energy Stock In A Sell-Off?",
+      "id": "BE-144618089",
+      "title": "8 Stocks' Growth Is About To Boom For The Next Five Years",
       "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=5ff9606287897627b22bf5d3e85466e8053bc7c4bf73596ff0db199535243304",
+      "publishedAt": "2026-12-15",
+      "url": "https://finnhub.io/api/news?id=58c1579a86981e8287adea0690a2d544bff0d962857b1641691118cef2489380",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144536078",
-      "title": "SpaceX Stock Is a Haven In This Brutal AI Selloff",
+      "id": "BE-144613272",
+      "title": "Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds",
       "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=867c25aa31ed4e4f66db2cea71f70dbc3df8c2bab75a715cd52fb705f288c580",
+      "publishedAt": "2026-12-15",
+      "url": "https://finnhub.io/api/news?id=2e6c1a69c2b433686e412a09ead9619c35ff321a19cfc277c0cf7e70c78f093c",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144536159",
-      "title": "Every OpenAI Wobble “Ultimately Does Hit Shares of Oracle,” per David Faber, Even With $130 Billion in Cash",
+      "id": "BE-144604919",
+      "title": "Bloom Energy Stocks Climb 3.63% on SpaceX's 4.3-Gigawatt Fuel Cell Plan",
       "source": "Yahoo",
-      "publishedAt": "2026-12-11",
-      "url": "https://finnhub.io/api/news?id=f1557db29db4e3f0fc6f12d32e611d4c8e9f5c07b63b413549f7722328b370b5",
+      "publishedAt": "2026-12-14",
+      "url": "https://finnhub.io/api/news?id=cd4c99c589e7568876a16672a4207cc4e2c81e24915674d38b221f8aa15752e0",
       "tags": [
         "BE"
       ]
