@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 329.88,
-  "change5dPct": -6.8,
-  "changeYtdPct": 11.3,
-  "marketCap": "$4.83T",
-  "pe": 36.7,
+  "price": 327.68,
+  "change5dPct": -6.2,
+  "changeYtdPct": 9.5,
+  "marketCap": "$4.76T",
+  "pe": 36.2,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-15",
-      "o": 294.12,
-      "h": 297.78,
-      "l": 291.7,
-      "c": 296.42
-    },
     {
       "t": "2026-06-16",
       "o": 295.25,
@@ -899,140 +892,132 @@
       "h": 340.46,
       "l": 331.28,
       "c": 332.67
-    },
-    {
-      "t": "2026-12-15",
-      "o": 332.21,
-      "h": 333.37,
-      "l": 329.5,
-      "c": 329.88
     }
   ],
   "thesis": {
     "bull": [
-      "苹果刚结束创纪录的财年，服务业务与庞大装机量带来高粘性现金流，且美国本土投资加码（德州超600亿美元投资计划、休斯顿开始出货美国产Mac mini）有助缓解供应链与政策风险",
-      "在AI浪潮中，苹果设备被认为是约20%消费者接触AI的入口（Dan Ives观点），Anthropic、Meta等都在争夺这一分发位置，苹果可凭平台地位收取分成或整合第三方模型，无需承担巨额算力资本开支",
-      "市值重回全球第一梯队（新闻称英伟达仅位列第二），在AI交易承压、Oracle债务与算力闲置等风险被市场反复讨论时，苹果轻资本的AI策略与稳定回购被视为防御属性",
-      "（跟踪者动向）佩洛西披露于2026年1月的申报显示曾于2025年12月30日有AAPL新增买入记录，说明部分跟踪者仍有增持动作"
+      "苹果生态与服务业务具备高粘性与高毛利，装机量庞大，为现金流和回购提供稳定支撑；新闻显示公司市值仍居全球前列（英伟达一度仅排第二）",
+      "品牌价值持续位居全球最具影响力品牌之列，新任CEO John Ternus 的公开亮相显示管理层交接平稳，产品与服务路线延续",
+      "端侧AI与硬件换机周期若兑现，可能带动出货与均价提升；追踪者动向中有议员披露的AAPL新增买入记录（2025-12-30），情绪偏多但属个别信号"
     ],
     "bear": [
-      "估值偏高而股息率仅约0.32%，对利率与通胀数据（市场正关注重要通胀报告、日元贴近160）较为敏感，在市场年末缺乏买盘、整体走弱时估值压缩风险较大",
-      "自研AI能力相对落后，若Anthropic、Meta、OpenAI等绕过苹果建立直接入口，或需向外部模型方支付高昂成本，则「AI入口」叙事可能落空",
-      "跟踪者中佩洛西多次披露减持或退出AAPL（2024年12月、2025年10月、2025年12月均有卖出记录），同时存储芯片价格上涨（DRAM、NAND）可能推高BOM成本、挤压硬件毛利；美国本土制造也意味着成本上升"
+      "AI基础设施热潮推高存储等元器件成本，被指对平价智能手机构成冲击，苹果面临毛利率与成本端压力，有分析指其增长方程与利润率存在压力",
+      "宏观与市场风险偏高：标普500录得4月以来最低收盘，中东局势推升油价，若风险偏好继续恶化，高估值大型科技股估值承压",
+      "追踪者披露中多笔AAPL卖出/减持记录（2024-12至2025-12，议员PTR），虽为个别持仓调整且披露滞后，但显示部分资金在高位兑现"
     ],
     "watch": [
-      "即将公布的通胀数据、美联储与英国央行等政策决议以及美债收益率走势，对高估值科技股的估值影响",
-      "苹果AI产品与第三方模型合作的进展，包括Siri升级、与外部大模型的分发协议，以及监管对默认入口安排的态度",
-      "存储芯片价格走势（美光等公司指引、闪迪大幅回落后摩根大通对NAND的警示）及其对苹果毛利率与产品定价的传导，以及美国本土制造产能爬坡的成本效应"
+      "存储（DRAM/NAND）价格与长期供货协议走向：Serenity提及中国云厂商锁定韩国存储长约，可能挤压苹果的采购议价与成本",
+      "下一季度财报中的毛利率指引、服务收入增速及iPhone换机节奏，检验成本压力是否可被定价与结构消化",
+      "中美芯片出口与关税政策变化、监管动向，以及新任CEO下的AI战略（端侧模型、合作伙伴）落地进度"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果公司是全球市值最高的消费电子与软件服务企业之一，核心产品包括iPhone、Mac、iPad、可穿戴设备，以及App Store、iCloud、Apple Pay、健康服务等服务业务。近期新闻显示公司刚刚录得创纪录的财年表现，并在健康应用中接入Quest Diagnostics检验服务，持续扩充生态。"
+        "body": "苹果公司是全球领先的消费电子与服务企业，核心产品包括iPhone、Mac、iPad、可穿戴设备，并通过App Store、iCloud、广告与支付等服务获取持续性收入。公司以软硬件一体化和封闭生态著称，近期新闻显示John Ternus已出任CEO。"
       },
       {
         "heading": "近期动态",
-        "body": "休斯顿工厂开始出货首批美国产Mac mini，公司计划到2028年在德州投入超过600亿美元，制造布局进一步向本土扩展。同时，分析师讨论苹果设备或成为约20%消费者接触AI的入口，Anthropic与Meta等正争夺这一位置；另有报道称英伟达市值紧随苹果位居第二。"
+        "body": "近期市场层面，标普500录得4月以来最低收盘，半导体板块出现回调，英伟达一度在市值排名上仅次于苹果。与苹果直接相关的报道包括：AI热潮导致存储等元器件紧张、对平价智能手机形成冲击；以及对其增长方程和利润率压力的分析。新任CEO的公开活动也受到关注。"
       },
       {
         "heading": "多头逻辑",
-        "body": "多头认为苹果拥有全球最大的高端设备装机量与高毛利服务业务，现金流稳定，AI时代可凭借分发入口地位获利而不必重资产投入算力。本土投资与供应链多元化降低关税与地缘风险，回购持续提升每股收益，在AI主题估值重置与Oracle等公司债务担忧背景下具有相对防御属性。"
+        "body": "多头认为：庞大的活跃设备基数支撑服务业务的高毛利与稳定增长；强品牌和定价权有助于对冲成本；端侧AI功能有望催生换机周期；持续的回购与分红提供股东回报底线；在市场波动时，现金流稳定的大市值标的相对具备防御属性。"
       },
       {
         "heading": "空头逻辑",
-        "body": "空头关注苹果估值已处于历史较高区间而股息率仅0.32%，增长依赖换机周期与服务提价。自研大模型能力落后，入口地位可能被更强的AI应用绕过；存储成本上升与本土制造成本抬升可能侵蚀毛利；监管对App Store抽成与默认搜索协议的审查亦是长期不确定因素。"
+        "body": "空头关注：AI需求挤占存储与先进制程产能，推高零部件成本并压缩毛利；平价机型需求受压；AI落地节奏相对竞争对手偏慢的担忧；监管对App Store抽成与默认搜索协议的潜在约束；以及地缘与关税因素对供应链和中国市场销售的扰动。当前估值较高，对增速放缓敏感。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "数据显示佩洛西相关申报中，2025年12月30日同时出现AAPL买入与卖出记录，另有2025年12月24日、2025年10月22日及2024年12月31日的卖出记录，整体以减持为主，且申报存在披露滞后，信号意义有限。Serenity于2026年12月10日的帖子主要讨论存储器长期供货协议，仅与AAPL间接相关，Jensen Huang相关内容则是关于英伟达与苹果市值排名的新闻标题，均属中性观察。"
+        "body": "根据公开披露，议员Pelosi的PTR显示AAPL在2025-12-30有一笔新增买入，同时在2024-12、2025-10及2025-12期间有多笔卖出/减持，整体方向偏分化且披露存在滞后。Serenity在社交媒体讨论存储长约，间接涉及苹果成本端；Jensen相关报道多为市值排名对比，属于背景信息而非对苹果的直接判断。这些信号不构成投资依据。"
       },
       {
-        "heading": "风险与催化剂",
-        "body": "主要风险包括宏观利率与通胀数据冲击高估值板块、存储与关键元器件成本上升、AI竞争格局变化、监管与关税政策以及中国市场需求。潜在催化剂包括AI功能与第三方模型合作落地、新产品周期、服务业务增长超预期，以及美国本土制造扩张带来的政策友好度提升。"
+        "heading": "风险与观察要点",
+        "body": "主要风险包括：存储与零部件成本上行、消费电子需求疲软、宏观风险偏好下降、地缘局势与油价冲击、政策与监管不确定性。建议跟踪毛利率走势、服务收入占比、换机周期数据、供应链成本变化以及AI产品的实际落地情况。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
         "name": "微软",
-        "note": "同为大市值科技平台，AI商业化通过云与软件订阅推进，资本开支更重，与苹果轻资本路线形成对比"
+        "note": "同为大市值科技龙头，软件与云业务占比更高，AI商业化路径更直接，可对比估值与增长质量"
       },
       {
         "ticker": "GOOGL",
-        "name": "Alphabet",
-        "note": "拥有自研AI模型与移动操作系统，既是苹果的合作方也是潜在入口竞争者"
-      },
-      {
-        "ticker": "NVDA",
-        "name": "英伟达",
-        "note": "AI算力龙头，市值与苹果争夺全球第一梯队，其景气度反映AI资本开支周期"
+        "name": "谷歌母公司Alphabet",
+        "note": "拥有安卓生态与AI模型能力，与苹果在移动平台及搜索分成上既竞争又合作"
       },
       {
         "ticker": "005930.KS",
         "name": "三星电子",
-        "note": "智能手机与存储芯片的双重角色，既是终端竞争对手也是苹果的元器件供应商"
+        "note": "智能手机主要竞争对手，同时是存储芯片供应商，其存储定价直接影响苹果成本"
+      },
+      {
+        "ticker": "NVDA",
+        "name": "英伟达",
+        "note": "AI算力龙头，市值与苹果竞逐榜首，反映市场对AI硬件与消费电子的资金偏好差异"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-15T15:19:55.184433Z"
+    "generatedAt": "2026-12-16T09:28:52.935701Z"
   },
   "news": [
     {
-      "id": "AAPL-144619931",
-      "title": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
+      "id": "AAPL-144637869",
+      "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
       "source": "Yahoo",
-      "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=6f7774828c668a5a4236fa40485e382732aae8e1eb117dd34c7b14feb8b87937",
+      "publishedAt": "2026-12-16",
+      "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144619925",
-      "title": "Apple Begins Shipping Mac Mini Computers Assembled at Houston Manufacturing Facility",
+      "id": "AAPL-144634143",
+      "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
       "source": "Yahoo",
-      "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=9f4346015c2f3eaf97c2d0159d5d66554ef8c754bf49bd9cf1fea792fbf568ca",
+      "publishedAt": "2026-12-16",
+      "url": "https://finnhub.io/api/news?id=b39d1d33d1b83bdbc8adcbe270388896617f49c92636b6a1c0e0b592eda77544",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144619932",
-      "title": "Phonecheck introduces Loupe, AI vision grading built to CTIA's Wireless Device Grading Scales",
+      "id": "AAPL-144630943",
+      "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
       "source": "Yahoo",
-      "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=2dd988f2d3cbcd13bf360a10733df22b6146518706641a7b84be690308dfa39b",
+      "publishedAt": "2026-12-16",
+      "url": "https://finnhub.io/api/news?id=008056fa1580aefeb4ee29c9d628f6d0d28e7d763a8a5724aa0559abc937e96e",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144619926",
-      "title": "Apple Plans Over $60B In Texas Investments Through 2028 As Houston Manufacturing Expands",
-      "source": "Yahoo",
+      "id": "AAPL-144634416",
+      "title": "Apple: A Closer Look At Its Growth Equation And Margin Pressures",
+      "source": "SeekingAlpha",
       "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=3f74c75d0d23ab6d0720d250981c2e17a52731b72ff50bcab04e30e1668498b3",
+      "url": "https://finnhub.io/api/news?id=c2dd5c48e145379871fe8fac968528357e9206533025f6562b6a2db8348affa2",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144618933",
-      "title": "About “20% of Consumers” Will Reach AI Through an Apple Device, per Dan Ives. Anthropic and Meta Want That Spot",
+      "id": "AAPL-144627642",
+      "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
       "source": "Yahoo",
       "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=b72fee69bfdfec6d607101451a9416c0893ab17df47bcd6229139c1354446b84",
+      "url": "https://finnhub.io/api/news?id=898cab59e8e0f5dcb5fa5063638e0236c722b3efe8feab74e3aa4a700faa21f3",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144618492",
-      "title": "Apple Just Had Its Best Fiscal Year Ever and Still Yields Only 0.32%",
+      "id": "AAPL-144628003",
+      "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
       "source": "Yahoo",
       "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=71b844d00973b42b062e7b16f95cdc2ecacab27f0990bf4322638b0391db3519",
+      "url": "https://finnhub.io/api/news?id=af0332fdbcb1886fa3848fde76d3e8037fabe9afefa6b4f97193d7be75894a99",
       "tags": [
         "AAPL"
       ]
