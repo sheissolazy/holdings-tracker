@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 327.68,
-  "change5dPct": -6.2,
-  "changeYtdPct": 9.5,
-  "marketCap": "$4.76T",
-  "pe": 36.2,
+  "price": 326.57,
+  "change5dPct": -7.8,
+  "changeYtdPct": 10.3,
+  "marketCap": "$4.75T",
+  "pe": 35.8,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-16",
-      "o": 295.25,
-      "h": 300.48,
-      "l": 293.97,
-      "c": 299.24
-    },
     {
       "t": "2026-06-17",
       "o": 300.85,
@@ -892,132 +885,139 @@
       "h": 340.46,
       "l": 331.28,
       "c": 332.67
+    },
+    {
+      "t": "2026-12-15",
+      "o": 332.21,
+      "h": 333.38,
+      "l": 327.63,
+      "c": 327.68
     }
   ],
   "thesis": {
     "bull": [
-      "苹果生态与服务业务具备高粘性与高毛利，装机量庞大，为现金流和回购提供稳定支撑；新闻显示公司市值仍居全球前列（英伟达一度仅排第二）",
-      "品牌价值持续位居全球最具影响力品牌之列，新任CEO John Ternus 的公开亮相显示管理层交接平稳，产品与服务路线延续",
-      "端侧AI与硬件换机周期若兑现，可能带动出货与均价提升；追踪者动向中有议员披露的AAPL新增买入记录（2025-12-30），情绪偏多但属个别信号"
+      "苹果市值仍居全球第一，Nvidia 仅居其后，说明市场对其现金流稳定性、生态粘性与资本回报的长期溢价认可度较高",
+      "向 Micron 投入约85亿美元的先进存储协议被报道，若属实有助于锁定存储供应、缓解成本与供给波动，并可能改变存储周期格局",
+      "中美贸易缓和预期推动芯片板块反弹，苹果供应链与关税风险有望边际改善；此外服务业务与庞大装机量提供较高毛利的收入来源"
     ],
     "bear": [
-      "AI基础设施热潮推高存储等元器件成本，被指对平价智能手机构成冲击，苹果面临毛利率与成本端压力，有分析指其增长方程与利润率存在压力",
-      "宏观与市场风险偏高：标普500录得4月以来最低收盘，中东局势推升油价，若风险偏好继续恶化，高估值大型科技股估值承压",
-      "追踪者披露中多笔AAPL卖出/减持记录（2024-12至2025-12，议员PTR），虽为个别持仓调整且披露滞后，但显示部分资金在高位兑现"
+      "有评论认为苹果在2027年可能跑输市场，高估值溢价本身成为风险，一旦增长低于预期，估值收缩空间较大",
+      "存储价格若如部分观点所言持续高位，将推高 iPhone 等硬件的物料成本；大额长约投入也可能带来资金占用与周期反转时的被动风险",
+      "贸易与地缘不确定性仍在：中美休战前景未明，供应链仍高度依赖中国与亚洲制造；AI 领域苹果相对其他巨头进展与叙事偏弱"
     ],
     "watch": [
-      "存储（DRAM/NAND）价格与长期供货协议走向：Serenity提及中国云厂商锁定韩国存储长约，可能挤压苹果的采购议价与成本",
-      "下一季度财报中的毛利率指引、服务收入增速及iPhone换机节奏，检验成本压力是否可被定价与结构消化",
-      "中美芯片出口与关税政策变化、监管动向，以及新任CEO下的AI战略（端侧模型、合作伙伴）落地进度"
+      "存储（DRAM/NAND）长约价格与苹果对毛利率的指引，以及85亿美元存储协议的细节确认",
+      "中美贸易谈判与芯片出口政策进展，及其对苹果供应链与关税成本的影响",
+      "下一季度 iPhone 需求、服务收入增速及 AI 功能落地情况，同时关注估值倍数是否与增速匹配"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果公司是全球领先的消费电子与服务企业，核心产品包括iPhone、Mac、iPad、可穿戴设备，并通过App Store、iCloud、广告与支付等服务获取持续性收入。公司以软硬件一体化和封闭生态著称，近期新闻显示John Ternus已出任CEO。"
+        "body": "苹果是全球市值最高的消费电子与软件服务公司之一，核心产品包括 iPhone、Mac、iPad、可穿戴设备，以及 App Store、iCloud、广告与支付等服务业务。其竞争力来自软硬件一体化生态、品牌溢价与庞大的活跃设备基数。"
       },
       {
         "heading": "近期动态",
-        "body": "近期市场层面，标普500录得4月以来最低收盘，半导体板块出现回调，英伟达一度在市值排名上仅次于苹果。与苹果直接相关的报道包括：AI热潮导致存储等元器件紧张、对平价智能手机形成冲击；以及对其增长方程和利润率压力的分析。新任CEO的公开活动也受到关注。"
-      },
-      {
-        "heading": "多头逻辑",
-        "body": "多头认为：庞大的活跃设备基数支撑服务业务的高毛利与稳定增长；强品牌和定价权有助于对冲成本；端侧AI功能有望催生换机周期；持续的回购与分红提供股东回报底线；在市场波动时，现金流稳定的大市值标的相对具备防御属性。"
-      },
-      {
-        "heading": "空头逻辑",
-        "body": "空头关注：AI需求挤占存储与先进制程产能，推高零部件成本并压缩毛利；平价机型需求受压；AI落地节奏相对竞争对手偏慢的担忧；监管对App Store抽成与默认搜索协议的潜在约束；以及地缘与关税因素对供应链和中国市场销售的扰动。当前估值较高，对增速放缓敏感。"
+        "body": "近期市场聚焦两点：一是有报道称苹果向 Micron 投入约85亿美元获取先进存储，被解读为对存储周期的重要押注；二是 Nvidia 市值逼近苹果，AI 叙事仍在改变大型科技股的相对估值。同时芯片板块在中美贸易期待下反弹，但也有机构提示芯片股仍可能回调。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "根据公开披露，议员Pelosi的PTR显示AAPL在2025-12-30有一笔新增买入，同时在2024-12、2025-10及2025-12期间有多笔卖出/减持，整体方向偏分化且披露存在滞后。Serenity在社交媒体讨论存储长约，间接涉及苹果成本端；Jensen相关报道多为市值排名对比，属于背景信息而非对苹果的直接判断。这些信号不构成投资依据。"
+        "body": "披露显示 Pelosi 相关申报中，AAPL 在2024年底至2025年底多次出现减持类交易，2025年12月底申报中同时出现新增与减持记录，整体方向以减持为主，但这类申报存在时滞且无法体现完整持仓背景。社交与评论类信息多为对存储和 AI 产业链的讨论或新闻转述，信号偏中性观察，不宜过度解读。"
       },
       {
-        "heading": "风险与观察要点",
-        "body": "主要风险包括：存储与零部件成本上行、消费电子需求疲软、宏观风险偏好下降、地缘局势与油价冲击、政策与监管不确定性。建议跟踪毛利率走势、服务收入占比、换机周期数据、供应链成本变化以及AI产品的实际落地情况。"
+        "heading": "多空分歧",
+        "body": "多方强调现金流、生态与回购带来的防御性，以及供应链锁定带来的成本可控；空方则认为估值已充分反映乐观预期，AI 竞争、存储成本上行和地缘风险可能压缩利润率与估值倍数。分歧核心在于高估值能否被服务增长与新产品周期持续支撑。"
+      },
+      {
+        "heading": "风险因素",
+        "body": "主要风险包括：消费电子需求放缓、监管与反垄断压力（应用商店、搜索分成等）、关税与出口政策变化、对中国市场与制造的依赖、存储及零部件成本上升，以及 AI 竞争下产品叙事落后的可能。宏观上，利率与美元走强也可能压制大型成长股估值。"
+      },
+      {
+        "heading": "估值与情绪",
+        "body": "当前相关评论认为苹果享有较高估值溢价，在市场风格向 AI 基础设施与半导体轮动时，相对表现可能受到影响。情绪面上，大型科技与芯片板块波动加大，既有反弹也有机构警示回调。估值是否合理取决于盈利增速、服务占比提升与资本回报的可持续性。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
         "name": "微软",
-        "note": "同为大市值科技龙头，软件与云业务占比更高，AI商业化路径更直接，可对比估值与增长质量"
-      },
-      {
-        "ticker": "GOOGL",
-        "name": "谷歌母公司Alphabet",
-        "note": "拥有安卓生态与AI模型能力，与苹果在移动平台及搜索分成上既竞争又合作"
-      },
-      {
-        "ticker": "005930.KS",
-        "name": "三星电子",
-        "note": "智能手机主要竞争对手，同时是存储芯片供应商，其存储定价直接影响苹果成本"
+        "note": "同为超大市值平台型公司，具备云与企业软件现金流，AI 布局更为直接，可作为估值与 AI 叙事对比"
       },
       {
         "ticker": "NVDA",
         "name": "英伟达",
-        "note": "AI算力龙头，市值与苹果竞逐榜首，反映市场对AI硬件与消费电子的资金偏好差异"
+        "note": "AI 算力龙头，市值接近苹果，增长更快但周期性与竞争风险更高"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "谷歌母公司 Alphabet",
+        "note": "拥有移动生态与搜索广告业务，与苹果在服务分成及 AI 方面关系密切"
+      },
+      {
+        "ticker": "005930.KS",
+        "name": "三星电子",
+        "note": "智能手机与存储双重角色，既是竞争对手也是存储供应商，可对照存储周期影响"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-16T09:28:52.935701Z"
+    "generatedAt": "2026-12-17T01:45:08.660831Z"
   },
   "news": [
     {
-      "id": "AAPL-144637869",
-      "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
+      "id": "AAPL-144647291",
+      "title": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
       "source": "Yahoo",
       "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=27c0c07fcbfd729d34e985dfef996ed3195b1a4754eadd857b597d4c2d07d9e3",
+      "url": "https://finnhub.io/api/news?id=03daaf60d9163b06295fa5193b16e4def9f50b72b8195f3a55b86f9d770189a3",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144634143",
-      "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+      "id": "AAPL-144647294",
+      "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
       "source": "Yahoo",
       "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=b39d1d33d1b83bdbc8adcbe270388896617f49c92636b6a1c0e0b592eda77544",
+      "url": "https://finnhub.io/api/news?id=a1f5b0c47df4f94e2e699d2b1952de4fa451f984247c53f23982369f5c23b9db",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144630943",
-      "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
+      "id": "AAPL-144647292",
+      "title": "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
       "source": "Yahoo",
       "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=008056fa1580aefeb4ee29c9d628f6d0d28e7d763a8a5724aa0559abc937e96e",
+      "url": "https://finnhub.io/api/news?id=c648268cb9b22f8b669ae88429cb7209e35b9515f09ebadcb9b51588e0d40e79",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144634416",
-      "title": "Apple: A Closer Look At Its Growth Equation And Margin Pressures",
-      "source": "SeekingAlpha",
-      "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=c2dd5c48e145379871fe8fac968528357e9206533025f6562b6a2db8348affa2",
-      "tags": [
-        "AAPL"
-      ]
-    },
-    {
-      "id": "AAPL-144627642",
-      "title": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+      "id": "AAPL-144647295",
+      "title": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
       "source": "Yahoo",
-      "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=898cab59e8e0f5dcb5fa5063638e0236c722b3efe8feab74e3aa4a700faa21f3",
+      "publishedAt": "2026-12-16",
+      "url": "https://finnhub.io/api/news?id=65cad2d0f83bf8fdc6f8a0a8c20ef0493ab78ff5aa6304c05d80d3b603064fab",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144628003",
-      "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+      "id": "AAPL-144646149",
+      "title": "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle",
       "source": "Yahoo",
-      "publishedAt": "2026-12-15",
-      "url": "https://finnhub.io/api/news?id=af0332fdbcb1886fa3848fde76d3e8037fabe9afefa6b4f97193d7be75894a99",
+      "publishedAt": "2026-12-16",
+      "url": "https://finnhub.io/api/news?id=6238f59e81ebe3f101b67141635b5ec30c71cf9f8e775b72d21ea5748a4a570b",
+      "tags": [
+        "AAPL"
+      ]
+    },
+    {
+      "id": "AAPL-144646156",
+      "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-16",
+      "url": "https://finnhub.io/api/news?id=1419f223e510ed26241b8233bce3e7b74467ac105c1a8039ee0b77e208583276",
       "tags": [
         "AAPL"
       ]
