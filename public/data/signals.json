@@ -365,6 +365,38 @@
   {
     "personId": "trump",
     "type": "social",
+    "asOf": "2026-12-17",
+    "sentiment": "watch",
+    "excerpt": "RT @ repjasonsmith When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus. Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit. Now, thanks to the numerous trade deals Pr",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117801644577985907",
+    "ticker": "",
+    "topics": [
+      "关税/贸易"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
+    "asOf": "2026-12-17",
+    "sentiment": "watch",
+    "excerpt": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801585072993111 View image Quoted Donald J. Trump https:// apps.apple.com/us/app/trump-ac counts-official-app/id6767364919 View image",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117801585801595674",
+    "ticker": "AAPL",
+    "topics": []
+  },
+  {
+    "personId": "trump",
+    "type": "social",
+    "asOf": "2026-12-17",
+    "sentiment": "watch",
+    "excerpt": "https:// apps.apple.com/us/app/trump-ac counts-official-app/id6767364919 View image",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117801585072993111",
+    "ticker": "AAPL",
+    "topics": []
+  },
+  {
+    "personId": "trump",
+    "type": "social",
     "asOf": "2026-12-16",
     "sentiment": "watch",
     "excerpt": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence ",
@@ -417,61 +449,83 @@
     ]
   },
   {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-12-10",
-    "sentiment": "watch",
-    "excerpt": "THE FED IS KILLING THE MARKET!!! President DJT",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117764851076599104",
-    "ticker": "",
-    "topics": [
-      "美联储/利率"
-    ]
-  },
-  {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-12-10",
-    "sentiment": "watch",
-    "excerpt": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, a",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117763600257404139",
-    "ticker": "",
-    "topics": [
-      "美联储/利率",
-      "大盘/宏观"
-    ]
-  },
-  {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-12-09",
-    "sentiment": "watch",
-    "excerpt": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used t",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117758446023682177",
-    "ticker": "",
-    "topics": [
-      "美联储/利率",
-      "通胀"
-    ]
-  },
-  {
     "personId": "musk",
     "type": "social",
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "sentiment": "watch",
-    "excerpt": "The SNL sketch that never happened 😂\nhttps://t.co/cyo2lKKr4o",
-    "postUrl": "https://x.com/elonmusk/status/2133261160518738018",
-    "ticker": "",
+    "excerpt": "Congratulations, Tesla Megapack team!",
+    "postUrl": "https://x.com/elonmusk/status/2133699885652447513",
+    "ticker": "TSLA",
     "topics": []
   },
   {
-    "personId": "musk",
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-17",
+    "sentiment": "watch",
+    "excerpt": "Woah this caught me off guard: $MU takes a $200M equity investment in $WOLF. \n\nThen announces a $600M deal. \n\n- \"multi-year agreement focuses on developing 300mm silicon carbide solutions to address thermal challenges in advanced packaging\"",
+    "postUrl": "https://x.com/aleabitoreddit/status/2133570433459106072",
+    "ticker": "MU",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-17",
+    "sentiment": "watch",
+    "excerpt": "Woah this caught me off guard: $MU takes a $200M equity investment in $WOLF. \n\nThen announces a $600M deal. \n\n- \"multi-year agreement focuses on developing 300mm silicon carbide solutions to address thermal challenges in advanced packaging\"",
+    "postUrl": "https://x.com/aleabitoreddit/status/2133570433459106072",
+    "ticker": "WOLF",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
     "type": "social",
     "asOf": "2026-12-16",
     "sentiment": "watch",
-    "excerpt": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was p",
-    "postUrl": "https://x.com/elonmusk/status/2133234026949595541",
-    "ticker": "TSLA",
+    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
+    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
+    "ticker": "MRVL",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-16",
+    "sentiment": "watch",
+    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
+    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
+    "ticker": "NVDA",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-16",
+    "sentiment": "watch",
+    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
+    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
+    "ticker": "AMD",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-16",
+    "sentiment": "watch",
+    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
+    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
+    "ticker": "ANET",
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-16",
+    "sentiment": "watch",
+    "excerpt": "TIL I'm the 195th most followed person on X at 1.07M followers! \n\nSurprised how many familiar faces I saw there! Unfortunately, my follower count has been outperforming my AI stocks lately...\n\n对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？ https:",
+    "postUrl": "https://x.com/aleabitoreddit/status/2133392561670848787",
+    "ticker": "",
     "topics": []
   },
   {
@@ -824,66 +878,6 @@
     "excerpt": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY).\n\nIf we look at the actual procurement patterns:\n\n- Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: ",
     "postUrl": "https://x.com/aleabitoreddit/status/2131183143814357063",
     "ticker": "SKHY",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-09",
-    "sentiment": "watch",
-    "excerpt": "$KEYS から $MU まで、いろんなブースのノベルティ集めが楽しいw\n\nSEMICON Japanで日本の友達にも会えて嬉しい！ https://t.co/yushXsQ4Mb",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130869030210986467",
-    "ticker": "KEYS",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-09",
-    "sentiment": "watch",
-    "excerpt": "$KEYS から $MU まで、いろんなブースのノベルティ集めが楽しいw\n\nSEMICON Japanで日本の友達にも会えて嬉しい！ https://t.co/yushXsQ4Mb",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130869030210986467",
-    "ticker": "MU",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-09",
-    "sentiment": "watch",
-    "excerpt": "$AAOI at TMT conference:\n\n- “In my 30 years at AOI, I have not seen a chasm in terms of the viewpoint of the investment community relative to our industry\n\nThere's a giant disconnect there… the last 10 days, I've sat down with customers who",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130841997556720071",
-    "ticker": "AAOI",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-09",
-    "sentiment": "watch",
-    "excerpt": "AI space bottlenecks like Singulus ($SNG) went brrr today https://t.co/atH3WRfayB",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130679803691065401",
-    "ticker": "SNG",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-09",
-    "sentiment": "watch",
-    "excerpt": "This is going to the Serenity HALL OF FAME alongside $AXTI\n\nWith reports $SPCX looking to acquire ATEX FOR the EXACT same 900 MHz spectrum\n\n3 days later… Ahhhhhhh!!!! \n\nI was going to save space bottleneck ideas for 2027 but decided to shar",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130647132386537603",
-    "ticker": "AXTI",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-09",
-    "sentiment": "watch",
-    "excerpt": "This is going to the Serenity HALL OF FAME alongside $AXTI\n\nWith reports $SPCX looking to acquire ATEX FOR the EXACT same 900 MHz spectrum\n\n3 days later… Ahhhhhhh!!!! \n\nI was going to save space bottleneck ideas for 2027 but decided to shar",
-    "postUrl": "https://x.com/aleabitoreddit/status/2130647132386537603",
-    "ticker": "SPCX",
     "topics": []
   },
   {

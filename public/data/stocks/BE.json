@@ -3,21 +3,14 @@
   "name": "Bloom Energy",
   "exchange": "NYSE",
   "sector": "清洁能源",
-  "price": 192.02,
-  "change5dPct": 1.7,
-  "changeYtdPct": -32.6,
-  "marketCap": "$56.8B",
-  "pe": 108.9,
+  "price": 212.21,
+  "change5dPct": 17.7,
+  "changeYtdPct": -35.5,
+  "marketCap": "$62.7B",
+  "pe": 121.5,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
-    {
-      "t": "2026-06-17",
-      "o": 283.41,
-      "h": 295.83,
-      "l": 280.41,
-      "c": 284.99
-    },
     {
       "t": "2026-06-18",
       "o": 297.6,
@@ -892,132 +885,146 @@
       "h": 184.55,
       "l": 177.22,
       "c": 178.16
+    },
+    {
+      "t": "2026-12-16",
+      "o": 187.61,
+      "h": 193.84,
+      "l": 182.3,
+      "c": 192.02
+    },
+    {
+      "t": "2026-12-17",
+      "o": 203.32,
+      "h": 215.99,
+      "l": 202.25,
+      "c": 212.21
     }
   ],
   "thesis": {
     "bull": [
-      "AI 数据中心对电力的需求激增，Bloom 的固态氧化物燃料电池可现场供电、并网等待短，近期随 AI 基础设施股反弹上涨约 7%，并获得评级上调至买入",
-      "与 Oracle 的 AI 建设绑定约 1.2 GW 装机规模，订单可见度较高；若 Oracle 项目按计划获得资金并落地，收入确认有支撑",
-      "跟踪的国会议员（Pelosi）于 2026 年 7 月下旬披露新建多笔 BE 多头交易，反映市场对其 AI 电力主题的关注，但属滞后披露，仅供参考"
+      "AI数据中心对电力的需求激增，Bloom的固体氧化物燃料电池可现场供电、部署快于电网接入，近期多家机构上调评级，推动股价年内涨约146%",
+      "公司与数据中心及AI基础设施客户的合作持续扩大，订单与产能扩张若兑现，营收增长和规模效应有望改善盈利",
+      "国会议员佩洛西披露于2026年7月下旬新建仓BE，被市场视为情绪面的正向信号，叠加AI电力主题的风险偏好回升"
     ],
     "bear": [
-      "估值已大幅透支增长预期，股价对 AI 资本开支情绪和芯片板块波动高度敏感；近期有分析称芯片股可能再回调 10% 至 15%",
-      "订单高度集中于少数大客户（如 Oracle），客户融资进度、项目延期或取消会直接冲击收入；Oracle 的资金与债务压力是潜在隐患",
-      "燃料电池依赖天然气，面临燃料成本、碳排放争议、政策与补贴（如税收抵免）变动风险，同时需面对燃气轮机（GE Vernova）等竞争者扩产"
+      "股价大幅上涨后估值偏高，已计入较多AI电力需求预期，若订单落地或毛利率改善不及预期，回调幅度可能较大",
+      "公司历史上盈利能力不稳定，依赖融资与资本开支扩产，存在现金流压力和股权稀释风险",
+      "天然气价格、政策补贴（如税收抵免）变动，以及与燃气轮机、储能等方案的竞争，可能影响项目经济性；国会议员持仓披露存在滞后，参考价值有限"
     ],
     "watch": [
-      "Oracle 等核心客户 AI 建设的融资落地与交付节奏，以及 1.2 GW 订单向收入和现金流转化的进度",
-      "毛利率、产能扩张与现金消耗：能否在放量的同时改善盈利并减少再融资稀释",
-      "宏观与政策变量：中美贸易缓和、美债收益率与美元走强、AI 资本开支预期，以及清洁能源税收政策走向"
+      "季度订单、积压订单、交付量及毛利率走势，以及大客户合同能否转化为收入",
+      "天然气价格与美国能源政策、税收抵免的变化，以及中东局势引发的能源价格波动",
+      "AI资本开支周期与市场风险偏好（如英伟达、美光等财报与指引），以及公司融资、增发或可转债动向"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Bloom Energy 是美国固态氧化物燃料电池（Bloom Energy Server）制造商，产品以天然气或氢气为燃料，提供现场、持续的分布式发电。客户涵盖数据中心、零售、医疗和工业用户，近年增长重心转向 AI 数据中心供电。"
+        "body": "Bloom Energy 是美国分布式发电企业，核心产品为固体氧化物燃料电池（Energy Server），可用天然气或氢气发电，面向数据中心、工业、医疗及零售等客户，提供现场、不依赖电网的稳定电力。"
       },
       {
-        "heading": "近期催化与走势",
-        "body": "12 月 16 日在芯片股随中美贸易乐观情绪反弹的背景下，AI 电力概念股（Bloom、GE Vernova）同步走强，Bloom 单日上涨约 7%，此前经历了一轮回调。另有评级被上调至买入的报道。新闻显示市场仍在 AI 资本开支预期与估值压力之间摇摆。"
+        "heading": "近期催化剂",
+        "body": "近期新闻显示，多家机构上调评级，股价单日上涨约10%至11%，被视为重燃AI电力交易。同时，甲骨文获批OpenAI数据中心燃气管道等消息，凸显数据中心对现场供电的需求。科技股在美光财报后整体反弹，带动风险偏好回升。"
       },
       {
-        "heading": "增长驱动",
-        "body": "数据中心面临电网接入排队长、容量紧张的问题，现场发电可缩短上线时间。与 Oracle 相关的约 1.2 GW 项目被视为核心增量来源。若更多超大规模云厂商或 AI 租赁方采用，订单渠道有扩展空间。"
-      },
-      {
-        "heading": "风险与分歧",
-        "body": "多方认为 Bloom 是 AI 电力瓶颈的直接受益者；空方则强调估值偏高、客户集中、融资环境依赖，以及 AI 投资周期若降温的下行弹性。近期市场关于 AI 泡沫、芯片股回撤和 Nvidia 相关事件的讨论，放大了该股的波动。"
+        "heading": "多空分歧",
+        "body": "多方认为AI算力扩张带来长期电力缺口，Bloom具备快速部署优势，订单可见度提升；空方则强调估值已大幅抬升，盈利兑现和现金流仍待验证，且股价对AI情绪高度敏感，波动较大。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "数据显示 Pelosi 披露的 PTR 中，有 2026 年 7 月 24 日和 28 日两笔 BE 多头新建仓交易，披露日为 8 月 21 日。国会议员披露存在最长 45 天的延迟，且交易动机不明，不宜视为独立的投资依据。"
+        "body": "披露显示佩洛西在2026年7月24日和28日有两笔BE买入申报，均为新建仓，披露日为8月21日。此类披露存在时滞且仅反映个人交易，不构成对基本面的判断，也不应视为投资建议。"
       },
       {
-        "heading": "宏观与行业背景",
-        "body": "近期市场受中美贸易与芯片出口预期、美债收益率上行、美元走强影响。AI 基础设施板块（芯片、存储、电力设备）表现联动度较高，Broadcom、Micron 等的业绩与指引会影响整个 AI 链条的风险偏好。"
+        "heading": "宏观与行业环境",
+        "body": "中东油轮遇袭推升油价，能源价格波动加大，可能影响天然气成本预期；另一方面，美股近期在科技股带动下反弹，但此前标普500经历约四个月的下滑，市场情绪仍显脆弱。AI资本开支周期是行业核心变量。"
+      },
+      {
+        "heading": "风险与局限",
+        "body": "本分析基于公开新闻和披露，未涵盖公司最新财务数据与估值模型，信息可能不完整或滞后。股价短期涨幅较大，波动风险较高，投资者应结合自身情况独立判断。本内容不构成买卖建议。"
       }
     ],
     "comparables": [
       {
         "ticker": "GEV",
         "name": "GE Vernova",
-        "note": "燃气轮机与电网设备龙头，同样受益于 AI 电力需求，规模大、业务更多元，与 Bloom 形成技术路线竞争"
-      },
-      {
-        "ticker": "PLUG",
-        "name": "Plug Power",
-        "note": "氢能与燃料电池公司，技术路线相近，但盈利和现金流状况更弱"
+        "note": "燃气轮机与电网设备龙头，同样受益于数据中心电力需求，是现场供电的主要替代方案"
       },
       {
         "ticker": "CAT",
         "name": "Caterpillar",
-        "note": "提供数据中心备用及现场发电机组，是分布式供电的传统竞争者"
+        "note": "提供数据中心备用及主电源发电机组与燃气发电设备，与Bloom在现场供电领域存在竞争"
       },
       {
         "ticker": "VRT",
         "name": "Vertiv",
-        "note": "数据中心电力与散热基础设施供应商，同属 AI 基础设施主题，可作为估值与情绪对照"
+        "note": "数据中心电力与散热基础设施供应商，与AI基建周期高度相关"
+      },
+      {
+        "ticker": "PLUG",
+        "name": "Plug Power",
+        "note": "氢能与燃料电池同业，业务模式和盈利状况差异较大，可作为燃料电池板块情绪参照"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-17T01:44:51.748137Z"
+    "generatedAt": "2026-12-18T00:18:39.166146Z"
   },
   "news": [
     {
-      "id": "BE-144646184",
-      "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=4b77542442d78a689a3a96e5246141890e74fdecb0a66ffcd2a6dd10d29c96e5",
+      "id": "BE-144696913",
+      "title": "S&P 500 Market Movers: Top Gainers and Losers in Today's US Session",
+      "source": "ChartMill",
+      "publishedAt": "2026-12-17",
+      "url": "https://finnhub.io/api/news?id=482314dd279bcd8a96843567f31381e3ea1b8be3b5893bcb272ce77e6da41c85",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144646156",
-      "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
+      "id": "BE-144696354",
+      "title": "Bloom Energy Is Up 146% This Year and Jumped Another 11% Today. Can BE Stock Hit $250 by the End of 2027?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=1419f223e510ed26241b8233bce3e7b74467ac105c1a8039ee0b77e208583276",
+      "publishedAt": "2026-12-17",
+      "url": "https://finnhub.io/api/news?id=3e8336c76f15fe4f7b8f22b3b6391f755913f2e0818e713172719dd178ee01a1",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144645092",
-      "title": "Bloom Energy Soars 7%, GE Vernova Up 8% as AI Power Stocks Rebound From Selloff",
+      "id": "BE-144695218",
+      "title": "Bloom Energy Stocks Surge 10.67% After Fresh Upgrades Revive the AI Power Trade",
       "source": "Yahoo",
-      "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=da0f1aaa6912aa0141a2f12e5883d0002b1bc006acd625892b2e310f67c213d8",
+      "publishedAt": "2026-12-17",
+      "url": "https://finnhub.io/api/news?id=0ed4c9029c2913fa524d450d04440b10043b8b9767b93169463c78a8ceeef3e3",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144643706",
-      "title": "GE Vernova, Bloom Energy Jump As AI Infrastructure Stocks Power Up",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=deabbf0402670902ecbe8ef8b5fa26fc22998514c53a90f19e4bb54a31a3774e",
+      "id": "BE-144696906",
+      "title": "S&P 500 Top Gainers and Losers in Today's US Session",
+      "source": "ChartMill",
+      "publishedAt": "2026-12-17",
+      "url": "https://finnhub.io/api/news?id=850083dd47476b6d419e9259583df29d6cf0b062173664f26fff2fa53589bde7",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144644066",
-      "title": "All You Need to Know About Bloom Energy (BE) Rating Upgrade to Buy",
+      "id": "BE-144693938",
+      "title": "Oracle stock rises on OpenAI data center gas pipeline approval",
       "source": "Yahoo",
-      "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=9a9506e5941a0dc0799299deebf3812014601dc55cf860a214f4108e4aecbdae",
+      "publishedAt": "2026-12-17",
+      "url": "https://finnhub.io/api/news?id=d6bd95ba145ac79381c0609ab4000e7af31239ed2dd7ee4d7d2a03748da8e669",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144642520",
-      "title": "Bloom Energy Has 1.2 GW Riding on Oracle’s “Fully Funded” AI Build-Out",
+      "id": "BE-144693909",
+      "title": "Nancy Pelosi Stock Picks Near Their End: Congresswoman Spends 21x Salary on New Investment",
       "source": "Yahoo",
-      "publishedAt": "2026-12-16",
-      "url": "https://finnhub.io/api/news?id=878fe017456f2e1dcee10cfe8f7e5dd3a4250881d249ea6f50c33ed2671e6d0e",
+      "publishedAt": "2026-12-17",
+      "url": "https://finnhub.io/api/news?id=cebca028ffe0290397ecd67e899bb17dc6e7bcda099b96f3898948663107e640",
       "tags": [
         "BE"
       ]
