@@ -4,17 +4,17 @@
     "name": "NVIDIA Corporation",
     "exchange": "NASDAQ",
     "sector": "半导体",
-    "price": 137.77,
-    "change5dPct": 9.7,
-    "changeYtdPct": -34.6
+    "price": 141.22,
+    "change5dPct": 10.7,
+    "changeYtdPct": -32.3
   },
   {
     "ticker": "MRVL",
     "name": "Marvell Technology",
     "exchange": "NASDAQ",
     "sector": "半导体",
-    "price": 176.69,
-    "change5dPct": 21.7,
+    "price": 175.2,
+    "change5dPct": 17.7,
     "changeYtdPct": -43.1
   },
   {
@@ -22,26 +22,26 @@
     "name": "Bloom Energy",
     "exchange": "NYSE",
     "sector": "清洁能源",
-    "price": 212.21,
-    "change5dPct": 17.7,
-    "changeYtdPct": -35.5
+    "price": 212.87,
+    "change5dPct": 21.0,
+    "changeYtdPct": -38.5
   },
   {
     "ticker": "AAPL",
     "name": "Apple Inc.",
     "exchange": "NASDAQ",
     "sector": "消费电子",
-    "price": 328.73,
-    "change5dPct": -3.7,
-    "changeYtdPct": 10.3
+    "price": 337.76,
+    "change5dPct": -0.3,
+    "changeYtdPct": 13.7
   },
   {
     "ticker": "SMH",
     "name": "VanEck Semiconductor ETF",
     "exchange": "NASDAQ",
     "sector": "半导体 ETF",
-    "price": 468.28,
-    "change5dPct": 13.3,
-    "changeYtdPct": -29.0
+    "price": 470.61,
+    "change5dPct": 10.2,
+    "changeYtdPct": -29.6
   }
 ]

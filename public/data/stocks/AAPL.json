@@ -3,21 +3,14 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 328.73,
-  "change5dPct": -3.7,
-  "changeYtdPct": 10.3,
-  "marketCap": "$4.78T",
-  "pe": 36.2,
+  "price": 337.76,
+  "change5dPct": -0.3,
+  "changeYtdPct": 13.7,
+  "marketCap": "$4.91T",
+  "pe": 37.1,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
-    {
-      "t": "2026-06-18",
-      "o": 298.11,
-      "h": 300.57,
-      "l": 295.62,
-      "c": 298.01
-    },
     {
       "t": "2026-06-22",
       "o": 297.31,
@@ -899,132 +892,139 @@
       "h": 329.9,
       "l": 324.96,
       "c": 328.73
+    },
+    {
+      "t": "2026-12-18",
+      "o": 331.94,
+      "h": 338.6,
+      "l": 326.33,
+      "c": 337.76
     }
   ],
   "thesis": {
     "bull": [
-      "苹果与美光达成约85亿美元的芯片合作，市场解读为有助于稳定存储供应链，12月17日股价随科技股反弹上涨",
-      "科技股在AI乐观情绪带动下重拾涨势，苹果作为全球市值最高的公司之一，在市场风险偏好回升时受益于大盘与指数权重",
-      "服务业务与庞大的存量设备生态提供高毛利、可持续的现金流，叠加持续回购，为估值提供支撑"
+      "苹果生态与服务业务具备高黏性，装机量庞大，服务收入占比提升有望持续改善整体毛利率与盈利稳定性",
+      "市值位居全球前列，现金流充沛，持续回购与分红为股东回报提供支撑，大盘科技股在近期年末行情中表现偏强",
+      "端侧AI与自研芯片的整合能力可能带动换机周期，叠加硬件、软件、服务一体化的护城河，竞争壁垒较深"
     ],
     "bear": [
-      "存储价格走高（美光营收同比增长数倍，市场讨论存储涨价具有持续性）可能推高iPhone等硬件的元器件成本，挤压毛利率",
-      "标普500此前出现约四个月的下跌，宏观与地缘风险（中东油轮遇袭、油价上行）可能抑制消费电子需求并加剧市场波动",
-      "市场资金明显偏向英伟达、博通等AI芯片标的，英伟达市值已逼近苹果，苹果在AI叙事中的相对吸引力受到质疑"
+      "近期有报道称苹果缩减Vision Pro开发，显示新品类拓展不及预期，增长仍高度依赖iPhone",
+      "估值相对英伟达等AI龙头缺乏增长弹性，且英伟达市值逼近甚至挑战其全球第一的位置，市场资金可能向AI算力主题倾斜",
+      "监管、关税、供应链集中及地缘冲突（中东航运与油价扰动）带来成本与需求不确定性；美国国会议员相关披露中出现多笔减持记录，情绪面偏谨慎"
     ],
     "watch": [
-      "苹果与美光合作的后续细节，包括供货价格、产能锁定及对毛利率的实际影响",
-      "公司AI功能的推进节奏与换机周期表现，以及服务业务增速",
-      "宏观与地缘变化（油价、利率、关税与监管政策）对消费需求和供应链的影响"
+      "下一财季iPhone与服务收入增速、毛利率变化，以及端侧AI功能对换机的实际拉动",
+      "Vision Pro等新品类的战略调整、AI合作进展及资本开支走向",
+      "美债收益率与美元走势对大型科技股估值的影响，以及监管与关税政策变化"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果公司是全球领先的消费电子与服务企业，核心产品包括iPhone、Mac、iPad、可穿戴设备，以及App Store、iCloud、Apple Music等服务。公司以软硬件一体化生态和强品牌黏性著称，市值位居全球前列。"
+        "body": "苹果公司是全球领先的消费电子与服务企业，核心产品包括iPhone、Mac、iPad、可穿戴设备，并通过App Store、iCloud、Apple Music、支付等服务形成软硬件闭环生态，业务遍布全球主要市场。"
       },
       {
         "heading": "近期动态",
-        "body": "12月17日苹果股价在科技股反弹中上涨，市场关注其与美光约85亿美元的芯片合作。同期美光财报显示营收增长数倍，但盘后股价下跌；英伟达、博通等AI芯片股走强，英伟达市值升至全球第二，仅次于苹果。另有评论称巴菲特去世后伯克希尔董事会出现变动，并有观点建议蒂姆·库克加入。"
+        "body": "近期新闻显示苹果正缩减Vision Pro开发，同时市场讨论其与英伟达在全球市值排名上的竞争；年末大型科技股在较高美债收益率与美元走势下仍有反弹。特朗普在社交平台转发了与苹果应用商店相关的官方应用链接，属中性信息，未体现明确政策含义。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "据公开披露，佩洛西相关申报显示2025年10月至12月间多笔苹果股票交易，方向以减持为主，其中2025年12月30日同时出现新增与退出记录，信号并不一致。特朗普的社交帖子仅涉及一款应用商店中的官方应用链接，不构成对苹果基本面的判断。Serenity的帖子讨论存储价格持续性，黄仁勋相关报道仅提及英伟达与苹果的市值排名，均属中性信息。国会议员披露存在时滞，参考价值有限。"
+        "body": "佩洛西相关的议员交易披露显示，2024年底至2025年底及2026年初苹果多次出现减持记录，同时2025年12月30日另有一笔新增买入披露，方向并不一致，可能反映期权或仓位调整，不宜过度解读。黄仁勋相关内容主要为媒体对英伟达与苹果市值排名的讨论，属观察性信息。"
       },
       {
-        "heading": "多头逻辑",
-        "body": "多头认为苹果拥有稳固的现金流、高毛利的服务业务和强大的生态护城河，回购持续进行。与美光的合作有望保障存储供应，AI功能落地可能带动换机周期。在市场风险偏好回升阶段，大型权重股往往受益。"
+        "heading": "多空分歧",
+        "body": "多方强调服务业务、现金流与生态护城河带来的盈利确定性与防御属性；空方则关注硬件增长放缓、新品类进展不及预期，以及在AI主题中相对缺乏弹性。分歧核心在于端侧AI能否转化为可观的换机周期与服务增量。"
       },
       {
-        "heading": "空头逻辑",
-        "body": "空头关注存储等元器件成本上升对毛利率的压力、硬件需求增长放缓、AI进展相对落后于竞争对手，以及监管与关税等政策风险。此外，资金向AI芯片等高弹性标的集中，可能使苹果在相对表现上落后。宏观层面，油价上升与地缘冲突加剧了不确定性。"
+        "heading": "估值与市场环境",
+        "body": "相关报道提到若按英伟达的市盈率衡量会产生显著估值对比，反映市场对两者增长预期的差异。宏观层面，美债收益率上行、美元处于近两年高位、中东局势推高油价，对高估值大型科技股构成压力，但年末资金风格仍偏向大盘科技。"
       },
       {
-        "heading": "估值与风险",
-        "body": "苹果估值相对大盘处于较高水平，市场对其增长的定价已较为充分，因此对业绩不及预期较为敏感。主要风险包括供应链成本、监管与反垄断、地缘政治与关税、消费需求变化及AI竞争格局。以上内容仅为信息整理，不构成投资建议。"
+        "heading": "风险与展望",
+        "body": "主要风险包括iPhone需求波动、中国市场竞争、关税与供应链安排、App Store监管与分成政策变化，以及AI战略落地节奏。后续需关注财报披露的收入结构、毛利率、回购规模，以及AI与新品类的实际进展。以上内容仅为信息整理，不构成投资建议。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
         "name": "微软",
-        "note": "同为超大市值科技公司，软件与云业务占比更高，AI布局更为直接"
+        "note": "同为大型科技平台，软件与云服务占比高，AI布局更偏企业端，可对比增长与估值"
       },
       {
         "ticker": "NVDA",
         "name": "英伟达",
-        "note": "AI芯片龙头，市值逼近苹果，增长弹性更高但周期性与集中度风险更大"
+        "note": "AI算力龙头，市值与苹果竞争全球第一，增长弹性更高但周期性与集中度风险也更大"
       },
       {
         "ticker": "GOOGL",
         "name": "谷歌母公司Alphabet",
-        "note": "拥有移动操作系统与搜索业务，与苹果在生态和AI上既合作又竞争"
+        "note": "同时拥有移动生态与AI能力，并与苹果在搜索分成上有业务关联"
       },
       {
         "ticker": "005930.KS",
         "name": "三星电子",
-        "note": "智能手机与存储芯片双重业务，直接竞争对手同时也是苹果的存储供应商"
+        "note": "智能手机与消费电子直接竞争对手，同时涉足存储与芯片业务"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-18T00:18:55.191133Z"
+    "generatedAt": "2026-12-19T00:11:17.754261Z"
   },
   "news": [
     {
-      "id": "AAPL-144697233",
-      "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+      "id": "AAPL-144733881",
+      "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=057de3781f663a881238cab6e3de6d1f1d124a63d1414ad61c23b779562dfc7e",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144697234",
-      "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+      "id": "AAPL-144733882",
+      "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=44a819584803473283a524a969c3854844dc7046f7ed3f8572a97a270ff8f7ec",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=19e4968006520bceb9c77f88cd83073f0744797600db7260cea5c81f3524b65a",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144697235",
-      "title": "Buffett’s Death Brings Change to Berkshire’s Board. Tim Cook Would Be Good Addition.",
+      "id": "AAPL-144733883",
+      "title": "VOO Owns More Than 500 Stocks. Vanguard Sells a 0.05% ETF That Keeps Only About 170 of the Biggest",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=a68a8fcfcca17d5b6b64d9b4d0835c26f5811e9c15feece661d536ffab058cb2",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=01fe4802f722c730089f4829bae8f700666b7b465baf9e8d536a3205ced23bd9",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144697237",
-      "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn’t Care.",
+      "id": "AAPL-144733884",
+      "title": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=ed49a45949d0adc4cb0a37c5d535ce1ebf3950f861d847455ca1a9b57904b0c6",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=9be6f0ccd9363ed77bfde8ce0234f80f5fb21c55c31436b351a906220d268a19",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144697238",
-      "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+      "id": "AAPL-144732955",
+      "title": "Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=ea8de354cdd52c6cf49e280acaf1e549b16bd3a5654b5c99ec19232922c03c6a",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=a908b33ea613c5f81e3915aac6e18f32b75b586bb14326ba1ad3b93096e6477d",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144697236",
-      "title": "CNBC’s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
+      "id": "AAPL-144732956",
+      "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=ce702160e576be526baa2a83d04fe615fd64d428059e61585c72fdcc871bab22",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=f503621c8e30a7822cfaa3a0c36a4b8c44a494650ae5f0e0270a0da7ed6d8231",
       "tags": [
         "AAPL"
       ]

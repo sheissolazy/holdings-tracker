@@ -3,21 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 137.77,
-  "change5dPct": 9.7,
-  "changeYtdPct": -34.6,
-  "marketCap": "$3.31T",
-  "pe": 13.1,
+  "price": 141.22,
+  "change5dPct": 10.7,
+  "changeYtdPct": -32.3,
+  "marketCap": "$3.39T",
+  "pe": 14.6,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-18",
-      "o": 207.33,
-      "h": 211.39,
-      "l": 206.5,
-      "c": 210.69
-    },
     {
       "t": "2026-06-22",
       "o": 211.44,
@@ -897,134 +890,146 @@
       "t": "2026-12-17",
       "o": 130.41,
       "h": 138.46,
-      "l": 130.39,
+      "l": 130.35,
       "c": 137.77
+    },
+    {
+      "t": "2026-12-18",
+      "o": 137.65,
+      "h": 141.71,
+      "l": 134.57,
+      "c": 141.22
     }
   ],
   "thesis": {
     "bull": [
-      "AI 算力需求持续：近期科技股在 AI 乐观情绪下反弹，Nvidia 带动 Nasdaq 走强，Micron 营收同比大幅增长，显示 AI 基础设施链条的需求仍然强劲",
-      "生态与定制芯片受益：Broadcom、Marvell 等定制 AI 芯片厂商同步上涨，OpenAI 数据中心等大型项目获批，说明下游资本开支仍在推进，利好 GPU 平台与配套软硬件生态",
-      "跟踪者动向偏多：佩洛西披露的交易中，2025 年 12 月底与 2026 年 1 月出现新建多头记录；特朗普提及与科技公司的超级智能合作协议，政策层面对 AI 产业表态积极"
+      "AI 算力需求延续：新闻显示 Micron、Marvell 等 AI 产业链公司走强，半导体权值股在近期反弹中领涨，数据中心资本开支与 Oracle 等客户的 AI 扩张仍在推进，利好 NVDA 的 GPU 与系统出货",
+      "生态与护城河：CUDA 软件栈、网络互连与整机系统方案构成高转换成本，若 AI 基础设施继续扩张，公司在训练与推理市场的龙头地位有望延续",
+      "政策与产业链支持：美国商务部称本土先进芯片产能占比有望提升，TSMC 大规模投资美国，白宫公开强调 AI 国家战略，有助于供应链稳定与需求预期；佩洛西家族 2025年12月底至2026年1月的披露中出现新增多头交易，可作情绪参考但不构成依据"
     ],
     "bear": [
-      "竞争与客户自研：定制 AI 芯片（ASIC）厂商表现强势，市场对其增速的预期上调，可能分流部分 GPU 需求，并压缩 NVDA 在大客户中的份额与议价空间",
-      "估值与市场波动：新闻提到标普 500 此前出现约四个月的回调，行情依赖 AI 乐观情绪，一旦资本开支预期下调，高估值科技股的回撤风险较大",
-      "宏观与地缘风险：中东油轮遭袭、油价上涨、霍尔木兹局势紧张，可能推升通胀与利率预期，同时出口管制等政策不确定性仍可能影响收入"
+      "AI 周期见顶与估值压力：媒体出现「AI 牛市在弯曲」「AI 犹豫」「科技历史性回撤」等讨论，若资本开支增速放缓，高预期难以兑现，股价波动可能放大",
+      "竞争与客户自研：Marvell 等定制芯片与互连方案走强，云厂商自研加速器可能侵蚀份额与议价能力；融资方式与回报周期也受市场质疑（如光模块公司案例）",
+      "宏观与治理不确定性：美元处于21个月高位、美债收益率上升、中东航运与油价风险，叠加纽约时报报道的董事会就黄仁勋职务变动与政府沟通，管理层稳定性与出口管制政策存在不确定性；佩洛西披露中同期亦有减持/退出记录，信号并不一致"
     ],
     "watch": [
-      "下一季度财报与指引：数据中心收入增速、毛利率走势，以及新一代产品的出货节奏",
-      "大客户资本开支与融资方式：云厂商、OpenAI 等的投资计划，以及 AI 公司融资结构是否可持续",
-      "定制芯片与竞品进展：Broadcom、Marvell、AMD 的份额变化，以及地缘与出口政策对中国市场的影响"
+      "下一季度财报及指引：数据中心收入增速、毛利率、Blackwell/下一代平台的出货节奏与库存情况",
+      "管理层与董事会动态：黄仁勋相关人事报道的后续进展，以及公司与美国政府关于出口许可、对华销售的沟通结果",
+      "大客户资本开支与定制芯片进展：云厂商2027年资本开支指引、Oracle 等项目交付情况，以及 Marvell、博通等替代方案的份额变化"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "NVIDIA 是全球领先的加速计算与 AI 芯片公司，核心产品为数据中心 GPU、网络互联（NVLink、InfiniBand、以太网）及 CUDA 软件生态，业务还覆盖游戏显卡、专业可视化与汽车平台。"
+        "body": "NVIDIA 是全球领先的加速计算与 AI 芯片公司，核心产品包括数据中心 GPU、网络互连（NVLink、InfiniBand、以太网）、整机系统与 CUDA 软件平台，同时覆盖游戏、专业可视化与汽车业务。数据中心业务是收入与利润的主要来源，客户集中于大型云厂商、AI 实验室与主权项目。"
       },
       {
         "heading": "近期动态",
-        "body": "12 月中旬科技股在 AI 相关乐观情绪下反弹，Nvidia 上涨并带动纳指，Micron 财报显示营收大幅增长，博通、Marvell 等定制芯片股同样走强。同时市场也在消化此前标普 500 的回调与地缘风险。"
+        "body": "近期市场在年末呈现科技股反弹，半导体权值股在美债收益率走高、美元升至21个月高位的背景下仍获买盘。同时有报道称 NVIDIA 董事会在黄仁勋被免职后一天曾与政府沟通其回归事宜，该信息来自媒体转述，细节与后续仍需以公司公告为准。估值比较类文章也在讨论 NVIDIA 与苹果的市盈率差异。"
       },
       {
-        "heading": "多头逻辑",
-        "body": "多头认为 AI 训练与推理需求仍处扩张期，NVDA 在算力平台、软件生态与系统级方案上的领先难以短期复制；存储、电力、数据中心等上下游景气佐证需求，大型 AI 项目持续获批推进。"
-      },
-      {
-        "heading": "空头逻辑",
-        "body": "空头关注客户集中度、定制 ASIC 与 AMD 的替代压力、估值对增长预期的高敏感度，以及 AI 投资回报与融资可持续性的疑虑。地缘冲突与出口限制也可能影响业绩与情绪。"
+        "heading": "多空分歧",
+        "body": "多方认为 AI 基础设施投资仍处早期，NVIDIA 在算力、软件与网络上的一体化优势难以短期复制；空方则强调周期性、客户集中、定制芯片替代以及高估值对增速放缓的敏感性。市场对「AI 牛市是否见顶」的讨论升温，使得短期情绪与基本面预期之间存在分歧。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "佩洛西的申报显示 NVDA 交易呈反复进出：2024 年 12 月至 2025 年 1 月及 2025 年 12 月至 2026 年 1 月均有买入与卖出记录，信号并不单边，且披露存在滞后，参考价值有限。特朗普与 Serenity 的相关发言多为中性观察，未直接构成对 NVDA 的明确判断。"
+        "body": "佩洛西相关披露显示：2024年12月至2025年1月以及2025年12月至2026年1月均出现买入与退出并存的记录，方向并不单一，且披露存在时滞，参考价值有限。特朗普发文提及超级智能协议，对 AI 产业形成政策层面的关注，但未直接涉及具体买卖。Serenity 的帖子多为产业链主题讨论，情绪标注为观望，并无针对 NVDA 的明确结论。"
       },
       {
-        "heading": "风险与观察要点",
-        "body": "需关注数据中心需求持续性、毛利率变化、竞品份额、出口管制与地缘局势，以及宏观利率与市场风险偏好。多空分歧的核心在于 AI 资本开支周期的长度，以及 NVDA 能否在定制芯片竞争下维持份额与利润率。"
+        "heading": "风险因素",
+        "body": "主要风险包括：AI 资本开支周期放缓；客户自研芯片与竞争对手追赶；出口管制与地缘政治（含中东局势导致的能源与航运扰动）；管理层与治理层面的不确定性；高估值在利率与美元上行环境下的脆弱性；以及供应链对台积电先进制程与封装产能的依赖。"
+      },
+      {
+        "heading": "估值与展望",
+        "body": "估值方面，市场常以远期市盈率及与大型科技股的比较来衡量，增长预期已较高，对指引与利润率变化敏感。展望取决于2027年云厂商资本开支、新一代平台的爬坡、推理需求增长以及政策环境。上述信息均基于公开新闻与披露，不构成买卖建议，投资者应结合最新财报与自身风险承受能力独立判断。"
       }
     ],
     "comparables": [
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices",
-        "note": "数据中心 GPU 的直接竞争者，近期股价同步走强"
+        "note": "数据中心 GPU 的主要竞争对手，份额与软件生态成熟度是比较焦点"
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
-        "note": "定制 AI 芯片与网络交换芯片龙头，被视为 ASIC 路线的主要受益者"
+        "note": "定制 AI 加速器与网络芯片供应商，代表云厂商自研路线的替代威胁"
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "note": "定制 AI 芯片与数据中心互联供应商，近期涨幅明显"
+        "note": "定制芯片与数据中心互连产品，近期新品带动股价上涨，与 NVIDIA 在互连环节存在竞争与互补"
+      },
+      {
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing",
+        "note": "NVIDIA 先进制程与封装的核心代工伙伴，产能与美国投资进展影响供应"
       },
       {
         "ticker": "MU",
         "name": "Micron Technology",
-        "note": "HBM 与存储供应商，财报反映 AI 需求，是 GPU 供应链的关键配套"
+        "note": "HBM 存储供应商，与 NVIDIA GPU 出货高度相关的上游环节"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-18T00:18:10.123908Z"
+    "generatedAt": "2026-12-19T00:10:31.090105Z"
   },
   "news": [
     {
-      "id": "NVDA-144696208",
-      "title": "Arqit Quantum Inc. Q4 2026 Earnings Call Summary",
+      "id": "NVDA-144733903",
+      "title": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=f514c5c99d755841d474ea009f9474bcd81ccf5cefe24c189012166f8dde4103",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=5d58b488db980562b3575f2bbd4c5a774219f9a8442b1355e14f751fb5b5e115",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144696209",
-      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+      "id": "NVDA-144733904",
+      "title": "CSP Inc. Q4 2026 Earnings Call Summary",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=95458439b594f2b39e6be3d6a52f981afb403ab366013c7f79bb7596853caed9",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=060fe52ee943e1d73e0da5991237027f1cc755be4a5fb6e4e661bdec23d6af39",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144696210",
-      "title": "NeuroOne Medical Technologies Corporation Q4 2026 Earnings Call Summary",
+      "id": "NVDA-144733905",
+      "title": "Winnebago Industries, Inc. Q1 2027 Earnings Call Summary",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=7d9dee1be0a3f7a6a2e596294c1badf57627ddd1f88ddfb33e84519fea166a56",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=f75db32e66f218ad4acbc5e40904085ad19437490593b0acb0eeafa26250a9a7",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144696206",
-      "title": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
+      "id": "NVDA-144733916",
+      "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=3e23dbbe2142a5827b0ae344dda7310536f5aa63662c5b01dd8bcbaaa31708e3",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=a224fd4108f5b020b3c89578d92c3787f96c1b7be2ac5b5b4b06f662e310509c",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144657937",
-      "title": "Tech firms resume gains on fresh AI-linked optimism",
+      "id": "NVDA-144733912",
+      "title": "S&P 500 Posts Weekly Gain as Consumer Sentiment Improves",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=008a707805b54b24644d059efc6a892316bfde020eb20f0b7ff50490d1ec8fab",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=57bbba9a4d7e3ba5ebf940ef93219e9ac7719c603139d7b03c0fb733029a97c0",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144696224",
-      "title": "How major US stock indexes fared Thursday 12/17/2026",
+      "id": "NVDA-144733902",
+      "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
       "source": "Yahoo",
-      "publishedAt": "2026-12-17",
-      "url": "https://finnhub.io/api/news?id=bdf47e8204a1b989ed9611da50891a9590b083d6a367edcadf9a1cd5505aea0c",
+      "publishedAt": "2026-12-18",
+      "url": "https://finnhub.io/api/news?id=b628253de262cdd0ae601745149eb89e2abc678deebc74e0c5049e1041bcc4e0",
       "tags": [
         "NVDA"
       ]
