@@ -3,11 +3,11 @@
   "name": "Apple Inc.",
   "exchange": "NASDAQ",
   "sector": "消费电子",
-  "price": 337.76,
-  "change5dPct": -0.3,
-  "changeYtdPct": 13.7,
-  "marketCap": "$4.91T",
-  "pe": 37.1,
+  "price": 342.01,
+  "change5dPct": 2.8,
+  "changeYtdPct": 15.2,
+  "marketCap": "$4.97T",
+  "pe": 37.5,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
@@ -895,136 +895,148 @@
     },
     {
       "t": "2026-12-18",
-      "o": 331.94,
-      "h": 338.6,
+      "o": 331.72,
+      "h": 338.8,
       "l": 326.33,
       "c": 337.76
+    },
+    {
+      "t": "2026-12-21",
+      "o": 336.2,
+      "h": 342.59,
+      "l": 336.0,
+      "c": 342.01
     }
   ],
   "thesis": {
     "bull": [
-      "苹果生态与服务业务具备高黏性，装机量庞大，服务收入占比提升有望持续改善整体毛利率与盈利稳定性",
-      "市值位居全球前列，现金流充沛，持续回购与分红为股东回报提供支撑，大盘科技股在近期年末行情中表现偏强",
-      "端侧AI与自研芯片的整合能力可能带动换机周期，叠加硬件、软件、服务一体化的护城河，竞争壁垒较深"
+      "生态黏性与庞大的活跃设备基数支撑服务收入，硬件、软件与订阅协同带来较高的用户留存和现金流韧性",
+      "Siri AI 免费用量设限并引导升级 iCloud+，若用户接受度良好，有望开辟 AI 功能变现的新路径",
+      "据报道公司与 Micron 达成 85 亿美元交易，若有助于锁定存储芯片供应，可增强新品与端侧 AI 的供给保障；股价 2026 年以来涨幅超过 20%，反映市场信心"
     ],
     "bear": [
-      "近期有报道称苹果缩减Vision Pro开发，显示新品类拓展不及预期，增长仍高度依赖iPhone",
-      "估值相对英伟达等AI龙头缺乏增长弹性，且英伟达市值逼近甚至挑战其全球第一的位置，市场资金可能向AI算力主题倾斜",
-      "监管、关税、供应链集中及地缘冲突（中东航运与油价扰动）带来成本与需求不确定性；美国国会议员相关披露中出现多笔减持记录，情绪面偏谨慎"
+      "报道指服务业务增速放缓，而服务是利润率和估值溢价的重要支柱，增速下行可能压制估值",
+      "对 AI 功能设限收费可能影响用户体验与普及速度，在 AI 竞争中面临 Alphabet 等对手的压力",
+      "监管推动生态开放（如日本 iPhone 向竞品手表开放回复功能的报道）可能逐步削弱封闭生态的差异化优势，叠加大幅上涨后的预期偏高"
     ],
     "watch": [
-      "下一财季iPhone与服务收入增速、毛利率变化，以及端侧AI功能对换机的实际拉动",
-      "Vision Pro等新品类的战略调整、AI合作进展及资本开支走向",
-      "美债收益率与美元走势对大型科技股估值的影响，以及监管与关税政策变化"
+      "服务收入增速与毛利率走势，以及 Siri AI 设限后 iCloud+ 的付费转化和用户反馈",
+      "与 Micron 交易的具体条款、存储芯片成本变化及其对硬件毛利率的影响",
+      "各主要市场的平台监管进展，以及网络安全公司所提示 iPhone 风险的后续修复与影响范围"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果公司是全球领先的消费电子与服务企业，核心产品包括iPhone、Mac、iPad、可穿戴设备，并通过App Store、iCloud、Apple Music、支付等服务形成软硬件闭环生态，业务遍布全球主要市场。"
+        "body": "Apple 是全球市值领先的消费科技公司，产品涵盖 iPhone、Mac、iPad、可穿戴设备，以及应用商店、云存储、订阅和支付等服务。核心优势在于软硬件一体化、品牌力与庞大的装机基础。所给新闻显示，现任 CEO 为 John Ternus。"
+      },
+      {
+        "heading": "业务与增长动力",
+        "body": "硬件收入以 iPhone 为核心，受换机周期影响较大；服务业务利润率较高，是估值的重要支撑。当前焦点是 AI 功能能否带动换机与订阅升级。限制 Siri AI 免费用量以推动 iCloud+ 升级，是变现尝试，成效仍有待财报验证。"
       },
       {
         "heading": "近期动态",
-        "body": "近期新闻显示苹果正缩减Vision Pro开发，同时市场讨论其与英伟达在全球市值排名上的竞争；年末大型科技股在较高美债收益率与美元走势下仍有反弹。特朗普在社交平台转发了与苹果应用商店相关的官方应用链接，属中性信息，未体现明确政策含义。"
+        "body": "近期报道包括：服务增速放缓与 Siri AI 用量设限；与 Micron 达成 85 亿美元交易；日本市场 iPhone 回复功能向竞品手表开放；网络安全公司提醒用户防范攻击。以上多为媒体标题信息，交易条款、风险范围与财务影响需以公司公告为准。"
       },
       {
-        "heading": "跟踪者动向",
-        "body": "佩洛西相关的议员交易披露显示，2024年底至2025年底及2026年初苹果多次出现减持记录，同时2025年12月30日另有一笔新增买入披露，方向并不一致，可能反映期权或仓位调整，不宜过度解读。黄仁勋相关内容主要为媒体对英伟达与苹果市值排名的讨论，属观察性信息。"
+        "heading": "市场表现与估值分歧",
+        "body": "报道称 AAPL 在 2026 年涨幅超过 20%。多方看重现金流稳定、回购能力与生态壁垒，认为可享受质量溢价；空方认为成熟业务增速有限、服务放缓，溢价可能难以维持。本次信息未提供盈利与估值倍数，无法判断估值高低，应结合最新财报核对。"
       },
       {
-        "heading": "多空分歧",
-        "body": "多方强调服务业务、现金流与生态护城河带来的盈利确定性与防御属性；空方则关注硬件增长放缓、新品类进展不及预期，以及在AI主题中相对缺乏弹性。分歧核心在于端侧AI能否转化为可观的换机周期与服务增量。"
+        "heading": "跟踪者动向解读",
+        "body": "Pelosi 相关定期交易报告显示，2024 年末至 2025 年末有多笔减持，2025 年 12 月 30 日同时记录了一笔新增多头，方向并非单一，且披露滞后、距今约一年，参考价值有限。Trump 的帖子仅含应用商店链接，Jensen 相关条目实为提及两家公司或人物的新闻标题，均不宜视为对 AAPL 基本面的表态。"
       },
       {
-        "heading": "估值与市场环境",
-        "body": "相关报道提到若按英伟达的市盈率衡量会产生显著估值对比，反映市场对两者增长预期的差异。宏观层面，美债收益率上行、美元处于近两年高位、中东局势推高油价，对高估值大型科技股构成压力，但年末资金风格仍偏向大盘科技。"
-      },
-      {
-        "heading": "风险与展望",
-        "body": "主要风险包括iPhone需求波动、中国市场竞争、关税与供应链安排、App Store监管与分成政策变化，以及AI战略落地节奏。后续需关注财报披露的收入结构、毛利率、回购规模，以及AI与新品类的实际进展。以上内容仅为信息整理，不构成投资建议。"
+        "heading": "风险与多空分歧",
+        "body": "主要分歧在于 AI 时代 Apple 是凭终端入口和用户基数后发受益，还是因自研能力与推进节奏落后而被削弱。其他风险包括监管开放要求、零部件成本波动、地缘政治与供应链扰动、AI 相关板块情绪回落，以及安全事件对品牌信任的影响。本分析仅供研究参考，不构成买卖建议。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
-        "name": "微软",
-        "note": "同为大型科技平台，软件与云服务占比高，AI布局更偏企业端，可对比增长与估值"
-      },
-      {
-        "ticker": "NVDA",
-        "name": "英伟达",
-        "note": "AI算力龙头，市值与苹果竞争全球第一，增长弹性更高但周期性与集中度风险也更大"
+        "name": "Microsoft",
+        "note": "同为超大市值平台公司，以企业软件和云为主，可对比 AI 变现路径与订阅收入质量"
       },
       {
         "ticker": "GOOGL",
-        "name": "谷歌母公司Alphabet",
-        "note": "同时拥有移动生态与AI能力，并与苹果在搜索分成上有业务关联"
+        "name": "Alphabet",
+        "note": "在移动操作系统、应用分发与 AI 助手领域直接竞争，同时存在商业合作关系"
       },
       {
         "ticker": "005930.KS",
-        "name": "三星电子",
-        "note": "智能手机与消费电子直接竞争对手，同时涉足存储与芯片业务"
+        "name": "Samsung Electronics",
+        "note": "智能手机主要竞争对手，兼具存储与元器件业务，周期属性更强"
+      },
+      {
+        "ticker": "META",
+        "name": "Meta Platforms",
+        "note": "在可穿戴设备与下一代交互入口上形成竞争，可对比 AI 投入强度与回报"
+      },
+      {
+        "ticker": "DELL",
+        "name": "Dell Technologies",
+        "note": "个人电脑领域的可比公司，但其增长更多受 AI 服务器驱动，业务结构差异较大"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-19T00:11:17.754261Z"
+    "generatedAt": "2026-12-22T02:36:39.031646Z"
   },
   "news": [
     {
-      "id": "AAPL-144733881",
-      "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+      "id": "AAPL-144789075",
+      "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-18",
-      "url": "https://finnhub.io/api/news?id=1ca0d49a7bd8ef795f5046476f622e4b41af504edea3543b31bbcd8ff67b6799",
+      "publishedAt": "2026-12-21",
+      "url": "https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144733882",
-      "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+      "id": "AAPL-144788269",
+      "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
       "source": "Yahoo",
-      "publishedAt": "2026-12-18",
-      "url": "https://finnhub.io/api/news?id=19e4968006520bceb9c77f88cd83073f0744797600db7260cea5c81f3524b65a",
+      "publishedAt": "2026-12-21",
+      "url": "https://finnhub.io/api/news?id=23ec94544d84559ecd52bbfd0fedd81df1c27a3555bc7455d3425fb47f99e629",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144733883",
-      "title": "VOO Owns More Than 500 Stocks. Vanguard Sells a 0.05% ETF That Keeps Only About 170 of the Biggest",
+      "id": "AAPL-144788270",
+      "title": "Cybersecurity firm warns iPhone users to act now to avoid hacks",
       "source": "Yahoo",
-      "publishedAt": "2026-12-18",
-      "url": "https://finnhub.io/api/news?id=01fe4802f722c730089f4829bae8f700666b7b465baf9e8d536a3205ced23bd9",
+      "publishedAt": "2026-12-21",
+      "url": "https://finnhub.io/api/news?id=62872b17c13a5198b601238f84c1c5ce3d55a32c85b3830cb269fcd144b8cb0d",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144733884",
-      "title": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
+      "id": "AAPL-144788271",
+      "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-18",
-      "url": "https://finnhub.io/api/news?id=9be6f0ccd9363ed77bfde8ce0234f80f5fb21c55c31436b351a906220d268a19",
+      "publishedAt": "2026-12-21",
+      "url": "https://finnhub.io/api/news?id=e23d161a78829f95d6cf56b05ff60e1dec38294fd9f247951767030d1ecda9df",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144732955",
-      "title": "Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It",
+      "id": "AAPL-144788272",
+      "title": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-18",
-      "url": "https://finnhub.io/api/news?id=a908b33ea613c5f81e3915aac6e18f32b75b586bb14326ba1ad3b93096e6477d",
+      "publishedAt": "2026-12-21",
+      "url": "https://finnhub.io/api/news?id=a46c9bbae51da273974d4aacb243c6d85cd5be2dcdc99a6a2928a4d4e8c6e0e4",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144732956",
-      "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
+      "id": "AAPL-144787569",
+      "title": "VOO Lost 93% Measured In Nvidia Over Ten Years",
       "source": "Yahoo",
-      "publishedAt": "2026-12-18",
-      "url": "https://finnhub.io/api/news?id=f503621c8e30a7822cfaa3a0c36a4b8c44a494650ae5f0e0270a0da7ed6d8231",
+      "publishedAt": "2026-12-21",
+      "url": "https://finnhub.io/api/news?id=e2dfc5128c1721034a38f8e18a23d10e92119ac49a649a63dadbaf998da8eb32",
       "tags": [
         "AAPL"
       ]
