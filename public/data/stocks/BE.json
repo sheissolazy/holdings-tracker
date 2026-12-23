@@ -3,21 +3,14 @@
   "name": "Bloom Energy",
   "exchange": "NYSE",
   "sector": "清洁能源",
-  "price": 210.72,
-  "change5dPct": 19.3,
-  "changeYtdPct": -39.1,
+  "price": 207.01,
+  "change5dPct": 17.2,
+  "changeYtdPct": -35.7,
   "marketCap": "$62.3B",
-  "pe": 119.4,
+  "pe": 120.2,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
-    {
-      "t": "2026-06-22",
-      "o": 332.0,
-      "h": 349.99,
-      "l": 330.0,
-      "c": 345.85
-    },
     {
       "t": "2026-06-23",
       "o": 309.35,
@@ -910,133 +903,133 @@
   ],
   "thesis": {
     "bull": [
-      "数据中心供电是AI扩张的瓶颈之一，Bloom的固体氧化物燃料电池可现场发电，有望受益于电网接入周期长带来的需求",
-      "新闻标题称Oracle相关项目资金已全部到位，若按计划交付，可提升订单兑现的可见度（具体范围与金额需以公司公告核实）",
-      "跟踪数据显示Pelosi的定期交易报告（PTR）列有2026年7月24日和7月28日两笔BE看多方向的新增交易，属市场关注的情绪信号"
+      "AI 数据中心的电力需求是核心叙事：电网接入周期长，Bloom 的固体氧化物燃料电池可在现场发电、部署相对较快，有望承接「等不到电」的增量需求。",
+      "跟踪者 Pelosi 的定期交易报告（数据日期 2026-08-21）显示，2026-07-24 与 07-28 有两笔 BE 新增看多方向交易，构成一定的关注度信号；但披露滞后，不代表当前持仓或观点。",
+      "近期回调与芯片出口管制引发的 AI 基建板块普跌同步出现，BE 的现场供电业务并不直接销售受管制芯片。部分市场评论认为股价回落后吸引力上升，但这属于观点而非已验证事实。"
     ],
     "bear": [
-      "新闻显示一个关键燃料电池项目推迟三个月，且有报道称公司所依赖的AI项目管线再现延迟，收入确认节奏存在不确定性",
-      "年内涨幅很大（不同时点的报道称上涨约116%至143%），市场预期可能已较充分，一旦执行不及预期，估值回调压力较大",
-      "股价与AI及半导体板块情绪联动，近期曾随芯片股一同回落，若AI资本开支放缓，需求逻辑与估值可能同时承压"
+      "股价对 AI 资本开支预期高度敏感：芯片出口管制消息下 BE 下跌约 3%，另有报道称其跌幅大于大盘，说明间接政策风险同样会传导至估值。",
+      "市场对 AI 电力主题期待较高、散户关注度上升，若订单落地、产能爬坡或收入确认节奏不及预期，估值可能明显收缩。本次材料未提供财务与估值数据，无法判断当前定价是否合理。",
+      "燃料电池目前主要依赖天然气，面临燃料价格波动、碳排放政策以及燃气轮机、电网扩建、储能和核电等替代方案的竞争；中东冲突推高油价与通胀预期、抬升收益率，也可能压制高成长股估值。"
     ],
     "watch": [
-      "延期项目的新时间表、延期原因，以及是否影响当期和下一年度业绩指引",
-      "下一次财报中的订单与积压订单、产能扩张进度、毛利率和经营现金流",
-      "大客户集中度及其融资与资本开支变化，以及燃气供应、许可审批和排放监管对项目落地的影响"
+      "芯片出口管制法案的后续进展：新闻标题对立法阶段的表述不完全一致，且 Trump 在访谈中表达了疑虑，需核实最终条款、是否签署及其对数据中心建设节奏的影响。",
+      "下一次财报中的新增订单与在手订单、数据中心客户集中度、毛利率、经营现金流和产能扩张进度，以及大型合作项目能否按期转化为收入。",
+      "后续国会议员交易披露及超大规模云厂商的资本开支指引；同时留意天然气价格、美债收益率和 AI 基建板块整体情绪。"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Bloom Energy（BE）是一家分布式发电设备公司，核心产品为固体氧化物燃料电池系统，可使用天然气等燃料在用户现场发电，另布局电解制氢技术。当前市场主要将其视为AI数据中心电力供给的受益标的。本段业务描述基于一般公开背景知识，最新业务构成应以公司财报为准。"
+        "body": "Bloom Energy（BE）是一家现场发电设备与服务提供商，核心产品为固体氧化物燃料电池系统 Energy Server，可使用天然气、沼气或氢气发电，另布局电解槽制氢技术。客户涵盖数据中心、公用事业、工商业等场景。公司当前的市场定位正从清洁能源设备商向 AI 时代的电力基础设施供应商转变。"
       },
       {
-        "heading": "增长驱动与多空逻辑",
-        "body": "看多逻辑在于AI数据中心用电需求增长快，电网扩容与并网耗时较长，现场发电方案在部署速度上具有吸引力。看空逻辑在于燃料电池需与燃气轮机、电网供电等方案竞争，且大型项目受客户建设进度、融资、许可和燃料接入等多重因素制约，需求旺盛并不等于收入能如期确认。"
-      },
-      {
-        "heading": "近期动态",
-        "body": "近期标题集中在两方面：一是关键燃料电池项目推迟三个月，以及相关AI项目管线再现延迟；二是股价在年内大幅上涨后随半导体板块回调，同时有报道提及Oracle项目资金已全部到位。以上仅依据新闻标题，未核实正文，延期项目的具体名称、金额和财务影响尚不清楚，也无法确认两则延期报道是否指向同一事项。"
+        "heading": "增长驱动",
+        "body": "主要逻辑在于 AI 数据中心用电需求增长与电网扩容缓慢之间的缺口。现场燃料电池可绕开部分并网排队问题，并具备模块化扩展的特点。需要区分的是，需求叙事强不等于订单和利润已经兑现，关键仍在签约规模、交付能力、单位成本和回款质量。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "跟踪记录显示，Pelosi的PTR披露包含两笔BE交易，交易日为2026年7月24日和7月28日，记录日期为2026年8月21日，方向为看多、状态为新建仓。现有数据未说明交易金额、工具类型（股票或期权）及实际交易人。披露存在时滞，距今已约五个月，不能反映当前持仓，也不应单独作为判断依据。"
+        "body": "Pelosi 相关的定期交易报告记录了两笔 BE 交易，交易日为 2026-07-24 和 2026-07-28，方向为看多，均标记为新增，数据日期为 2026-08-21。现有信息未说明交易金额、工具类型和当前是否仍持有。距今已约五个月，参考价值有限，不宜单独作为判断依据。来源为美国众议院书记官办公室公开文件。"
       },
       {
-        "heading": "估值与市场预期",
-        "body": "本次资料未提供股价、市值、盈利预测或估值倍数，无法判断估值高低。可以确定的是，年内涨幅显著意味着市场对订单增长和利润兑现已有较高期待。后续可结合市销率、预期市盈率、自由现金流和积压订单转化率，与电力设备及燃料电池同业比较。"
+        "heading": "近期动态",
+        "body": "2026 年 12 月下旬，芯片出口管制立法推进引发半导体及 AI 基建相关股票下跌，有报道称 BE 下跌约 3%，同期 Vertiv 下跌约 7%。另有报道称散户因 AI 数据中心供电主题关注 BE，也有评论认为当前价格具备吸引力。宏观层面，中东局势升温带动油价上涨，通胀担忧推高收益率。多数新闻与公司经营并无直接关系。"
       },
       {
-        "heading": "主要风险与分歧",
-        "body": "主要分歧在于高增长能否持续并转化为利润和现金流。风险包括项目延期、客户集中、产能爬坡与供应链约束、燃气价格与供应、环保政策变化、竞争方案降价，以及AI投资周期降温。反过来，若延期仅为时间错配且后续订单持续落地，当前担忧可能缓解，需用财报数据验证。"
+        "heading": "风险因素",
+        "body": "主要风险包括：AI 资本开支放缓或项目延期；出口管制等政策间接影响数据中心建设预期；大客户与大项目集中导致业绩波动；扩产执行、供应链和融资压力；天然气价格及排放监管变化；燃气轮机等成熟方案和其他新型电源的竞争；高预期主题股常见的大幅波动。"
+      },
+      {
+        "heading": "多空分歧",
+        "body": "看多方认为电力是 AI 扩张的瓶颈，能快速交付电源的公司具备稀缺性，近期下跌更多来自板块情绪。看空方则认为市场可能已提前计入多年高增长，现场燃气发电的长期地位尚不确定，一旦 AI 投资降温，订单与估值可能同时承压。分歧的验证点是订单转收入的速度、利润率和现金流。本分析仅基于公开信息和一般性行业认知，缺少最新财务与估值数据，不构成投资指令。"
       }
     ],
     "comparables": [
       {
+        "ticker": "VRT",
+        "name": "Vertiv Holdings",
+        "note": "数据中心供电与散热设备商，同受 AI 基建情绪影响，但产品形态与 BE 不同。"
+      },
+      {
         "ticker": "GEV",
         "name": "GE Vernova",
-        "note": "燃气轮机与电网设备供应商，同样受益于数据中心电力需求，规模更大、业务更多元"
+        "note": "燃气轮机与电网设备供应商，是数据中心电力需求的受益者，也是现场发电方案的竞争参照。"
       },
       {
         "ticker": "CAT",
         "name": "Caterpillar",
-        "note": "提供往复式发动机与燃气轮机发电设备，在现场供电领域与BE存在竞争，但整体业务以工程机械等为主"
-      },
-      {
-        "ticker": "CMI",
-        "name": "Cummins",
-        "note": "发电机组供应商，涉及数据中心备用电源，与BE的主电源定位有所不同"
+        "note": "提供往复式发动机与燃气轮机发电设备，业务更多元，可比性限于现场供电环节。"
       },
       {
         "ticker": "FCEL",
         "name": "FuelCell Energy",
-        "note": "燃料电池同业，技术路线相近，但规模和商业化程度差异较大"
+        "note": "固定式燃料电池厂商，技术赛道接近，但规模与经营状况需单独评估。"
       },
       {
         "ticker": "PLUG",
         "name": "Plug Power",
-        "note": "氢能与燃料电池公司，侧重氢能应用与制氢，可作行业情绪参照，直接可比性有限"
+        "note": "氢能与燃料电池公司，应用场景侧重不同，可作为行业盈利与融资风险的参照。"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-22T02:36:22.098687Z"
+    "generatedAt": "2026-12-23T01:08:50.122045Z"
   },
   "news": [
     {
-      "id": "BE-144788413",
-      "title": "Another Pipeline Delay Just Hit the AI Project Bloom Energy Is Counting On. Is BE Stock at Risk?",
+      "id": "BE-144821343",
+      "title": "Why Retail Investors Are Watching Bloom Energy Stock For AI Data Center Power",
       "source": "Yahoo",
-      "publishedAt": "2026-12-21",
-      "url": "https://finnhub.io/api/news?id=92447864e45f1abecd36c1559b4a8fcfbad2ef882985837d5a088377abade57f",
+      "publishedAt": "2026-12-22",
+      "url": "https://finnhub.io/api/news?id=65f0e3ba1aa67ef4785118628365d1aa13136d486035aeacb40920f6d3ab0c8a",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144786248",
-      "title": "Bloom Energy (BE) Pulled Back Along with Broader Semiconductor Stocks",
+      "id": "BE-144821342",
+      "title": "Bloom Energy (BE) Dips More Than Broader Market: What You Should Know",
       "source": "Yahoo",
-      "publishedAt": "2026-12-21",
-      "url": "https://finnhub.io/api/news?id=f37053985d0d661b2f0e3ed7b21bb1d8d6864f9e55b6bd387bb2adb62d112566",
+      "publishedAt": "2026-12-22",
+      "url": "https://finnhub.io/api/news?id=333fddc3e0b31c37cfdbe504597d01d70f856364fa87707f0af4ca13aa25860b",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144786104",
-      "title": "Bloom Energy (BE) Sees Key Fuel Cell Project Delayed Three Months",
+      "id": "BE-144820338",
+      "title": "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks",
       "source": "Yahoo",
-      "publishedAt": "2026-12-21",
-      "url": "https://finnhub.io/api/news?id=ebf386c9fe3c5c8d3e3dd1c7e6900b725a314a6a8b6d2b603bb555cc268c727d",
+      "publishedAt": "2026-12-22",
+      "url": "https://finnhub.io/api/news?id=7f7c31fb6abfb7f58ec44886442c88d178d0563452191ace6d95ff214854653b",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144786105",
-      "title": "Bloom Energy Is Up 116% in 2026 and Oracle Is Fully Funded: Take Profits, or Buy More?",
+      "id": "BE-144816938",
+      "title": "Fervo Energy Is Up 38% in a Week. Is a Conditional $4.8 Billion DOE Loan Really That Good?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-21",
-      "url": "https://finnhub.io/api/news?id=c8217e80c5629bd78aa0fb1b05accc1c15196203203a7a15ea5419030752bc59",
+      "publishedAt": "2026-12-22",
+      "url": "https://finnhub.io/api/news?id=d4772685245522009b10740c48fcd88a68e20dec70c0a7af08592f7168a89201",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144785163",
-      "title": "$5,000 in Bloom Energy Stock: Here's What It Could Be Worth in 3 Years After More Than Doubling This Year",
+      "id": "BE-144813888",
+      "title": "Lumentum Stock At $691. JDSU In 2000 Again?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-21",
-      "url": "https://finnhub.io/api/news?id=1fd256ead2b77e0708214d4baa8f6e76d05660d2facdb2cb436aa0d49480cada",
+      "publishedAt": "2026-12-22",
+      "url": "https://finnhub.io/api/news?id=540c9748726585e76b7352c02ae9958bd2200575de444cfc35d91edc58c7181b",
       "tags": [
         "BE"
       ]
     },
     {
-      "id": "BE-144784912",
-      "title": "Dell Is Up 181% This Year and Bloom Energy 143%. Only One Solves the Data Center Power Bottleneck",
-      "source": "Yahoo",
+      "id": "BE-144795676",
+      "title": "Bloom Energy Looks Like A Real Steal Now",
+      "source": "SeekingAlpha",
       "publishedAt": "2026-12-21",
-      "url": "https://finnhub.io/api/news?id=5b523937be8cda6c57504cf401ceb825c9ee19220408806a80a6a945c8349a04",
+      "url": "https://finnhub.io/api/news?id=0421381fef071df048131b5d1916f3706cd1d7e194aca599dfa9f2cb19aeb198",
       "tags": [
         "BE"
       ]

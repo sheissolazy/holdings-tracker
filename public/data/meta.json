@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:36:55Z",
+  "generatedAt": "2026-12-23T01:09:24Z",
   "mode": "live",
   "sources": {
     "13f": "SEC EDGAR",
@@ -22,17 +22,17 @@
   ],
   "health": {
     "x": "ok",
-    "checkedAt": "2026-12-22T02:36:55Z",
+    "checkedAt": "2026-12-23T01:09:24Z",
     "maobidao": {
-      "lastPost": "2026-12-20",
-      "daysSince": 2,
-      "stale": true
+      "lastPost": "2026-12-22",
+      "daysSince": 1,
+      "stale": false
     }
   },
   "counts": {
     "people": 8,
-    "signals": 90,
-    "news": 42,
+    "signals": 83,
+    "news": 41,
     "ipos": 0,
     "stocks": 5
   },
