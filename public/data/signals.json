@@ -365,6 +365,28 @@
   {
     "personId": "trump",
     "type": "social",
+    "asOf": "2026-12-23",
+    "sentiment": "watch",
+    "excerpt": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP View image",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117838297741606497",
+    "ticker": "BA",
+    "topics": []
+  },
+  {
+    "personId": "trump",
+    "type": "social",
+    "asOf": "2026-12-23",
+    "sentiment": "watch",
+    "excerpt": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117838247318597289",
+    "ticker": "",
+    "topics": [
+      "美联储/利率"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
     "asOf": "2026-12-22",
     "sentiment": "watch",
     "excerpt": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it’s worth or, Venezuela, which was a Complete",
@@ -411,53 +433,13 @@
     ]
   },
   {
-    "personId": "trump",
+    "personId": "serenity",
     "type": "social",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-22",
     "sentiment": "watch",
-    "excerpt": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801585072993111 View image Quoted Donald J. Trump https:// apps.apple.com/us/app/trump-ac counts-official-app/id6767364919 View image",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117801585801595674",
-    "ticker": "AAPL",
-    "topics": []
-  },
-  {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-12-17",
-    "sentiment": "watch",
-    "excerpt": "https:// apps.apple.com/us/app/trump-ac counts-official-app/id6767364919 View image",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117801585072993111",
-    "ticker": "AAPL",
-    "topics": []
-  },
-  {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence ",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
-    "ticker": "NVDA",
-    "topics": []
-  },
-  {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence ",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
-    "ticker": "AMZN",
-    "topics": []
-  },
-  {
-    "personId": "trump",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence ",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117798663181191821",
-    "ticker": "MSFT",
+    "excerpt": "我现在都有点不敢公开分享中美前沿 AI 产业的新瓶颈了\n\n搞不好我今天刚发帖, 明天相关产品就上了出口管制清单哈哈",
+    "postUrl": "https://x.com/aleabitoreddit/status/2135565033598001509",
+    "ticker": "",
     "topics": []
   },
   {
@@ -777,36 +759,6 @@
     "excerpt": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion do",
     "postUrl": "https://x.com/aleabitoreddit/status/2133115598767014310",
     "ticker": "STM",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-15",
-    "sentiment": "watch",
-    "excerpt": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: \n\n- We're seeing increasing optical pump laser bottlenecks (eg. $CIEN confirmed price hikes + constraints recently) along with c",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133108103407362424",
-    "ticker": "CIEN",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-15",
-    "sentiment": "watch",
-    "excerpt": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: \n\n- We're seeing increasing optical pump laser bottlenecks (eg. $CIEN confirmed price hikes + constraints recently) along with c",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133108103407362424",
-    "ticker": "LITE",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-15",
-    "sentiment": "watch",
-    "excerpt": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: \n\n- We're seeing increasing optical pump laser bottlenecks (eg. $CIEN confirmed price hikes + constraints recently) along with c",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133108103407362424",
-    "ticker": "TSM",
     "topics": []
   },
   {

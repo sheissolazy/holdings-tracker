@@ -3,21 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 134.93,
-  "change5dPct": 9.1,
-  "changeYtdPct": -32.5,
-  "marketCap": "$3.39T",
-  "pe": 15.0,
+  "price": 140.81,
+  "change5dPct": 18.1,
+  "changeYtdPct": -29.2,
+  "marketCap": "$3.24T",
+  "pe": 14.3,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-23",
-      "o": 202.17,
-      "h": 203.77,
-      "l": 200.0,
-      "c": 200.04
-    },
     {
       "t": "2026-06-24",
       "o": 200.12,
@@ -899,137 +892,144 @@
       "h": 145.93,
       "l": 140.19,
       "c": 141.44
+    },
+    {
+      "t": "2026-12-22",
+      "o": 134.9,
+      "h": 136.45,
+      "l": 133.89,
+      "c": 134.93
     }
   ],
   "thesis": {
     "bull": [
-      "AI算力的上游供应链仍显紧张：跟踪账户 Serenity 称 Ibiden 产能几乎售罄至2035年附近，且 NVDA 贡献了相当部分需求。若属实，说明长期需求能见度较高，但该说法来自社交媒体，尚待公司公告核实。",
-      "公司在AI加速芯片领域地位领先，硬件、网络互连与 CUDA 软件生态构成系统级优势，客户迁移成本较高。只要大型客户继续投入AI基础设施，NVDA 仍可能是主要受益者之一。",
-      "政策最终影响仍有变数：新闻显示国会已推进更严格的芯片出口法案，而特朗普在采访中对该法案表示疑虑。若条款放宽、执行延后或法案未能生效，市场此前的担忧可能部分修复。"
+      "AI 算力需求的能见度仍受产业链信号支持：跟踪账户 Serenity 于 2026-12-22 发帖称 Ibiden 产能到 2035 年前几乎售罄，且 NVIDIA 是重要需求方。该说法来自社交媒体，尚需公司公告核实",
+      "新闻标题显示，有报道提及 SpaceX 约 2500 亿美元的 NVIDIA 芯片采购。若经证实并分期落地，将扩大超大型云厂商之外的需求来源；目前金额、期限和约束力均不明确",
+      "部分机构投资者在回调中增持：报道称 Altimeter 的 Brad Gerstner 在大幅抛售后买入 NVIDIA 与 CoreWeave，理由是估值过低。这代表一方观点，不能说明股价已经见底"
     ],
     "bear": [
-      "出口管制风险明显升温：相关新闻显示 NVDA 在法案通过后下跌，半导体及AI基础设施板块同步承压。若法案最终生效且执行严格，对华及其他受限市场的销售空间可能进一步收窄。",
-      "AI资本开支的持续性存在分歧。即使上游部分环节订单饱满，若云厂商和大模型公司的投资回报不及预期，总开支放缓仍可能压制 NVDA 的增长预期与估值。",
-      "宏观与地缘扰动叠加：中东冲突升级推动油价上涨，能源驱动的通胀担忧抬升美债收益率，对高预期的成长股估值不利。同时，定制芯片与其他加速器供应商的竞争也可能分流需求。"
+      "需求质量受到质疑：报道称 NVIDIA 在 2026 年投入约 700 亿美元支持相关公司。市场担心部分订单依赖供应商自身的资金支持，一旦投资放缓，AI 基建景气和收入增速可能同时承压",
+      "政策风险上升：新闻显示美国国会正在收紧 AI 芯片出口，相关芯片法案的执行力度仍有博弈。可销售市场和客户结构可能受限，具体影响取决于最终条款与执行细则",
+      "周期与波动风险：有报道称台湾出现 26 年来最差的 12 月表现，可能预示 NVIDIA 面临压力；另有报道称 2026 年芯片股单日涨跌 5% 以上的次数多于 2008 年。若 AI 资本开支降温，高预期板块的回撤可能放大"
     ],
     "watch": [
-      "芯片出口法案的后续进程：总统是否签署或否决、最终条款、豁免与许可安排、生效时间，以及中国方面的应对措施。",
-      "下一次财报与业绩指引：数据中心收入增速、毛利率、中国相关收入假设、供应承诺与库存变化，以及主要客户的2027年资本开支计划。",
-      "供应链与竞争信号：先进封装、基板、存储等环节的产能情况，大客户自研芯片进展，以及 Meta 等公司AI布局变化对采购结构的实际影响。"
+      "主要云厂商与大客户的 2027 年资本开支指引，以及大额采购报道能否得到公司公告确认，并转化为实际出货和回款",
+      "NVIDIA 对外投资与承诺的规模变化、被投公司贡献的收入占比、应收账款、库存和采购承诺，用于判断需求是否具有独立性",
+      "出口管制细则与执行进度、台湾供应链的月度数据，以及基板、先进封装、存储和光通信等上游瓶颈的扩产节奏"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "NVIDIA（NVDA）是加速计算与AI芯片的主要供应商，业务涵盖数据中心、游戏、专业可视化及汽车等领域，其中数据中心是当前市场关注的核心。公司采用以芯片设计为主、制造依赖外部供应链的模式。本次资料未包含最新财务与估值数据，因此不对估值高低作定量判断。"
+        "body": "NVIDIA（NVDA）是全球主要的加速计算芯片与系统供应商，业务涵盖数据中心 GPU、网络互连、整机系统及配套软件，并涉及游戏、专业可视化和汽车等领域。当前市场关注的核心是数据中心 AI 业务的增长持续性。本分析依据所给的跟踪者动向和新闻标题，并结合一般行业背景；未核对新闻正文，也未纳入最新财报与估值数据。"
       },
       {
-        "heading": "竞争优势与产业链",
-        "body": "NVDA 的优势在于 GPU、网络互连、整机系统与软件生态的协同，而非单一芯片性能。另一面是对先进制程、封装、基板和存储供应的依赖较高。Ibiden 产能紧张的说法可作为需求旺盛的线索，但产能售罄既可能支持增长，也可能限制交付，且远期订单仍可能调整。"
+        "heading": "竞争优势与产业地位",
+        "body": "公司的优势主要来自芯片、网络、系统与 CUDA 软件生态的协同，以及较大的开发者基础和客户部署经验，这些因素提高了迁移成本。分歧在于优势能维持多久：大客户自研芯片、AMD 等通用加速器和 Cerebras 等新架构都在争取份额，推理场景对成本和能效更敏感，可能使竞争比训练场景更激烈。"
       },
       {
-        "heading": "近期动态与政策",
-        "body": "近期焦点是芯片出口管制。多条新闻显示相关法案在国会获得通过或推进，半导体股随之下跌；另有报道称特朗普对该法案持怀疑态度。各标题对立法阶段的表述不完全一致，应以国会及白宫的正式文件为准。市场也有观点认为不同芯片公司受影响程度不同，板块普遍抛售未必合理。"
+        "heading": "增长驱动与需求能见度",
+        "body": "增长动力包括云厂商和新型算力服务商的基建投入、推理应用扩张，以及超大型客户之外的采购。Ibiden 产能接近售罄的社交媒体说法和 SpaceX 大额采购报道指向需求强劲，但两者都需进一步核实。长期产能预订不等于确定收入，电力、数据中心建设、融资条件和上游供给都可能影响实际交付节奏。"
       },
       {
-        "heading": "跟踪者动向",
-        "body": "Pelosi 相关申报中，2026年1月23日披露的交易包括2025年12月24日的减持，以及12月30日和2026年1月16日的偏多买入；2025年1月的申报也呈现先减后买的组合。这些记录距今较久且披露有滞后，资料未列明金额与工具类型，不宜视为当前观点。特朗普近期帖子涉及超级智能协议，Serenity 的帖子涉及供应链与主题篮子，两者在资料中均标记为观察，不构成明确多空表态。"
+        "heading": "主要风险",
+        "body": "一是客户资本开支放缓，且客户集中会放大影响。二是对外投资可能带来循环融资疑虑和投资减值风险。三是出口管制收紧可能限制部分市场。四是供应链依赖台湾制造及若干上游环节，存在地缘与产能风险。五是市场预期较高时，即使业绩增长，只要增速或指引低于预期，股价也可能明显波动。"
       },
       {
-        "heading": "多空分歧",
-        "body": "多方看重AI基础设施的长期需求、上游订单能见度和公司的系统级生态。空方担心出口限制压缩可服务市场、客户资本开支放缓、自研芯片分流以及利率上行压低估值。核心分歧在于：当前的供应紧张能否在多年维度转化为可持续的收入与利润，以及政策冲击是短期情绪还是长期结构性变化。"
+        "heading": "跟踪者动向解读",
+        "body": "Pelosi 的定期交易申报中，最近一批于 2026-01-23 披露，包含 2025-12-24 的减持，以及 2025-12-30 和 2026-01-16 的新增多头；2025 年初的申报也呈现减持与新增并存。这些记录距今已近一年或更久，且所给数据未说明金额和工具类型，不宜视为当前观点。Serenity 在 2026 年 12 月的两条帖子均标记为观察性质，其中一条涉及 QC 相关标的篮子，与 NVIDIA 基本面的直接关系有限。"
       },
       {
-        "heading": "风险与跟踪框架",
-        "body": "建议分三条线核验：政策上关注法案正式文本与许可执行；基本面上关注收入指引、毛利率、库存与采购承诺；需求上关注主要客户资本开支及AI业务变现。社交媒体观点和媒体预测只宜作为线索。以上内容仅为信息分析，不构成任何交易指令。"
+        "heading": "估值与多空分歧",
+        "body": "多方认为算力需求仍有多年能见度，平台优势稳固，近期回调使估值更具吸引力。空方认为当前需求可能处于周期高位，部分订单受供应商投资支撑，出口限制和自研芯片会压缩长期空间。由于所给信息不含股价、盈利预测和估值倍数，无法独立判断是否低估。关键在于 2027 年及以后的收入增速、毛利率和现金流能否兑现市场预期。"
       }
     ],
     "comparables": [
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices",
-        "note": "数据中心 GPU 与 CPU 的直接竞争者，可对比AI加速器放量进度、软件生态成熟度及出口管制敞口。"
+        "note": "数据中心 GPU 的直接竞争者，可用于观察客户引入第二供应商的进度与价格压力"
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
-        "note": "定制AI芯片与网络芯片的重要供应商，可用于观察大客户自研路线对通用 GPU 需求的分流。"
+        "note": "定制 AI 芯片与网络芯片供应商，反映大客户自研芯片对通用 GPU 的替代趋势"
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "note": "涉足定制芯片与数据中心互连。近期新闻显示其增长较快但投资者仍有疑虑，股价亦受对华芯片法案影响。"
+        "note": "涉及定制芯片与数据中心互连，可对比 AI 基建需求及订单波动"
+      },
+      {
+        "ticker": "CBRS",
+        "name": "Cerebras Systems",
+        "note": "采用晶圆级架构的 AI 计算公司，体量和成熟度与 NVIDIA 差异较大，适合观察新架构竞争"
       },
       {
         "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufacturing",
-        "note": "先进制程与封装的关键代工伙伴，属产业链参照而非直接竞品，可跟踪产能、AI需求与地缘风险。"
-      },
-      {
-        "ticker": "INTC",
-        "name": "Intel",
-        "note": "在数据中心处理器与加速器领域与 NVDA 部分重叠，业务结构和代工投入差异较大，可比性有限。"
+        "note": "NVIDIA 的关键晶圆代工与先进封装伙伴，属于产业链参照而非直接竞争者"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-23T01:08:14.923367Z"
+    "generatedAt": "2026-12-24T01:15:04.101151Z"
   },
   "news": [
     {
-      "id": "NVDA-144821074",
-      "title": "Trump signals skepticism on chip export bill in WSJ interview",
+      "id": "NVDA-144855393",
+      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
       "source": "Yahoo",
-      "publishedAt": "2026-12-22",
-      "url": "https://finnhub.io/api/news?id=700e1e5c98f36967f181043c03cf66a63175a64fcdca33e27e5a41d34d0f3234",
+      "publishedAt": "2026-12-24",
+      "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144821059",
-      "title": "5 Most Valuable Companies in the World Right Now",
+      "id": "NVDA-144855407",
+      "title": "Why Hub Group Stock Dived by Almost 12% Today",
       "source": "Yahoo",
-      "publishedAt": "2026-12-22",
-      "url": "https://finnhub.io/api/news?id=10d8eff31d3c2ff3600c7b811e2b7cd64ddef8f831551d6f0b3319a6d36c8fc4",
+      "publishedAt": "2026-12-24",
+      "url": "https://finnhub.io/api/news?id=9112f8b840af2ae1615deb9a09a540277b9512ecb4df685d4b7bf3503684d52f",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144821075",
-      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+      "id": "NVDA-144854271",
+      "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
       "source": "Yahoo",
-      "publishedAt": "2026-12-22",
-      "url": "https://finnhub.io/api/news?id=7aa18655dd2c37f28ed20d31a3a2ffe9f77431fe5350ac23c94e7a8129c0bd60",
+      "publishedAt": "2026-12-24",
+      "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144821076",
-      "title": "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House Passes Chips Export Control Legislation",
+      "id": "NVDA-144855395",
+      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
       "source": "Yahoo",
-      "publishedAt": "2026-12-22",
-      "url": "https://finnhub.io/api/news?id=6d63636c89d77d523905b55d35b11e10e0c26a94bd3a42830b0c7be4e5aa4d52",
+      "publishedAt": "2026-12-23",
+      "url": "https://finnhub.io/api/news?id=f96c582627b705fe463c2c306737890be8b0ba18844bec655ba0ac51ea05bf83",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144820195",
-      "title": "3 Reasons Netflix Could Bounce Back in 2027",
+      "id": "NVDA-144853355",
+      "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-22",
-      "url": "https://finnhub.io/api/news?id=dfa91975f640f67941c6de3cd671173b6633bd8c72c6ddd5f47cabc363b493b1",
+      "publishedAt": "2026-12-23",
+      "url": "https://finnhub.io/api/news?id=80a39fe61c236bcbb6e7f8c6a177464f44590991c9dc64f1dd20f95a837f0caf",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144820194",
-      "title": "Prediction: Here's the Corning Stock Price I Expect When 2027 Ends",
+      "id": "NVDA-144853356",
+      "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-22",
-      "url": "https://finnhub.io/api/news?id=3e1864a6fa541ab8033c129d110e14b29b5fe1af9ad45621fd4387e8571f9f24",
+      "publishedAt": "2026-12-23",
+      "url": "https://finnhub.io/api/news?id=3ec7a060f860f1f55d70ee2aafd3d35720497d5694df1ba5abc845460ca1105f",
       "tags": [
         "NVDA"
       ]
