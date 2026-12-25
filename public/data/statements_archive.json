@@ -2,6 +2,16 @@
   {
     "personId": "jensen",
     "type": "statement",
+    "asOf": "2026-12-24",
+    "sentiment": "watch",
+    "excerpt": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+    "postUrl": "https://finnhub.io/api/news?id=4dc5595eb18e6d99d6d39201f6152f1f9f06f7b11665cab1b64ed7b6da87a84b",
+    "topics": [],
+    "ticker": "AAPL"
+  },
+  {
+    "personId": "jensen",
+    "type": "statement",
     "asOf": "2026-11-30",
     "sentiment": "watch",
     "excerpt": "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",

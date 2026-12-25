@@ -365,6 +365,18 @@
   {
     "personId": "trump",
     "type": "social",
+    "asOf": "2026-12-24",
+    "sentiment": "watch",
+    "excerpt": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Mi",
+    "postUrl": "https://truthsocial.com/@realDonaldTrump/117844033745177599",
+    "ticker": "",
+    "topics": [
+      "关税/贸易"
+    ]
+  },
+  {
+    "personId": "trump",
+    "type": "social",
     "asOf": "2026-12-23",
     "sentiment": "watch",
     "excerpt": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP View image",
@@ -421,16 +433,34 @@
     ]
   },
   {
-    "personId": "trump",
+    "personId": "musk",
     "type": "social",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-24",
     "sentiment": "watch",
-    "excerpt": "RT @ repjasonsmith When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus. Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit. Now, thanks to the numerous trade deals Pr",
-    "postUrl": "https://truthsocial.com/@realDonaldTrump/117801644577985907",
+    "excerpt": "You can enable your Tesla to make joyous sounds & greetings",
+    "postUrl": "https://x.com/elonmusk/status/2136260792341102917",
+    "ticker": "TSLA",
+    "topics": []
+  },
+  {
+    "personId": "musk",
+    "type": "social",
+    "asOf": "2026-12-24",
+    "sentiment": "watch",
+    "excerpt": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started t",
+    "postUrl": "https://x.com/elonmusk/status/2136222634945790377",
     "ticker": "",
-    "topics": [
-      "关税/贸易"
-    ]
+    "topics": []
+  },
+  {
+    "personId": "serenity",
+    "type": "social",
+    "asOf": "2026-12-24",
+    "sentiment": "watch",
+    "excerpt": "I think it's actually pretty disgusting Klingelnberg ($KLIN) is likely taken private at a $128M valuation. \n\nIt's a hidden Swiss supplier I've found that likely maps to Unitree, AgiBot, and the humanoid industry. \n\nAnd one of the names I si",
+    "postUrl": "https://x.com/aleabitoreddit/status/2136265426128818674",
+    "ticker": "KLIN",
+    "topics": []
   },
   {
     "personId": "serenity",
@@ -602,164 +632,14 @@
     "topics": []
   },
   {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
+    "personId": "jensen",
+    "type": "statement",
+    "asOf": "2026-12-24",
     "sentiment": "watch",
-    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
-    "ticker": "MRVL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
-    "ticker": "NVDA",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
-    "ticker": "AMD",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "Interesting QC exposure basket:\n\nSemiconductors & servers:\nNuvoton (4919) - $1.39B\neMemory (3529) - $7.94B\n$RMBS - $9.42B\nWinbond (2344) - $14.62B\nASPEED (5274) - $14.65B\n$LSCC - $24.25B\nThales  - $58.48B\nInfineon - $62.92B\n$NXP - $63.68B\n$",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133403101831004532",
-    "ticker": "ANET",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "TIL I'm the 195th most followed person on X at 1.07M followers! \n\nSurprised how many familiar faces I saw there! Unfortunately, my follower count has been outperforming my AI stocks lately...\n\n对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？ https:",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133392561670848787",
-    "ticker": "",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "$GOOGL just unveiled Gemini Titanium today for cyberdefense. \n\nThink we'll see a lot more domain specific frontier models emerge as seen with Titanium. \n\nBut nice to see Google team cooking vs. $ANT and OpenAI lately. https://t.co/sY09PPxEE",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133242861177200915",
-    "ticker": "ANT",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "$GOOGL just unveiled Gemini Titanium today for cyberdefense. \n\nThink we'll see a lot more domain specific frontier models emerge as seen with Titanium. \n\nBut nice to see Google team cooking vs. $ANT and OpenAI lately. https://t.co/sY09PPxEE",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133242861177200915",
-    "ticker": "GOOGL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual lase",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133222552076243411",
-    "ticker": "SIVE",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "LOL $JBL: FY27 AI-related revenue growth from +54% -> +92%\n\nUnholy guidance for their supply chain, where's the supposed AI slowdown? https://t.co/HZjzjR0osd",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133194978893722015",
-    "ticker": "JBL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133165183002648984",
-    "ticker": "MRVL",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133165183002648984",
-    "ticker": "AMZN",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133165183002648984",
-    "ticker": "COHR",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL ",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133165183002648984",
-    "ticker": "LITE",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion do",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133115598767014310",
-    "ticker": "AMZN",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion do",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133115598767014310",
-    "ticker": "SIVE",
-    "topics": []
-  },
-  {
-    "personId": "serenity",
-    "type": "social",
-    "asOf": "2026-12-16",
-    "sentiment": "watch",
-    "excerpt": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion do",
-    "postUrl": "https://x.com/aleabitoreddit/status/2133115598767014310",
-    "ticker": "STM",
-    "topics": []
+    "excerpt": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+    "postUrl": "https://finnhub.io/api/news?id=4dc5595eb18e6d99d6d39201f6152f1f9f06f7b11665cab1b64ed7b6da87a84b",
+    "topics": [],
+    "ticker": "AAPL"
   },
   {
     "personId": "jensen",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:16:12Z",
+  "generatedAt": "2026-12-25T01:10:01Z",
   "mode": "live",
   "sources": {
     "13f": "SEC EDGAR",
@@ -22,16 +22,16 @@
   ],
   "health": {
     "x": "ok",
-    "checkedAt": "2026-12-24T01:16:12Z",
+    "checkedAt": "2026-12-25T01:10:01Z",
     "maobidao": {
       "lastPost": "2026-12-22",
-      "daysSince": 2,
+      "daysSince": 3,
       "stale": true
     }
   },
   "counts": {
     "people": 8,
-    "signals": 78,
+    "signals": 66,
     "news": 40,
     "ipos": 0,
     "stocks": 5
