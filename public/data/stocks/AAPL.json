@@ -4,10 +4,10 @@
   "exchange": "NASDAQ",
   "sector": "消费电子",
   "price": 345.67,
-  "change5dPct": 5.8,
+  "change5dPct": 5.2,
   "changeYtdPct": 25.6,
-  "marketCap": "$4.98T",
-  "pe": 37.6,
+  "marketCap": "$5.02T",
+  "pe": 38.0,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
@@ -899,137 +899,139 @@
       "h": 343.11,
       "l": 340.38,
       "c": 342.43
+    },
+    {
+      "t": "2026-12-24",
+      "o": 343.58,
+      "h": 345.83,
+      "l": 342.6,
+      "c": 345.67
     }
   ],
   "thesis": {
     "bull": [
-      "生态与服务构成护城河：庞大的活跃设备基础支撑应用商店、订阅、支付等经常性收入，服务业务毛利率明显高于硬件，有助于平滑换机周期波动。近期有报道称其「无聊的业务持续印钞」，反映市场对现金流稳定性的认可。",
-      "AI 入口价值受到关注：有分析师称 AAPL 是「AI 高速公路上的收费站」并看到约 17% 上行空间。逻辑是公司不必承担超大规模云厂商级别的资本开支，也可能通过终端分发分享 AI 红利。该空间为单一分析师观点，新闻标题未披露假设。",
-      "换机与市场情绪存在支撑：有报道称新的 iPhone 付款方式可能推动 2027 年升级需求；公司重返全球市值第一，美中贸易休战延长也缓和了供应链与关税方面的短期担忧。"
+      "现金流与商业模式韧性：硬件装机量叠加服务收入，使盈利相对稳定。12月24日的一则新闻标题称 Apple 看似「乏味」的业务持续赚钱，市值地位超过 Nvidia",
+      "生态黏性与定价能力：iPhone、Mac、可穿戴设备与服务相互绑定，用户转换成本较高，有利于维持换机需求和服务变现",
+      "外部环境可能边际改善：近期新闻提及与中国的贸易休战延长，若能持续，有助于缓解供应链与关税方面的不确定性（对 Apple 的实际影响仍待验证）"
     ],
     "bear": [
-      "估值预期偏高：重返市值第一并被讨论迈向 6 万亿美元，意味着市场已计入较多乐观预期。若 iPhone 换机或服务增速不及预期，估值收缩风险较大。本次材料未提供市盈率等数据，需结合财报核实。",
-      "AI 竞争力仍有争议：公司在自研大模型与 Siri 升级上进度偏慢，并在一定程度上依赖外部模型合作。若 AI 原生设备或智能助手改变用户入口，现有生态优势可能被削弱。",
-      "监管、地缘与成本压力并存：应用商店抽成和默认搜索分成面临多地监管与诉讼压力；制造和销售对中国敞口较大，贸易休战并非长期解决方案；AI 需求推高存储芯片价格，也可能挤压硬件毛利率。"
+      "板块与集中度风险：近期新闻称本季度标普500仅科技板块下跌，且科技权重超过40%，有分析人士提示 Nvidia 与 Apple 应当警惕，权重股可能受资金再平衡冲击",
+      "AI 竞争与成本压力：市场仍在检验 Apple 的 AI 功能能否带动换机和服务收入；同时 AI 带来的存储供给瓶颈可能推高零部件成本、挤压毛利（后者为推断）",
+      "监管与地缘风险：应用商店规则与默认搜索合作在多地受到审视，制造与销售对中国仍有较大敞口，相关变化可能影响高利润率收入"
     ],
     "watch": [
-      "假日季财报（预计 2027 年 1 月下旬发布）：重点看 iPhone 与大中华区收入、服务增速、毛利率指引，以及管理层对存储成本和提价的表态。",
-      "AI 功能落地与新付款方式的实际效果：关注 Siri 升级的用户反馈与使用情况、外部模型合作条款，以及换机周期是否出现可验证的缩短。",
-      "政策与监管进展：美中贸易安排的后续细节、应用商店相关裁决与合规调整，以及美国针对白领岗位外流的审查是否波及科技公司的全球运营。"
+      "假日季财报：关注 iPhone 销量、大中华区表现、服务收入增速、毛利率及下一季指引，尤其是存储涨价的影响",
+      "管理层交接后的战略走向：John Ternus 于2026年9月接任 CEO，需观察其在 AI 投入、新品类与资本回报上的取舍",
+      "跟踪者披露的解读：Pelosi 相关申报中 AAPL 多次记为减持，2025年12月30日同时出现新建多头与减持记录，可能涉及仓位或工具调整，需核对原始文件；这些交易距今约一年，参考价值有限"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Apple 是全球最大的消费科技公司之一，产品包括 iPhone、Mac、iPad、可穿戴设备，以及应用商店、云存储、支付和内容订阅等服务。核心优势在于软硬件与自研芯片的一体化、品牌力和用户黏性。2026 年 9 月起 John Ternus 接任首席执行官，Tim Cook 转任执行董事长，新管理层的产品与资本配置取向是中期观察重点。"
+        "body": "Apple 是全球消费电子与数字服务龙头，主要产品包括 iPhone、Mac、iPad、可穿戴设备，服务业务涵盖应用商店、订阅、支付与广告等。其核心优势在于软硬件一体化、自研芯片与庞大的活跃设备基数。2026年9月起由 John Ternus 担任 CEO，Tim Cook 转任执行董事长。"
       },
       {
-        "heading": "业务结构与增长动力",
-        "body": "iPhone 仍是最大收入来源，服务业务是利润增长的重要引擎。增长动力主要来自高端机型结构、装机基础变现和换机周期。新的 iPhone 付款方式若能降低升级门槛，可能提升换机频率，但也需观察其对利润率、信用风险和收入确认节奏的影响。Mac、iPad 与可穿戴设备提供多元化，但需求弹性相对较大。"
+        "heading": "业务与增长动力",
+        "body": "iPhone 仍是收入支柱，服务业务毛利率较高，是利润质量的重要来源。后续增长主要取决于换机周期、服务渗透、新兴市场拓展以及 AI 功能的落地效果。多头看重稳定与现金回报，空头则认为成熟硬件业务的增速弹性有限。本次提供的材料未含财务数据，增速与利润率判断需以公司财报为准。"
       },
       {
-        "heading": "近期动态",
-        "body": "近期报道显示 Apple 超过 Nvidia 重返全球市值第一，市场讨论焦点从 AI 算力投入部分转向现金流质量与终端分发价值。芯片股波动加剧、Nvidia 提示 AI 景气新风险，可能使资金更关注资本开支较轻的公司。宏观上美中贸易休战延长构成短期利好。所给新闻中有相当一部分与 Apple 无直接关系，且多数仅有标题，结论需以公告和财报验证。"
+        "heading": "行业与竞争格局",
+        "body": "Apple 在高端手机与个人设备市场地位稳固，但面临 Samsung 及中国厂商的硬件竞争，以及 Google、Microsoft 等在 AI 平台与入口上的竞争。与大举投入 AI 基础设施的同业相比，Apple 的路径相对克制：支持者认为这有利于保护现金流，质疑者担心其在下一代交互入口上落后。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "Pelosi 相关定期交易申报显示，AAPL 在 2024 年 12 月 31 日、2025 年 10 月 22 日、2025 年 12 月 24 日和 12 月 30 日均有减持记录，12 月 30 日同时有一笔新建多头记录，可能属于持仓形式调整，需查阅原始文件确认金额与工具类型。最新一批于 2026 年 1 月 23 日披露，距今已约 11 个月，时效性有限，不宜据此推断当前看法。标记为 Jensen Huang 的三条内容实为提及其本人与 Apple 的媒体标题，并非其对 AAPL 的表态，不应视为观点信号。"
+        "body": "Pelosi 的定期交易申报显示，AAPL 在2024年12月31日、2025年10月22日及2025年12月24日有减持记录，2025年12月30日则同时列有新建多头和减持。整体偏向降低敞口，但议员申报存在时滞，且交易可能出于税务或组合管理考虑，不宜直接视为对基本面的判断。归在 Jensen Huang 名下的三条内容实为提及其人的新闻标题，并非其本人对 Apple 的表态。"
       },
       {
-        "heading": "估值与财务观察",
-        "body": "Apple 通常以强劲自由现金流、大规模回购和稳定分红支撑估值溢价。当前分歧在于：看多方认为其盈利确定性和轻资本开支模式应享有溢价；看空方认为硬件主业增速有限，市值重回榜首后容错空间收窄。本次材料不含最新股价、营收、利润或估值倍数，建议对照最近一期财报，比较市盈率与历史区间、盈利增速及同业水平。"
+        "heading": "近期市场环境",
+        "body": "所给新闻多为宏观与其他公司消息，直接涉及 Apple 基本面的信息很少。相关线索包括：科技板块本季度表现落后、市场对科技权重过高的担忧、VIX 在五周内大幅回落，以及与中国的贸易休战延长。低波动环境有利于风险偏好，但也可能意味着市场对负面意外的定价不足。"
       },
       {
-        "heading": "多空分歧与主要风险",
-        "body": "核心分歧是 Apple 究竟是 AI 时代的收费站，还是 AI 竞争中的追随者。前者取决于设备入口能否持续掌握分发权并转化为服务收入，后者取决于模型能力差距是否影响用户选择。其他风险包括监管削弱高利润服务收入、供应链地缘扰动、零部件涨价、管理层交接后的执行情况，以及高市值下的预期落差。以上仅为信息分析，不构成买卖建议。"
+        "heading": "估值与多空分歧",
+        "body": "多空分歧的核心在于：市场应按稳健的现金流资产给予 Apple 溢价，还是按增长放缓的成熟硬件公司定价。多头强调生态、回购能力与盈利确定性，空头关注估值对增长和 AI 进展的要求。本次材料未提供股价、市盈率或盈利预测，无法判断当前估值高低，建议结合最新财报与一致预期评估。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
         "name": "Microsoft",
-        "note": "同为超大市值科技平台，经常性收入占比高；AI 投入更重，可对比资本开支回报与估值溢价。"
+        "note": "大型科技平台，软件与云收入占比高，AI 资本开支强度明显更高，可对照两种 AI 投入路径"
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
-        "note": "掌握安卓生态与自研大模型，与 Apple 既有竞争又有搜索和 AI 合作关系。"
+        "note": "Android 生态与 AI 模型的主要竞争者，同时与 Apple 存在搜索等商业合作，监管风险有关联"
       },
       {
         "ticker": "005930.KS",
         "name": "Samsung Electronics",
-        "note": "高端手机的直接竞争者，同时是存储等零部件供应商，受存储涨价影响的方向与 Apple 不同。"
-      },
-      {
-        "ticker": "META",
-        "name": "Meta Platforms",
-        "note": "在智能眼镜与 AI 助手等下一代终端入口上形成潜在竞争，应用分发规则上也有摩擦。"
+        "note": "智能手机主要对手，兼营存储芯片，在存储涨价周期中的受益与受损方向与 Apple 不同"
       },
       {
         "ticker": "NVDA",
-        "name": "Nvidia",
-        "note": "市值排名的主要对手，代表 AI 基础设施路线，可对照两类商业模式的增速与波动差异。"
+        "name": "NVIDIA",
+        "note": "业务并不直接可比，但同为超大市值权重股，可用于观察资金在 AI 基础设施与现金流型资产之间的偏好"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-25T01:09:43.983378Z"
+    "generatedAt": "2026-12-26T01:00:02.593895Z"
   },
   "news": [
     {
-      "id": "AAPL-144867935",
-      "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+      "id": "AAPL-144880879",
+      "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
       "source": "Yahoo",
-      "publishedAt": "2026-12-24",
-      "url": "https://finnhub.io/api/news?id=a97c1716ece4b1b1b55e246a29a40e3a058fdc53ea661cca5f47e6845cd9733d",
+      "publishedAt": "2026-12-25",
+      "url": "https://finnhub.io/api/news?id=c07607a421183880b6d62bbd0f777c5a36702708e0193e50fca16f0a530a74ed",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144867203",
-      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+      "id": "AAPL-144880189",
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
       "source": "Yahoo",
-      "publishedAt": "2026-12-24",
-      "url": "https://finnhub.io/api/news?id=ede991bfa043123e367fac4a43b58db673102f16199e2333946b161ea8b75f65",
+      "publishedAt": "2026-12-25",
+      "url": "https://finnhub.io/api/news?id=32da364e62562a76ee0fb71f3a629e53cc13288abecee4588fa2d9d480dfb54f",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144867200",
-      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+      "id": "AAPL-144879426",
+      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
       "source": "Yahoo",
-      "publishedAt": "2026-12-24",
-      "url": "https://finnhub.io/api/news?id=a0a824887eb4a250eef9865f546b1c8f5227c2081daf5e8eed7dd8c6dd535ee1",
+      "publishedAt": "2026-12-25",
+      "url": "https://finnhub.io/api/news?id=386059a864dd1acf7b49ff04cacf0a2a408b406433c700887cd98a5f605b91b3",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144867201",
-      "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+      "id": "AAPL-144877930",
+      "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
       "source": "Yahoo",
-      "publishedAt": "2026-12-24",
-      "url": "https://finnhub.io/api/news?id=6ef18e86ec746682386222922953a4a2d324bd6dec9a54c050dcbaa3a58c68ee",
+      "publishedAt": "2026-12-25",
+      "url": "https://finnhub.io/api/news?id=3659a65e03df6519f3c02e3f6648efaa427399e6997c05a36e8afe71f1154922",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144867202",
-      "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
+      "id": "AAPL-144876996",
+      "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
       "source": "Yahoo",
-      "publishedAt": "2026-12-24",
-      "url": "https://finnhub.io/api/news?id=005ebc5db09239f8865dab939b7e038fd1165832ab6695d8b7eb7b2e258741d8",
+      "publishedAt": "2026-12-25",
+      "url": "https://finnhub.io/api/news?id=2fc4cc8b5c4484f0679473568cfbf409046b22b409c3669dd98c597318aa1cad",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144866357",
-      "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+      "id": "AAPL-144876994",
+      "title": "Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry",
       "source": "Yahoo",
-      "publishedAt": "2026-12-24",
-      "url": "https://finnhub.io/api/news?id=19e54fd3ffa2c1ec3b32e599c806fc61198777cce4a10772eee4b8e395d0b93d",
+      "publishedAt": "2026-12-25",
+      "url": "https://finnhub.io/api/news?id=e8400a7bdcf83948804866c2c21a8df48469fb36ba95c2b48190bcd9cd21ff6c",
       "tags": [
         "AAPL"
       ]
