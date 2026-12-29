@@ -3,28 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 141.83,
-  "change5dPct": 2.9,
-  "changeYtdPct": -27.5,
+  "price": 141.85,
+  "change5dPct": 0.4,
+  "changeYtdPct": -27.2,
   "marketCap": "$3.40T",
   "pe": 15.0,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-25",
-      "o": 200.08,
-      "h": 200.8,
-      "l": 192.13,
-      "c": 195.74
-    },
-    {
-      "t": "2026-06-26",
-      "o": 193.12,
-      "h": 195.55,
-      "l": 191.22,
-      "c": 192.53
-    },
     {
       "t": "2026-06-29",
       "o": 193.85,
@@ -906,137 +892,144 @@
       "h": 143.57,
       "l": 139.88,
       "c": 141.83
+    },
+    {
+      "t": "2026-12-28",
+      "o": 138.66,
+      "h": 142.29,
+      "l": 137.71,
+      "c": 141.85
     }
   ],
   "thesis": {
     "bull": [
-      "上游供给信号偏紧：社交账号 serenity 于2026-12-22称载板厂商 Ibiden 产能几乎售罄至接近2035年，且 NVIDIA 是重要需求来源。若属实，说明 AI 硬件需求的可见度较长，但该说法目前只是个人转述，尚待公司公告核实",
-      "平台地位稳固：NVIDIA 在数据中心 AI 加速领域处于领先位置，产品覆盖 GPU、网络互连、整机系统与 CUDA 软件生态，客户迁移成本较高，有利于承接持续的数据中心建设需求",
-      "外部环境出现缓和迹象：近期新闻标题显示中美贸易休战延长，VIX 在五周内大幅回落。若趋势延续，有助于改善芯片股的风险偏好，但对 NVIDIA 对华业务的实际影响仍需看具体政策"
+      "AI算力需求仍有产业链侧的佐证：社交账号Serenity转述称Ibiden产能几乎售罄、能见度接近2035年，并认为NVDA是重要拉动方。该说法尚待公司公告核实，但若属实，说明上游瓶颈环节的长期需求较强",
+      "业务边界可能向外拓展：Serenity称NVDA有意成为前沿AI模型公司，保留部分最新芯片并对外出租，同时在物理AI、机器人和自动驾驶领域领先。若得到官方确认并落地，收入来源有望从硬件销售延伸至算力服务与模型",
+      "佩洛西相关申报中，2025年1月和2026年1月披露的交易均包含NVDA新增多头记录，显示该跟踪对象在减持部分头寸后仍保留看多敞口。此类信息滞后明显，只能作为辅助参考"
     ],
     "bear": [
-      "板块走弱且集中度高：近期报道称本季度标普500各板块中仅科技下跌，另有分析认为科技占市场权重超过40%属罕见情形，并点名 NVIDIA 和苹果应当警惕。资金轮动可能压制估值",
-      "AI 投资的增量机会正在扩散：市场讨论焦点转向定制芯片、存储、光通信和电力等环节，多篇评论认为2027年表现最好的标的未必是 NVIDIA。这类观点偏主观，但反映预期分化",
-      "周期与波动风险：若云厂商和大模型公司放缓资本开支，订单与盈利预期可能同步下修。相关报道称2026年芯片股单日涨跌超5%的情况已出现33次，多于2008年的23次"
+      "出口管制风险上升：近期报道显示特朗普放行芯片出口法案或管制措施，NVDA、AMD、美光等芯片股领跌，对华及相关市场的销售可能进一步受限，具体影响取决于条款与执行细则",
+      "竞争与客户分流压力：市场在讨论Anthropic的动向是否冲击NVDA、亚马逊在GPU之外的AI获利路径，Michael Burry也认为NVIDIA走弱有利于Broadcom。定制芯片可能逐步侵蚀通用GPU的份额与定价权",
+      "芯片出租模式存在争议：报道指出借短缺出租芯片的逻辑会随短缺结束而减弱。若NVDA加大出租和自研模型投入，可能加重资本占用，并与云厂商及模型客户形成直接竞争"
     ],
     "watch": [
-      "主要云厂商2027年资本开支指引，以及 NVIDIA 下一次财报中的数据中心收入、毛利率、供应承诺与业绩展望",
-      "对华出口管制与中美贸易休战的后续进展，以及即将签署的芯片法案的具体条款（现有信息仅有标题，内容与影响尚不明确）",
-      "上游瓶颈与竞争格局：Ibiden 等载板、存储、先进封装和电力供应能否匹配需求，以及定制 ASIC 与 AMD 产品的客户导入进度"
+      "芯片出口法案的实施细则、许可安排与生效时间，以及公司在财报和指引中对受限市场收入影响的量化说明",
+      "NVDA对芯片出租、自研前沿模型的官方表态与投入规模，以及大客户和新兴云厂商（如CoreWeave、Nebius）的反应",
+      "AI资本开支节奏与供需缺口变化，同时留意古巴打击事件、霍尔木兹海峡油轮遇袭等地缘风险对市场风险偏好的扰动"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "NVIDIA 是全球主要的加速计算芯片公司，采用无晶圆厂模式，业务涵盖数据中心 GPU 与网络产品、游戏显卡、专业可视化和汽车计算等。近年增长主要由 AI 训练与推理相关的数据中心需求驱动，因此公司表现与大型云厂商及 AI 企业的资本开支高度相关。"
+        "body": "NVIDIA是全球主要的AI加速计算芯片与系统供应商，业务涵盖数据中心GPU及网络产品、游戏显卡、专业可视化、汽车与机器人等，并以CUDA软件生态构成重要壁垒。当前市场关注点已从单纯的需求强度，转向增长的持续性、政策约束、客户自研替代以及公司商业模式是否向算力服务和模型层延伸。"
+      },
+      {
+        "heading": "增长驱动与商业模式",
+        "body": "核心驱动仍是数据中心AI训练与推理需求，物理AI、机器人和自动驾驶是中长期增量方向。社交信息称公司计划保留部分最新芯片用于出租，并发展前沿模型能力。支持者认为这能提升单位算力收益并巩固生态；质疑者认为出租收益依赖短缺延续，还可能引发与客户的利益冲突。上述计划应以公司正式披露为准。"
+      },
+      {
+        "heading": "竞争格局",
+        "body": "通用GPU领域面临AMD追赶，定制芯片方面Broadcom、Marvell等受益于大型客户的自研需求，亚马逊等云厂商也在寻找GPU之外的获利路径。NVDA的优势在于软硬件一体化、系统级交付和开发者生态。分歧在于推理负载占比提升后，这些优势能否维持现有份额与利润水平。"
+      },
+      {
+        "heading": "政策与宏观风险",
+        "body": "芯片出口管制是当前最直接的变量，相关消息已引发半导体板块和美股指数回落。另有议员警告对华芯片限制可能波及台湾安全，供应链集中风险值得关注。此外，美国对古巴的打击、伊朗局势与霍尔木兹周边航运事件增加了宏观不确定性，可能放大高估值科技股的波动。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "Pelosi 的定期交易披露中，2026-01-23 申报的记录包括：2025-12-24 一笔减持方向交易，以及 2025-12-30 和 2026-01-16 两笔新增做多方向交易。2025-01-17 申报的记录也呈现减持与新增并存。这些数据未说明金额和工具类型，可能涉及仓位或工具调整，不宜简单解读为单边看法；且最近一笔距今已近一年，披露本身也有滞后。serenity 于2026-12-22的帖子立场标记为观望类，重点是上游产能紧张。"
+        "body": "佩洛西的交易申报显示：2025年12月下旬有减持记录，2026年1月中旬及2025年12月末有新增多头记录；更早一年也出现过类似的先减后增组合。这些交易距今约一年，且申报不能反映当前持仓或后续变化。Serenity于2026年12月的两条帖子标记为观察态度，内容侧重产业链需求与公司战略，属于个人观点，未经独立核实。"
       },
       {
-        "heading": "近期动态与行业环境",
-        "body": "所提供的新闻中，直接针对 NVIDIA 经营层面的实质信息较少，多为市场评论和观点文章。可提取的背景包括：科技板块本季度相对落后，市场波动率明显回落，中美贸易休战延长，以及投资者对存储、电力、光通信和定制芯片等 AI 配套环节的关注上升。大量与地缘政治和其他个股相关的标题与公司基本面关联有限。"
-      },
-      {
-        "heading": "多空核心分歧",
-        "body": "分歧主要在于需求持续性与价值分配。看多一方认为算力需求仍强，上游产能紧张印证了长周期景气，NVIDIA 的系统与软件优势可维持领先。看空一方认为资本开支回报尚待验证，客户自研芯片和竞争对手会分走份额与利润，且供应商产能售罄并不等于终端需求能长期兑现，紧缺时期的超额下单也可能在日后回吐。"
-      },
-      {
-        "heading": "估值与财务观察",
-        "body": "本次输入未包含股价、估值倍数、收入、利润率或一致预期数据，因此无法判断当前估值偏高还是偏低。建议结合最新财报与市场数据，重点核对远期市盈率、数据中心收入增速、毛利率走势、库存与采购承诺、应收账款以及客户集中度，并检验当前价格隐含的增长假设。"
-      },
-      {
-        "heading": "主要风险与信息局限",
-        "body": "主要风险包括 AI 资本开支放缓、出口管制变化、先进制程与封装及载板等供应链集中、客户自研替代、产品切换带来的毛利率波动，以及科技股整体估值收缩。信息局限方面，社交帖子未经核实，部分新闻仅有标题，国会交易披露存在时滞。本内容仅供研究参考，不构成任何投资建议。"
+        "heading": "多空分歧与跟踪框架",
+        "body": "多方认为AI基础设施建设仍处于长周期，上游产能紧张和生态优势支撑增长；空方认为出口限制、定制芯片替代和供给缓解可能压缩增速与利润率，正如市场所提示的，看对AI趋势也可能在投资上亏损。本次信息未包含股价、估值倍数和财务数据，因此无法判断当前估值高低。建议结合最新财报核对收入增速、毛利率、库存、采购承诺和客户集中度。本内容仅供研究参考，不构成投资建议。"
       }
     ],
     "comparables": [
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices",
-        "note": "数据中心 GPU 的主要直接竞争者，同时经营服务器与个人电脑 CPU，可观察其 AI 加速器的客户导入与份额变化"
+        "note": "数据中心GPU的主要直接竞争者，同样受出口管制影响"
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
-        "note": "定制 AI 芯片与数据中心网络的重要供应商，代表云厂商自研芯片路线，另有较大的软件业务"
+        "note": "定制AI芯片与网络芯片供应商，是客户自研替代趋势的代表性受益方"
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "note": "布局定制芯片与高速互连，是近期新闻关注度较高的 AI 基础设施标的，股价波动较大"
+        "note": "定制芯片与数据中心互连厂商，对出口政策和大客户订单变化较敏感"
       },
       {
-        "ticker": "TSM",
-        "name": "台积电",
-        "note": "NVIDIA 的核心晶圆代工与先进封装伙伴，属产业链参照而非直接竞争者，其产能与资本开支可作为需求验证指标"
+        "ticker": "MU",
+        "name": "Micron Technology",
+        "note": "高带宽存储供应商，处于AI芯片产业链上游，可用于观察需求与供给景气度"
       },
       {
-        "ticker": "INTC",
-        "name": "Intel",
-        "note": "在服务器 CPU、AI 加速器与晶圆代工领域有布局，业务结构和盈利状况与 NVIDIA 差异较大，估值对比需谨慎"
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "note": "既是算力大客户，也发展自研芯片和云算力服务，兼具合作与竞争关系"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-26T00:59:07.179652Z"
+    "generatedAt": "2026-12-29T03:31:41.552647Z"
   },
   "news": [
     {
-      "id": "NVDA-144881557",
-      "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+      "id": "NVDA-144934614",
+      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-26",
-      "url": "https://finnhub.io/api/news?id=839b45edaef736d995ddfa667a4db87dcbf06b5704cd353afdb500331a486522",
+      "publishedAt": "2026-12-29",
+      "url": "https://finnhub.io/api/news?id=0f145c0028b76ab7eb4d83ee22a6690f38acb5673e33912757e84ee207d3dec9",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144880886",
-      "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+      "id": "NVDA-144933671",
+      "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
       "source": "Yahoo",
-      "publishedAt": "2026-12-25",
-      "url": "https://finnhub.io/api/news?id=82b3b983ed01d55e3bf4f316d7a3f2ba891eb5cf0335ccb069a662a3ff955327",
+      "publishedAt": "2026-12-29",
+      "url": "https://finnhub.io/api/news?id=5c6815ca102a61ade714a9217db577a5f2c90531f065ab924b23223ca0305ec4",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144880885",
-      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+      "id": "NVDA-144934618",
+      "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
       "source": "Yahoo",
-      "publishedAt": "2026-12-25",
-      "url": "https://finnhub.io/api/news?id=6adfc8672c5bf27d588cd11e7c14afa996c6fc1ad2c4406d609f5c99d3c49f4e",
+      "publishedAt": "2026-12-29",
+      "url": "https://finnhub.io/api/news?id=e730f1fc429747a41bf94842f61cffa41e763a7fd2cd97b623d34e3050d651f4",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144880884",
-      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "id": "NVDA-144932079",
+      "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.",
       "source": "Yahoo",
-      "publishedAt": "2026-12-25",
-      "url": "https://finnhub.io/api/news?id=26120c41ee122ff708d63a6e65802a303767b440f772edd658f1e0b9c3b1a301",
+      "publishedAt": "2026-12-29",
+      "url": "https://finnhub.io/api/news?id=4b48f8951b5344ca3d2af2e5c5a78239c1fb02d5d5cc80b172c4ae27768599ee",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144880189",
-      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+      "id": "NVDA-144934619",
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario",
       "source": "Yahoo",
-      "publishedAt": "2026-12-25",
-      "url": "https://finnhub.io/api/news?id=32da364e62562a76ee0fb71f3a629e53cc13288abecee4588fa2d9d480dfb54f",
+      "publishedAt": "2026-12-29",
+      "url": "https://finnhub.io/api/news?id=a45336aaaf805e20ec1a001d22c3d199629195ddee45e40cfe219739cc72948f",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144880201",
-      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+      "id": "NVDA-144932673",
+      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
       "source": "Yahoo",
-      "publishedAt": "2026-12-25",
-      "url": "https://finnhub.io/api/news?id=5956cca1be1ac7017959aede8fcdb3056c2c8108e590c3575ebd77ef4126bc44",
+      "publishedAt": "2026-12-29",
+      "url": "https://finnhub.io/api/news?id=1ea6c5e4fe6da38763cf8e7405a7663d7fa03517a3c32ff58dc6ec143811c5ce",
       "tags": [
         "NVDA"
       ]
