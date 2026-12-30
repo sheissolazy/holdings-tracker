@@ -1,13 +1,13 @@
 {
-  "forDate": "2026-12-30",
-  "generatedAt": "2026-12-29T03:32:52Z",
+  "forDate": "2026-12-31",
+  "generatedAt": "2026-12-30T01:49:27Z",
   "model": "确定性技术位 + 风险计（无 AI、无编造）",
   "catalysts": [],
   "pendingSignals": [],
   "draftActions": [],
   "risk": {
     "available": true,
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "score": 2,
     "level": "中",
     "label": "风险中性",
@@ -28,15 +28,15 @@
       },
       {
         "name": "10年美债 · 1月",
-        "value": "+13bp",
-        "detail": "当前 5.04%",
+        "value": "+22bp",
+        "detail": "当前 5.06%",
         "contribution": 0,
         "note": "利率波动有限"
       },
       {
         "name": "美元指数 · 1月",
-        "value": "+2.7%",
-        "detail": "当前 DXY 106.44",
+        "value": "+3.0%",
+        "detail": "当前 DXY 106.80",
         "contribution": -1,
         "note": "美元走强、抽流动性"
       }
