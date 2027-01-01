@@ -3,21 +3,14 @@
   "name": "NVIDIA Corporation",
   "exchange": "NASDAQ",
   "sector": "半导体",
-  "price": 136.67,
-  "change5dPct": -3.4,
+  "price": 134.85,
+  "change5dPct": -0.1,
   "changeYtdPct": -31.7,
-  "marketCap": "$3.36T",
-  "pe": 14.9,
+  "marketCap": "$3.28T",
+  "pe": 14.5,
   "revenue": "—",
   "revenueYoYPct": 93,
   "prices": [
-    {
-      "t": "2026-06-30",
-      "o": 197.24,
-      "h": 200.63,
-      "l": 195.11,
-      "c": 200.09
-    },
     {
       "t": "2026-07-01",
       "o": 196.2,
@@ -899,137 +892,144 @@
       "h": 143.15,
       "l": 139.33,
       "c": 140.11
+    },
+    {
+      "t": "2026-12-30",
+      "o": 140.38,
+      "h": 140.48,
+      "l": 135.24,
+      "c": 136.67
     }
   ],
   "thesis": {
     "bull": [
-      "AI算力需求仍有支撑迹象：跟踪账号提到新云厂商签下多年期GPU大单且据称价格上调（单一社交来源，且未说明与英伟达的直接金额关系，需核实）",
-      "业务边界有望拓宽：除数据中心芯片外，公司在物理AI、机器人和自动驾驶方向已有布局；社交帖称其拟发展前沿模型并出租自有新芯片，若属实可能带来新的经常性收入",
-      "Pelosi相关申报显示2025-12-30与2026-01-16有偏多方向的新增交易，此前一年也有类似的先减后增操作；但信息距今约一年且披露滞后，只能作为弱参考"
+      "AI 芯片需求信号仍偏强：有报道称博通、迈威尔的部分关键 AI 芯片供不应求，客户等待期长达两年。这反映行业景气，但所指并非英伟达自身订单，只能作为间接佐证。",
+      "平台优势较深：英伟达在 GPU、CUDA 软件生态、高速网络和整机系统上形成组合能力，客户迁移成本较高。社交账号 serenity 称公司在物理 AI、机器人和自动驾驶等方向领先，可能带来新增长点，但该说法属个人观点。",
+      "股价回调后预期有所降温：新闻标题称英伟达股价下跌 27%（起算区间未说明），且 2026 年收跌。若盈利保持增长，估值压力可能缓解，但本次材料未提供盈利与估值数据，尚无法验证。"
     ],
     "bear": [
-      "竞争加剧：有报道称谷歌2027年AI芯片产量可能追平英伟达，推理市场被视为对其主导地位的关键考验，定制芯片阵营可能分流订单并压制定价",
-      "宏观与板块逆风：美联储纪要偏鹰、部分官员对更大幅度加息持开放态度，美债收益率走高，芯片股整体走弱，高估值成长股对此较敏感",
-      "情绪与仓位信号转弱：有报道称Michael Burry将英伟达看涨期权换成博通，另有观点认为半导体2027年难创新高；租赁芯片和自研模型还可能使公司与大客户形成竞争"
+      "宏观逆风明显：新闻称交易员预期美联储到 6 月加息三次，油价因伊朗局势大涨，美股连续四日下跌收官。高估值成长股对利率和风险偏好较敏感。",
+      "AI 资本开支可持续性受质疑：新闻称美联储已将 AI 支出回落列为经济风险，市场对 AI 泡沫的讨论升温。若大客户削减或推迟投资，订单与估值可能同时承压。",
+      "监管与竞争风险并存：有标题提及 AI 芯片调查余波拖累股价（具体内容与影响待核实）；谷歌 TPU 放量及博通、迈威尔的定制芯片需求旺盛，显示大客户正在分散算力来源。"
     ],
     "watch": [
-      "2027年推理芯片的份额与毛利率变化，以及谷歌等自研芯片的实际量产和对外供货进度",
-      "大型云厂商与新云厂商的资本开支、GPU租赁价格及订单兑现情况，同时留意客户融资能力是否受利率上行影响",
-      "供应链成本与产能：台积电景气与股价走弱的原因、存储芯片涨价对成本的传导，以及公司对出租芯片和自研模型计划的正式表态"
+      "AI 芯片调查的主体、范围和进展，以及公司是否作出正式披露，是否涉及出口限制、销售渠道或收入确认等事项。",
+      "下一期财报与指引：数据中心收入增速、毛利率、供应承诺、客户集中度。有报道称 SpaceX 是其最大客户，此说法需以公司披露核实，并关注该客户的融资与扩建节奏，例如德州数据中心许可阻力。",
+      "公司业务模式是否转向：serenity 帖文称英伟达将做前沿 AI 模型公司，并保留部分新芯片所有权对外出租。若属实，可能与云厂商及模型客户形成竞争，并加重资产负担，目前需等待官方确认。"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "英伟达是AI加速计算的核心供应商，产品涵盖GPU、网络互连、整机系统及CUDA软件生态，数据中心是主要增长引擎，另有游戏、专业可视化和汽车等业务。其优势在于软硬件一体化与开发者生态。本次材料未包含财务与估值数据，以下分析不对盈利水平和估值高低作定量判断。"
+        "body": "英伟达是加速计算与 AI 芯片的主要供应商，业务涵盖数据中心 GPU 与整机系统、网络互连、CUDA 软件生态、游戏显卡、专业可视化以及汽车与机器人平台。近年增长和市场定价主要由数据中心 AI 业务驱动。本段基于一般背景知识，本次材料未包含最新财务数据。"
       },
       {
-        "heading": "行业与竞争格局",
-        "body": "AI芯片需求正从训练向推理扩展。推理更看重单位成本和能效，为定制芯片和其他GPU厂商提供了切入机会。新闻显示谷歌的芯片产能可能在2027年快速追赶，博通等定制芯片合作方也受到资金关注。多方认为整体市场扩张足以容纳多家赢家，空方认为份额和定价权将逐步被稀释。"
-      },
-      {
-        "heading": "增长动力与新业务",
-        "body": "潜在增量来自新云厂商扩建、物理AI、机器人与自动驾驶。社交帖称公司有意成为前沿模型公司，并保留最新芯片所有权用于出租，该说法尚待公司正式信息确认。若推进，收入来源会更多元，但也意味着更重的资本投入、资产折旧风险，以及与现有客户的利益冲突。"
+        "heading": "近期动态",
+        "body": "截至 2026 年末，新闻显示英伟达全年收跌，并受 AI 芯片调查余波影响；另有标题称股价下跌 27%，但起算区间不明。同期美股连续第四日下跌，美联储会议纪要偏鹰，科技七巨头被部分媒体称为落后七强。上述信息多来自新闻标题，细节与因果关系仍需查阅原文。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "Pelosi的定期交易申报显示，2024年末至2025年初、2025年末至2026年初均出现先减持、后建立偏多头寸的组合，可能涉及持仓结构调整，不宜简单解读为看空或加倍看多。最近一批申报日期为2026-01-23，时效性有限。Serenity在2026年12月的两条帖子标记为观察，内容偏向产业链推演和公司战略解读，并非经核实的事实。"
+        "body": "Pelosi 的定期交易申报（披露日 2026-01-23）显示：2025-12-24 有一笔减持方向交易，2025-12-30 与 2026-01-16 各有一笔新增看多交易。这些记录距今已近一年，且材料未给出金额与工具类型，不能代表当前持仓或观点。serenity 在 2026 年 12 月下旬的两条帖子情绪均标记为观望，一条借他社 GPU 合同推演算力租赁行情，另一条讨论英伟达向模型与算力出租延伸，均为未经核实的个人看法。"
       },
       {
-        "heading": "近期市场环境",
-        "body": "2026年末美股科技板块承压，相关报道提到标普与纳指连续下跌、美联储偏鹰、美债收益率上行、成交清淡，台积电和应用材料也处于多年来表现最差的季度之一。另有针对谷歌Gemini的网络攻击和地缘冲突等扰动。年末低流动性可能放大波动，短期价格变化未必反映基本面转折。"
+        "heading": "多空核心分歧",
+        "body": "分歧一在需求：看多者认为算力仍短缺，看空者担心资本开支见顶，且当前紧缺未必能转化为长期订单。分歧二在护城河：一方看重软硬件生态黏性，另一方认为 TPU 和定制芯片会逐步分走份额并压低毛利率。分歧三在纵向延伸：自营模型或出租算力可能打开新收入来源，也可能引发与客户的利益冲突、增加资本占用和周期风险。"
       },
       {
-        "heading": "多空分歧与风险",
-        "body": "核心分歧在于AI资本开支的持续性与英伟达份额的稳固程度。乐观方看重需求、生态壁垒和新业务延伸；谨慎方关注自研芯片替代、客户集中、高利率下的融资约束、存储等成本上涨以及出口管制和地缘风险。建议结合后续财报、指引和订单数据持续验证，本分析不构成买卖建议。"
+        "heading": "宏观与行业环境",
+        "body": "当前环境对高估值科技股偏不利：加息预期升温、油价上行带来通胀压力、地缘冲突风险上升，美元在 2026 年表现为近十年最佳。行业层面，AI 芯片供应紧张与泡沫担忧同时存在，数据中心建设还面临电力、许可和地方政策约束。"
+      },
+      {
+        "heading": "信息局限与风险提示",
+        "body": "本分析仅依据所给公开信息和一般背景知识，新闻多为标题，社交帖文为节选，未包含股价、财务报表、估值倍数和分析师一致预期。部分说法尚未经官方确认。结论可能随调查进展、财报和货币政策变化而改变，本内容仅供研究参考，不构成投资建议。"
       }
     ],
     "comparables": [
       {
         "ticker": "AMD",
         "name": "Advanced Micro Devices",
-        "note": "数据中心GPU的主要直接竞争者，可用于观察客户的第二供应商需求"
+        "note": "数据中心 GPU 的直接竞争者，可用于观察客户引入第二供应商的进展。"
       },
       {
         "ticker": "AVGO",
         "name": "Broadcom",
-        "note": "定制AI芯片与网络芯片龙头，代表自研ASIC路线对通用GPU的分流"
-      },
-      {
-        "ticker": "GOOGL",
-        "name": "Alphabet",
-        "note": "自研TPU的云厂商，产能扩张是2027年竞争格局的重要变量"
+        "note": "定制 AI 芯片与网络芯片主要厂商，新闻称其客户面临长交期，是 ASIC 替代趋势的观察窗口。"
       },
       {
         "ticker": "MRVL",
         "name": "Marvell Technology",
-        "note": "定制芯片与数据中心互连供应商，新闻提及其涉及收购要约和DSP市场竞争"
+        "note": "定制芯片与数据互连供应商，规模和客户结构与英伟达差异较大。"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "note": "TPU 自研芯片的代表，兼具客户与竞争者双重角色，业务结构不宜直接比较估值。"
       },
       {
         "ticker": "TSM",
         "name": "台积电",
-        "note": "先进制程与封装的关键代工伙伴，属上游参照而非直接竞争对手"
+        "note": "先进制程与先进封装的关键代工方，反映 AI 芯片供给瓶颈与地缘风险，属产业链参照而非直接竞争者。"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2026-12-31T01:32:16.225947Z"
+    "generatedAt": "2027-01-01T01:49:28.422522Z"
   },
   "news": [
     {
-      "id": "NVDA-144961450",
-      "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+      "id": "NVDA-144975879",
+      "title": "Why Savara Stock Flatlined on Thursday",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=89402d87e59efe0ef9b250f4a7dda1f18017ae263796c24bf30c6d0344a6a34d",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "NVDA-144975682",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=6a58ff03d32a44b8ebc68b39aad06f0f003f05f522fed4a073ac86e6e1b9aa32",
+      "tags": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "NVDA-144974163",
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
       "source": "Yahoo",
       "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=3842429a545e666ac53da6ba3738b44994757a35bc02ed56d42344c0d977adf3",
+      "url": "https://finnhub.io/api/news?id=1bc0c4ba0a77ebd6f87cd70577670d046bbbd8c554cbce06e6dd522eaa801e9d",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144961446",
-      "title": "Why Cisco Stock Bumped Higher Today",
+      "id": "NVDA-144974164",
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
       "source": "Yahoo",
       "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=40c627da3afcc453ab298c5aa3ed762c34b7dc5487ee53cd9930026594166378",
+      "url": "https://finnhub.io/api/news?id=ff72043794762ca1ad8e43805f302bd917eac7c19bd5cad44e2dab291d6e0ca6",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144960326",
-      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "id": "NVDA-144974165",
+      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
       "source": "Yahoo",
-      "publishedAt": "2026-12-30",
-      "url": "https://finnhub.io/api/news?id=e1b005e9f058aae1720fd0de3e1f14d597f39e49ebb9eb6efe5fe83996f59be7",
+      "publishedAt": "2026-12-31",
+      "url": "https://finnhub.io/api/news?id=a2efef6a3666513cdcbc1d0a6d0b3d71763ab12fada44bf00d3aab3ba8dd63e9",
       "tags": [
         "NVDA"
       ]
     },
     {
-      "id": "NVDA-144959837",
-      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+      "id": "NVDA-144974170",
+      "title": "Anthropic's privacy problem just hit Wall Street",
       "source": "Yahoo",
-      "publishedAt": "2026-12-30",
-      "url": "https://finnhub.io/api/news?id=2600a106464fb121300d2d43a7e27c868cc78bf0ebd27c25c316bb11d29d24e3",
-      "tags": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "NVDA-144959838",
-      "title": "Musk: Sun-Powered AI Could Be “Quadrillions More Than Human.” SpaceX’s Valuation Rides on Putting It in Orbit",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30",
-      "url": "https://finnhub.io/api/news?id=87c35a62687dded43fc35416bf1a6af447407f469d93ff6bd16d40046c54d6b5",
-      "tags": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "NVDA-144959826",
-      "title": "Google Could Match Nvidia's AI Chip Production in 2027",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-30",
-      "url": "https://finnhub.io/api/news?id=96259c04d275d1b48b344965929e3c1c2f17cd63a65ee6c0cd3e3a0d5507c71e",
+      "publishedAt": "2026-12-31",
+      "url": "https://finnhub.io/api/news?id=439833691eb7c32c281dce63fd1f6368cef5b06f6bcbe0a5d312e488376de595",
       "tags": [
         "NVDA"
       ]
