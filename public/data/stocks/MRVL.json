@@ -4,10 +4,10 @@
   "exchange": "NASDAQ",
   "sector": "半导体",
   "price": 155.54,
-  "change5dPct": -3.7,
+  "change5dPct": -5.5,
   "changeYtdPct": -42.8,
-  "marketCap": "$138.6B",
-  "pe": 96.8,
+  "marketCap": "$136.5B",
+  "pe": 95.3,
   "revenue": "—",
   "revenueYoYPct": 35,
   "prices": [
@@ -899,86 +899,128 @@
       "h": 161.48,
       "l": 156.37,
       "c": 157.96
+    },
+    {
+      "t": "2026-12-31",
+      "o": 156.99,
+      "h": 158.45,
+      "l": 153.62,
+      "c": 155.54
     }
   ],
   "thesis": {
     "bull": [
-      "需求信号偏强：近期新闻标题称 Broadcom 与 Marvell 的关键 AI 芯片供不应求，部分买家需等待长达两年。若属实并能转化为订单与交付，收入能见度有望提升",
-      "光互连景气度较高：跟踪者 Serenity 称部分模块厂商上调 800G 光模块价格约 10%、1.6T 约 25% 至 30%。Marvell 布局光电互连芯片，可能间接受益，但模块涨价不等于 Marvell 芯片涨价",
-      "卡位 AI 基础设施两条主线：公司同时覆盖定制 AI 芯片与高速互连，云厂商自研芯片和集群带宽升级若持续，两块业务均有增长空间"
+      "光通信需求偏强：跟踪者 Serenity 在 2026 年 12 月下旬称，800G 光模块 ASP 上调约 10%，1.6T 上调约 25% 至 30%，行业或处于超级周期早中段。Marvell 的光互连 DSP 业务有望受益，但该信息来自社交媒体，尚待公司财报验证。",
+      "AI 数据中心互连与定制芯片是结构性方向：Marvell 同时布局定制 ASIC、光电互连和交换芯片。近期新闻称 Broadcom 客户的 AI 芯片等待期最长达两年，若供给紧张属实，客户引入第二供应商的意愿可能上升。",
+      "产业关注度高：据媒体报道，黄仁勋曾称 Marvell 可能成为下一家万亿美元市值公司。若其与头部生态的合作转化为订单和收入，市场预期仍有修复空间。"
     ],
     "bear": [
-      "预期与股价波动大：媒体报道称黄仁勋在股价大涨 129% 之后将 Marvell 称为下一个万亿美元公司，11 月初另一报道称此后股价已回撤 46%，显示高预期下估值弹性很大",
-      "AI 资本开支存在回落风险：新闻显示美联储已将 AI 支出收缩列为经济风险，且交易员预期明年 6 月前加息三次，可能同时压制订单预期与成长股估值",
-      "客户集中与竞争压力：定制芯片业务依赖少数大型云厂商，项目切换、自研能力提升或订单转向 Broadcom 及亚洲设计服务商，都可能造成收入波动"
+      "股价波动与预期落差大：2026 年 11 月初的报道标题称，该股自黄仁勋表态后已回撤约 46%。这说明名人背书难以替代业绩兑现，市场对增长持续性和估值的分歧明显。",
+      "AI 资本开支存在回落风险：新闻称美联储已将 AI 支出收缩列为经济风险，英伟达股价下跌约 27%，半导体 ETF 经历表现很差的一个季度。若云厂商放缓投资，定制芯片和光互连订单可能同步承压。",
+      "客户集中与竞争压力：定制 ASIC 依赖少数超大规模云客户，单一项目的代际切换或转单会明显影响收入。同时面临 Broadcom、联发科、Alchip 及客户自研团队的竞争，定制业务毛利率通常也低于标准产品。"
     ],
     "watch": [
-      "下一次财报与指引：关注数据中心收入增速、定制芯片项目量产节奏、下一代项目归属以及毛利率变化",
-      "供给瓶颈的两面性：跟踪晶圆代工、先进封装、激光器等环节的产能情况，判断长交期是转化为收入，还是导致交付延后或客户另寻供应商",
-      "云厂商资本开支与宏观环境：关注主要客户的开支指引、利率路径、AI 芯片相关调查进展以及地缘冲突推升油价对市场风险偏好的影响"
+      "下一次财报与指引：重点看数据中心收入增速、定制芯片项目的量产节奏与能见度、毛利率变化，以及管理层对 2027 年及之后需求的表述。",
+      "光互连景气的验证：跟踪 800G 与 1.6T 出货和定价、6.4T 相关设计进展，以及中高功率激光器短缺是否限制下游模块交付。激光器涨价利好上游，对 Marvell 的影响未必同向。",
+      "宏观与地缘变量：美以对伊朗的打击、油价与美债收益率上行、云厂商 2027 年资本开支计划，都可能影响高估值半导体股的风险偏好。"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Marvell Technology（MRVL）是一家无晶圆厂半导体公司，业务重心在数据基础设施，产品涵盖定制 AI 芯片、光电互连芯片、交换与网络芯片以及存储控制器等。当前市场主要将其视为 AI 数据中心建设的受益标的。本段为一般背景知识，具体业务占比与最新变化应以公司公告为准。"
+        "body": "Marvell Technology 是一家无晶圆厂半导体公司，聚焦数据基础设施。主要产品包括面向云厂商的定制 AI 芯片、光模块用 DSP 及相关模拟芯片、数据中心交换芯片、存储控制器以及运营商和企业网络芯片。当前市场主要按 AI 数据中心敞口为其定价。本次材料未提供财务与估值数据，以下分析以定性判断为主。"
       },
       {
         "heading": "增长驱动",
-        "body": "增长逻辑主要有两条。一是云厂商为降低算力成本、减少对通用 GPU 的依赖而开发定制芯片，Marvell 提供设计与配套能力。二是 AI 集群规模扩大带动高速互连升级，800G 向 1.6T 及更高速率演进。近期有报道称相关 AI 芯片供不应求，但所给信息未披露订单金额、交付时间表或 Marvell 自身的价格变化，增长的兑现程度仍待财报验证。"
+        "body": "核心看点有两条。一是定制芯片：云厂商为降低算力成本、减少对单一 GPU 供应商的依赖而开发专用芯片。二是互连：AI 集群规模扩大推动光模块向 800G、1.6T 乃至更高速率升级。光互连受益面较广，对单一客户的依赖相对低；定制芯片弹性更大，但项目波动也更大。"
       },
       {
         "heading": "行业与竞争格局",
-        "body": "定制芯片领域的主要对手是规模更大的 Broadcom，亚洲设计服务商也在争夺项目。高速互连领域面临 Broadcom、Credo 等公司的竞争。光通信产业链目前呈现紧缺与涨价迹象，Serenity 提到中功率激光器供给受限且价格上调。紧缺有利于反映景气度，但也可能制约下游模块出货，进而影响配套芯片需求的释放节奏。"
+        "body": "定制 ASIC 领域以 Broadcom 为主要对手，联发科和台系设计服务商也在争取订单。互连领域面临 Broadcom、Credo、Astera Labs 等公司的竞争。中长期还需关注共封装光学等技术路线变化，它可能改变传统可插拔光模块 DSP 的价值量。有新闻提到 Michael Burry 在 Broadcom、Marvell 与 Google 之间做了取舍，但材料只给出标题，结论不明，不宜据此推断。"
       },
       {
-        "heading": "跟踪者动向",
-        "body": "Serenity 在 2026 年 12 月下旬的多条帖子聚焦光通信短缺与涨价，并提及 Marvell 的 6.4T 设计，但摘录不完整，无法据此判断具体结论，所标情绪为观察。与黄仁勋相关的条目主要是媒体标题，时间跨度为 2026 年 7 月至 11 月，不宜视为其最新表态或对股价的背书。社交媒体信息未经独立核实，参考权重应低于公司公告。"
+        "heading": "跟踪者动向与市场情绪",
+        "body": "Serenity 近期多次讨论光通信短缺与涨价，并提及 Marvell 的 6.4T 设计，整体标注为观察而非明确看多。部分原文被截断，具体判断无法完整还原。与黄仁勋相关的条目主要是媒体报道，其中最早的表态发生在数月前，时效性有限。总体看，产业叙事偏热，而股价与板块情绪偏谨慎，两者存在背离。"
       },
       {
-        "heading": "宏观与风险",
-        "body": "2026 年末市场环境偏逆风：美股连续四日下跌，交易员预期到 6 月前加息三次，伊朗局势紧张推动油价大涨。科技板块方面，有报道提及 AI 芯片调查带来的影响以及对 AI 泡沫的讨论。上述因素并非 Marvell 特有，但高成长、高预期的半导体公司通常对利率和风险偏好变化更敏感。"
+        "heading": "多空分歧与主要风险",
+        "body": "多方认为 AI 互连与定制芯片需求仍处扩张期，供给紧张和涨价是景气证据。空方认为涨价与排队可能包含重复下单，云厂商资本开支一旦下修，订单会快速回落。其他风险包括：大客户项目切换、晶圆与先进封装及激光器供应约束、出口管制与地缘冲突，以及高预期下业绩稍不及指引即引发的估值压缩。"
       },
       {
-        "heading": "估值与多空分歧",
-        "body": "核心分歧在于当前的紧缺代表长期结构性需求，还是资本开支周期的高位。看多方强调供不应求、互连升级和定制芯片渗透；看空方担心支出放缓、客户集中、竞争加剧以及利率上行压缩估值。本次信息未提供当前股价、盈利预测或估值倍数，无法判断估值高低。新闻提到自上次财报以来股价上涨 2.6%，这一短期表现不足以说明趋势。以上内容仅供研究参考，不构成投资建议。"
+        "heading": "估值与跟踪框架",
+        "body": "材料未给出股价、盈利预测或估值倍数，因此无法判断当前估值高低。建议补充前瞻市盈率、市销率、自由现金流以及与 Broadcom 等可比公司的对照。跟踪时可分三层验证：订单与指引是否支持增长预期，毛利率是否随定制业务占比上升而承压，云厂商资本开支是否维持扩张。本内容仅供研究参考，不构成买卖建议。"
       }
     ],
     "comparables": [
       {
         "ticker": "AVGO",
         "name": "Broadcom",
-        "note": "定制 AI 芯片与网络芯片的主要竞争对手，规模更大，业务更多元"
-      },
-      {
-        "ticker": "CRDO",
-        "name": "Credo Technology",
-        "note": "聚焦高速连接芯片与线缆方案，可对照互连需求景气度"
+        "note": "定制 AI 芯片与网络芯片的主要对手，规模和客户基础更大，是最直接的参照。"
       },
       {
         "ticker": "ALAB",
         "name": "Astera Labs",
-        "note": "AI 服务器与机架级连接芯片公司，可对照成长预期与估值波动"
+        "note": "专注 AI 服务器与机架内连接芯片，成长性预期高，股价波动也大。"
       },
       {
-        "ticker": "3661.TW",
-        "name": "世芯电子 Alchip",
-        "note": "定制芯片设计服务商，可对照云厂商项目归属与量产节奏"
-      },
-      {
-        "ticker": "LITE",
-        "name": "Lumentum",
-        "note": "激光器与光器件供应商，属产业链参照而非直接竞争对手"
+        "ticker": "CRDO",
+        "name": "Credo Technology",
+        "note": "高速互连公司，在有源电缆和光 DSP 方面与 Marvell 存在重叠。"
       },
       {
         "ticker": "COHR",
         "name": "Coherent",
-        "note": "光器件与光模块供应商，可用于跟踪光通信供需与价格变化"
+        "note": "光模块与激光器供应商，处于产业链相邻环节，可用于验证光通信景气度。"
+      },
+      {
+        "ticker": "LITE",
+        "name": "Lumentum",
+        "note": "激光器与光器件供应商，其定价和产能是光互连供需的重要观察指标。"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2027-01-01T01:49:48.946313Z"
+    "generatedAt": "2027-01-02T01:51:59.014763Z"
   },
   "news": [
+    {
+      "id": "MRVL-144985673",
+      "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=3fd599fbbbbab7554d6a4ede62c389f40e48f31a6fff760c729b40f0bad0583a",
+      "tags": [
+        "MRVL"
+      ]
+    },
+    {
+      "id": "MRVL-144984294",
+      "title": "Astera Labs Is Down 12% in a Month. What Will It Take to Get ALAB Stock Back to $210?",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=d4307525d1ed51491ffb23f7d7f77d63b0086da31f7d48d08c6b790450fb13ae",
+      "tags": [
+        "MRVL"
+      ]
+    },
+    {
+      "id": "MRVL-144984384",
+      "title": "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=488dacb1c6f51dc68c424e91389e0b9f321d8bab0f0deba2a43bbd30532edfc7",
+      "tags": [
+        "MRVL"
+      ]
+    },
+    {
+      "id": "MRVL-144977593",
+      "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=a2bc1e48daa7a94eaaea20666704ced17c3090e871ec8e08cca6bdbb7d770aff",
+      "tags": [
+        "MRVL"
+      ]
+    },
     {
       "id": "MRVL-144973464",
       "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
@@ -995,46 +1037,6 @@
       "source": "Yahoo",
       "publishedAt": "2026-12-31",
       "url": "https://finnhub.io/api/news?id=735d1860eff9d75bc7ab971b4caa851ca85ab5fd2893149a8907c8ade7643d70",
-      "tags": [
-        "MRVL"
-      ]
-    },
-    {
-      "id": "MRVL-144971858",
-      "title": "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=63ed0ce71001159fa2a457fc0390bb698c99037921cd55df5fd884a5ecc7bea0",
-      "tags": [
-        "MRVL"
-      ]
-    },
-    {
-      "id": "MRVL-144970681",
-      "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=0ec1797b3316ef67bf2d79137047b0eef12a26fbd4152cb62c6db447e3f7b2cc",
-      "tags": [
-        "MRVL"
-      ]
-    },
-    {
-      "id": "MRVL-144971857",
-      "title": "Marvell (MRVL) Up 2.6% Since Last Earnings Report: Can It Continue?",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=07d9a4ab76c718913553533431d5a9dfeecd0c62c401475d4a4a9fec65e2be23",
-      "tags": [
-        "MRVL"
-      ]
-    },
-    {
-      "id": "MRVL-144970654",
-      "title": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=7a769a9ba50567176146ad428ec898546ea4c5bcda51e58b52a1133256ef8e05",
       "tags": [
         "MRVL"
       ]

@@ -4,10 +4,10 @@
   "exchange": "NYSE",
   "sector": "清洁能源",
   "price": 205.54,
-  "change5dPct": -0.7,
+  "change5dPct": -5.5,
   "changeYtdPct": -29.0,
-  "marketCap": "$62.2B",
-  "pe": 120.0,
+  "marketCap": "$60.8B",
+  "pe": 117.2,
   "revenue": "—",
   "revenueYoYPct": 111,
   "prices": [
@@ -899,132 +899,144 @@
       "h": 218.25,
       "l": 206.29,
       "c": 210.36
+    },
+    {
+      "t": "2026-12-31",
+      "o": 207.76,
+      "h": 210.97,
+      "l": 202.0,
+      "c": 205.54
     }
   ],
   "thesis": {
     "bull": [
-      "AI 数据中心的电力需求与电网接入瓶颈，使可较快部署的现场发电方案受到关注。Bloom 的固体氧化物燃料电池是该主题的代表性标的之一；新闻显示部分 AI 芯片仍供不应求，可作为算力建设需求的间接佐证。",
-      "跟踪对象 Pelosi 的定期交易报告显示，2026-07-24 与 2026-07-28 有两笔 BE 相关交易，方向为做多，记录标注为新建仓。",
-      "燃料电池可使用天然气，也具备转用沼气或氢气的技术路径。在并网排队时间长的地区，供电速度和可靠性可能构成相对传统电网扩容的差异化优势。"
+      "AI 数据中心用电需求旺盛而电网接入周期长，固体氧化物燃料电池可在现场供电且部署相对较快，Bloom Energy 是这一主题的直接受益标的之一",
+      "据新闻标题，BE 股价 2026 年上涨 137%，市场关注点包括 AI 数据中心客户的排队需求，SpaceX 数据中心计划也使公司重新受到讨论",
+      "跟踪数据显示，Pelosi 的定期交易申报（PTR）列有 2026 年 7 月 24 日和 7 月 28 日两笔 BE 新增看多方向交易，属情绪面关注点，但披露滞后，不代表当前持仓或观点"
     ],
     "bear": [
-      "利率与风险偏好承压：新闻显示交易员预期到 2027 年 6 月前美联储加息三次，美股年末连续四日下跌。高成长、高预期的标的通常对折现率上升更敏感，项目融资成本也可能随之抬高。",
-      "需求高度关联 AI 资本开支：美联储已将 AI 支出回落列为经济风险。德州当选州长誓言阻止数据中心许可，显示政策与地方阻力可能拖慢项目落地。",
-      "板块与个股情绪偏弱：有报道称 BE 跌幅超过大盘，同业 FuelCell 一个月下跌 34%，Plug Power 在 2026 年下跌 49%。同业困境虽不等同于 Bloom 基本面，但可能压制板块估值。"
+      "2026 年涨幅巨大，估值可能已计入较高的增长预期，订单转化、交付节奏或利润率一旦不及预期，股价回撤风险较大",
+      "需求叙事高度依赖 AI 资本开支，新闻显示美联储已将 AI 支出回落列为经济风险，英伟达股价下跌 27% 也反映市场对 AI 链条的疑虑",
+      "中东冲突升级、油价与美债收益率上行可能压制高估值成长股，并可能通过天然气价格和融资成本影响燃料电池项目的经济性"
     ],
     "watch": [
-      "下一次财报中的订单与积压订单、收入确认节奏、毛利率、经营现金流，以及全年指引是否调整。",
-      "大型数据中心客户的部署进度与客户集中度，以及 AI 资本开支、数据中心许可政策是否出现变化。",
-      "美联储利率路径、伊朗局势引发的能源价格波动及其对天然气成本的传导。油价单日上涨 7% 并不代表天然气价格同步变动，需单独跟踪。"
+      "数据中心大单的落地情况：合同是否具约束力、装机与收入确认进度、客户集中度",
+      "产能扩张与盈利质量：毛利率、经营现金流、应收账款与存货变化，以及是否出现新的股权或可转债融资",
+      "外部变量：大型云厂商 2027 年资本开支指引、天然气价格、利率走势、燃料电池税收与排放政策，以及燃气轮机等替代供电方案的供给缓解速度"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "Bloom Energy（BE）主要提供固体氧化物燃料电池发电系统，面向数据中心、工业和商业客户提供现场电力，相关技术也可用于电解制氢。市场对其关注点已较多转向 AI 数据中心供电。本段业务描述基于一般公开背景知识，本次提供的材料未包含公司财务数据，具体经营情况应以最新公告为准。"
+        "body": "Bloom Energy 主要生产固体氧化物燃料电池发电系统（Energy Server），可使用天然气、沼气或氢气进行现场发电，同时布局电解槽制氢技术。客户涵盖数据中心、公用事业和工商业用户。当前市场主要将其视为 AI 电力基础设施标的。"
       },
       {
-        "heading": "增长驱动与商业逻辑",
-        "body": "核心逻辑是数据中心用电增长快于电网扩容，客户愿意为更快通电支付溢价。多头认为这可能带来订单的持续增长；空头则认为现场燃料电池可能只是过渡方案，长期需与燃气轮机、往复式发动机、电网供电及其他电源竞争。验证重点是订单能否按期转化为收入、利润和现金流，以及扩产是否匹配实际需求。"
+        "heading": "增长驱动",
+        "body": "核心逻辑是算力扩张带来的电力缺口：电网扩容和并网耗时较长，现场发电可帮助数据中心缩短通电时间。SpaceX 数据中心计划引发的关注属于题材线索，本次材料未显示其与公司存在已确认的订单，不宜直接计入业绩预期。"
+      },
+      {
+        "heading": "市场表现与情绪",
+        "body": "新闻标题显示 BE 在 2026 年上涨 137%，并有观点将其列为 2027 年首选多头思路，也有文章讨论股价能否达到 250 美元。另一方面，近期有报道提及该股单日跌幅大于大盘。整体看热度高、波动大，媒体观点和目标价不等同于基本面验证。"
       },
       {
         "heading": "跟踪者动向",
-        "body": "Pelosi 的定期交易报告（PTR）记录了 2026-07-28 和 2026-07-24 两笔 BE 交易，方向为做多，数据日期为 2026-08-21。所给信息未说明金额、工具类型（正股或期权）和交易理由。距交易日已超过五个月，期间持仓可能发生变化，该信号具有明显滞后性，不能代表当前观点，也不应单独作为判断依据。"
+        "body": "Pelosi 的 PTR 文件列有两笔 BE 交易，交易日为 2026 年 7 月 24 日和 7 月 28 日，方向记录为看多，数据日期为 2026 年 8 月 21 日。现有摘要未说明金额、工具类型（股票或期权）及后续变动，需查阅原始申报文件。距交易日已逾五个月，参考价值有限。"
       },
       {
-        "heading": "近期动态与市场环境",
-        "body": "新闻标题显示 BE 一度跌幅超过大盘，但所给材料未提供具体跌幅和原因。宏观面上，美股以连续下跌结束 2026 年，加息预期升温，伊朗局势推动油价大涨。AI 产业链信号分化：一方面 Broadcom、Marvell 的部分 AI 芯片需求超出供给，另一方面市场在讨论 AI 泡沫、芯片调查和支出回落风险。"
+        "heading": "多空分歧",
+        "body": "多方认为电力是 AI 建设的关键瓶颈，快速部署能力可支撑订单和收入的持续增长。空方认为股价涨幅可能已领先于业绩兑现，且 AI 投资放缓、替代供电方案增加或成本上升都会削弱逻辑。分歧焦点在于需求的持续性，以及公司能否把订单转化为稳定的利润和现金流。"
       },
       {
-        "heading": "主要风险",
-        "body": "需要关注的风险包括：AI 资本开支放缓或项目延期；大客户订单集中且确认节奏波动；扩产执行与供应链约束；天然气价格和碳排放政策影响项目经济性；地方对数据中心的许可限制；高利率对融资和估值的压制。燃气轮机等替代方案的供给改善，也可能削弱「快速供电」带来的议价能力。"
-      },
-      {
-        "heading": "估值与多空分歧",
-        "body": "本次材料未提供股价、市值、盈利预测或估值倍数，因此无法判断当前估值高低。多头的出发点是把 BE 视为 AI 电力瓶颈的受益者，可享受高于传统电力设备公司的成长预期；空头则担心预期已较充分反映在价格中，一旦订单、利润率或 AI 支出不及预期，估值和盈利预期可能同时下修。建议结合最新财报和市场数据核验。以上内容仅为信息分析，不构成投资建议。"
+        "heading": "风险与信息局限",
+        "body": "主要风险包括 AI 资本开支周期、估值压缩、大客户集中、产能爬坡与项目执行、燃料价格、政策变化和行业竞争。本分析所用材料以新闻标题和交易披露摘要为主，缺少最新财报、订单储备、现金流和估值倍数数据，公司业务描述来自一般背景知识，结论应结合公司正式公告核实。"
       }
     ],
     "comparables": [
       {
-        "ticker": "FCEL",
-        "name": "FuelCell Energy",
-        "note": "燃料电池同业，可比技术路线与板块情绪；报道称其一个月下跌 34%，规模与盈利状况需单独核对。"
-      },
-      {
-        "ticker": "PLUG",
-        "name": "Plug Power",
-        "note": "氢能与燃料电池公司，业务结构与 BE 差异较大；报道称其 2026 年下跌 49%，更适合作为板块风险参照。"
-      },
-      {
         "ticker": "GEV",
         "name": "GE Vernova",
-        "note": "燃气轮机与电网设备供应商，同样受益于电力需求增长，也是数据中心供电方案的潜在竞争者。"
+        "note": "燃气轮机与电网设备供应商，同样受益于数据中心电力需求，业务更多元、体量更大"
+      },
+      {
+        "ticker": "CAT",
+        "name": "Caterpillar",
+        "note": "提供往复式发动机和燃气轮机发电设备，是现场供电的替代方案，整体业务受工程机械周期影响"
       },
       {
         "ticker": "CMI",
         "name": "Cummins",
-        "note": "发动机与发电机组供应商，涉及数据中心备用电源，业务更多元，可作为成熟工业公司的估值参照。"
+        "note": "数据中心备用发电设备的重要供应商，与 Bloom 的主电源定位存在差异"
+      },
+      {
+        "ticker": "FCEL",
+        "name": "FuelCell Energy",
+        "note": "燃料电池同业，规模较小，可用于对比技术路线、订单获取能力和盈利状况"
+      },
+      {
+        "ticker": "PLUG",
+        "name": "Plug Power",
+        "note": "聚焦氢能与质子交换膜燃料电池，应用场景不同，可作为氢能板块情绪与融资风险的参照"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2027-01-01T01:50:07.111855Z"
+    "generatedAt": "2027-01-02T01:52:15.396214Z"
   },
   "news": [
+    {
+      "id": "BE-144985782",
+      "title": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=faf8b1eab870276b2defe1ee5f80587e375f055797f6bd8ebcfb44a81e9232ad",
+      "tags": [
+        "BE"
+      ]
+    },
+    {
+      "id": "BE-144984978",
+      "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=82c571fafaf9945d3804379b4381f81a6eced4a8212030b7141ce4c85c9be955",
+      "tags": [
+        "BE"
+      ]
+    },
+    {
+      "id": "BE-144984429",
+      "title": "Bloom Energy Soared 137% in 2026 as AI Data Centers Lined Up for Its Fuel Cells. Can BE Stock Hit $250 in 2027?",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=6e6161ee33a1edb74d95d5491ffab4ee2b6148a36d0168b441f22435317c510f",
+      "tags": [
+        "BE"
+      ]
+    },
+    {
+      "id": "BE-144984356",
+      "title": "“Single Best Long Idea” for 2027: Bloom Energy Ripped 137% in 2026. Is It Too Late to Buy?",
+      "source": "Yahoo",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=334deb4500ca5892edfedf8e605b7b8735bbf6fef4396c5444863c5c43424eb9",
+      "tags": [
+        "BE"
+      ]
+    },
+    {
+      "id": "BE-144979284",
+      "title": "The Russell 1,000's Biggest Winners And Losers Of 2026",
+      "source": "SeekingAlpha",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=8bc573f18d907832fbc8adecea0ed7bea9cab884a789fbb733b49d0652352c31",
+      "tags": [
+        "BE"
+      ]
+    },
     {
       "id": "BE-144974379",
       "title": "Here's Why Bloom Energy (BE) Fell More Than Broader Market",
       "source": "Yahoo",
       "publishedAt": "2026-12-31",
       "url": "https://finnhub.io/api/news?id=43f2dace2f0b609a6a0d028d195934c4b662ebb4acbda70e004da953b2bf2589",
-      "tags": [
-        "BE"
-      ]
-    },
-    {
-      "id": "BE-144972581",
-      "title": "Plug Power Is Sliding 5% Today and Has Lost 49% in 2026 as It Hovers Near $1. What Will It Take to Get PLUG Stock Back to $1.50?",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=a4fe9ef542ec6d6bca39fe86ee8629b2fd36a1d4f00d795cbd07ce5c96924310",
-      "tags": [
-        "BE"
-      ]
-    },
-    {
-      "id": "BE-144972563",
-      "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=d9d8630d4d0e3ecd9b4dab0f2004cb4e089c75f235ce87c327cd6cfd24973f29",
-      "tags": [
-        "BE"
-      ]
-    },
-    {
-      "id": "BE-144972705",
-      "title": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=d3438ee9791ee16d4c46f7c445c3e1d5a0dbf6e50eb0c48216b6da3048e7c1ac",
-      "tags": [
-        "BE"
-      ]
-    },
-    {
-      "id": "BE-144971784",
-      "title": "FuelCell Energy Slides 4% a Day After Amending Its CEO’s Contract to Boost Severance, Extending a 34% One-Month Plunge",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=181fed9e43311203a5228fd3718c7664c5e8293cebc9418bacfe718c02b0b6c8",
-      "tags": [
-        "BE"
-      ]
-    },
-    {
-      "id": "BE-144969586",
-      "title": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
-      "source": "ChartMill",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=c96eff675b6b45ede369fe37193a7d8f174cea1ccbb40dc5046687836e79c5e3",
       "tags": [
         "BE"
       ]

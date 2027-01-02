@@ -4,10 +4,10 @@
   "exchange": "NASDAQ",
   "sector": "消费电子",
   "price": 337.33,
-  "change5dPct": -1.2,
+  "change5dPct": -1.5,
   "changeYtdPct": 14.6,
-  "marketCap": "$4.94T",
-  "pe": 37.4,
+  "marketCap": "$4.90T",
+  "pe": 37.1,
   "revenue": "—",
   "revenueYoYPct": 15,
   "prices": [
@@ -899,137 +899,144 @@
       "h": 343.18,
       "l": 338.12,
       "c": 339.98
+    },
+    {
+      "t": "2026-12-31",
+      "o": 339.94,
+      "h": 340.23,
+      "l": 335.1,
+      "c": 337.33
     }
   ],
   "thesis": {
     "bull": [
-      "生态与现金流优势：庞大的设备装机量带动服务收入，高黏性、高毛利业务加上持续回购，使公司在市场波动中相对具备防御属性。",
-      "相对强势获市场关注：2026年11月和12月的媒体标题显示，苹果市值超过英伟达，稳健的主业现金流重新受到重视。",
-      "AI投入节奏相对克制：相比大举建设算力的科技同行，若市场继续担忧AI资本开支回落，苹果受到的直接冲击可能较小。"
+      "庞大的装机基础支撑服务收入：有新闻评论称苹果可从约20亿台设备上持续「收取通行费」，经常性收入有助于平滑硬件换机周期的波动（设备数为媒体表述，需以公司披露为准）",
+      "经营韧性受到市场认可：2026年11月与12月的媒体标题显示苹果市值超过英伟达、位居全球前列，并以「乏味的生意持续赚钱」形容其现金创造能力",
+      "AI主题分歧加大时具备相对差异化：在市场担忧AI资本开支回落与集中度风险之际，苹果以终端和服务为主的模式对算力投资周期的直接依赖可能较低"
     ],
     "bear": [
-      "存储成本上升：据报道苹果向三星采购手机DRAM的价格将上涨约30%，若无法通过提价或供应链优化消化，硬件毛利率可能承压。",
-      "宏观逆风加大：新闻显示交易员预期美联储到6月加息三次，叠加油价上涨与美元走强，可能压制估值、消费需求及海外收入折算。",
-      "AI竞争与监管不确定性：苹果在生成式AI上起步偏慢且部分能力依赖外部合作，应用商店规则与反垄断事项也可能影响服务业务利润。"
+      "存储成本上行可能挤压毛利率：近期报道提及存储成本预警，同时有观点认为2027年存储需求依然强劲，若涨价持续，公司将面临提价影响销量或自行消化成本的两难",
+      "估值偏高的质疑：有分析认为在存储成本预警后股价可能高估约31%，该结论依赖其自身假设，但反映出市场对盈利增速能否匹配估值存在分歧",
+      "宏观与地缘风险：美以对伊朗的军事行动升级，叠加油价与美债收益率对美股的压力，可能影响风险偏好、消费需求与全球供应链成本"
     ],
     "watch": [
-      "下一次财报中的毛利率指引，重点看管理层如何说明存储涨价的影响、持续时间以及定价应对。",
-      "iPhone需求与服务收入增速，以及AI功能和新版Siri能否实际带动换机；AirPods相关的iPhone问题报道需跟踪是否得到证实或扩大。",
-      "利率、油价、汇率与地缘局势变化，以及科技巨头整体走弱时资金是否继续把苹果当作防御性选择。"
+      "下一份财报中的毛利率指引，以及管理层对存储采购价格、长期供货协议和产品定价的表态",
+      "iPhone换机需求与服务收入增速能否延续，以及端侧AI功能是否实际带动升级",
+      "伊朗局势、油价与长端利率走势，以及AI板块回调是否引发大型科技股的资金再配置"
     ],
     "sections": [
       {
         "heading": "公司概览",
-        "body": "苹果是全球大型消费科技公司，产品包括iPhone、Mac、iPad、可穿戴设备，并经营应用商店、云存储、支付与内容订阅等服务。其核心竞争力在于软硬件与芯片一体化、品牌溢价和庞大的用户装机量。"
+        "body": "苹果公司（AAPL）是全球大型消费科技企业，产品涵盖iPhone、Mac、iPad、可穿戴设备，并经营应用商店、订阅、云存储与支付等服务业务。硬件是主要的收入来源和用户入口，服务业务则依托装机基础提供持续性收入。本次所给信息未包含财务报表与行情数据，以下分析以定性判断为主，不涉及具体盈利与估值倍数测算。"
       },
       {
-        "heading": "业务驱动与盈利质量",
-        "body": "iPhone仍是收入主体，服务业务是利润率与收入稳定性的重要来源。多方认为经常性收入和回购支撑每股收益，空方则认为硬件换机周期偏长，增长弹性有限。本次材料未提供财务数据，收入、利润率与现金流的实际表现需以公司财报核实。"
+        "heading": "商业模式与护城河",
+        "body": "核心优势在于软硬件与服务一体化形成的生态黏性、品牌溢价和大规模供应链议价能力。多方认可其现金创造能力，但分歧在于成熟业务的成长空间：乐观者看重装机基础的长期变现，谨慎者认为硬件渗透率已高，增长更依赖提价与服务扩张，而这两者可能受到消费者承受力和监管环境的约束。"
       },
       {
-        "heading": "行业环境与竞争",
-        "body": "近期标题显示科技七巨头整体表现转弱，市场对AI泡沫和资本开支回落的讨论升温。苹果的轻投入路线在此环境下可能是缓冲，但若端侧AI和智能助手成为换机与平台选择的关键，进度落后也可能削弱生态优势。"
-      },
-      {
-        "heading": "成本、宏观与政策风险",
-        "body": "手机DRAM涨价报道指向零部件成本压力，而AI需求对芯片产能的挤占可能使供应紧张延续。美联储偏鹰、油价急涨、美元走强和地缘冲突也增加不确定性。此外，供应链集中度、关税与贸易政策、各国对应用商店的监管仍是长期变量。"
+        "heading": "近期动态",
+        "body": "近期与公司直接相关的信息主要有三类：一是存储成本预警引发的利润率与估值讨论；二是有评论指出股价近期横盘整理；三是在AI热门股波动之际，部分观点继续看好苹果的设备生态收费模式。行业层面，存储需求被认为在2027年仍然偏强，对芯片供应商偏利好，对苹果这类采购方则可能构成成本压力。"
       },
       {
         "heading": "跟踪者动向解读",
-        "body": "佩洛西相关的定期交易报告披露了2025年12月的AAPL交易，同时包含一笔偏多的新建记录和两笔减持记录，方向并不单一；披露日为2026年1月23日，距今近一年，时效性有限，具体工具和金额需查阅原始文件。标注为黄仁勋的三条内容实为提及苹果与英伟达的媒体标题，不应视为其本人对苹果的投资观点。"
+        "body": "佩洛西相关的定期交易披露（公开日期2026-01-23）显示，2025-12-24有一笔减持，2025-12-30同时记录了一笔新增多头和一笔减持。方向并不单一，可能涉及持仓工具或结构调整，需查阅原始文件确认，不宜简单解读为看空或看多；且交易距今已约一年，时效性有限。标注为黄仁勋的三条记录实为提及苹果与黄仁勋的新闻标题，并非其本人对苹果的明确表态，参考价值较低。"
       },
       {
-        "heading": "估值与多空分歧",
-        "body": "核心分歧在于稳定现金流和防御属性能否支撑估值溢价。多方看重生态黏性、服务占比与回购，空方担心增速与估值不匹配，且利率上行和成本上涨会同时挤压估值与利润。本次材料未包含股价和估值倍数，无法判断当前定价高低，应结合盈利预期与历史区间另行核对。"
+        "heading": "估值与市场分歧",
+        "body": "看多一方认为盈利质量高、业务稳定，在市场波动中可享有一定溢价；看空一方认为成本上行与增长放缓可能使现有估值难以维持，31%高估的说法即为代表之一。关键变量是存储涨价的幅度与持续时间、公司向终端价格传导的能力，以及服务业务能否抵消硬件利润率压力。由于缺少实时价格与一致预期数据，本分析无法独立验证高估或低估的程度。"
+      },
+      {
+        "heading": "风险与后续观察",
+        "body": "主要风险包括零部件成本上涨、换机需求不及预期、AI功能竞争落后、应用商店等服务面临的监管压力、供应链的地缘政治暴露，以及中东冲突升级带来的油价与利率冲击。另需注意AI相关市场集中度偏高，若大型科技股整体回调，即使基本面相对稳健，股价也可能受到拖累。建议持续跟踪财报指引与公开披露的更新。"
       }
     ],
     "comparables": [
       {
         "ticker": "MSFT",
-        "name": "微软",
-        "note": "同为超大市值平台公司，经常性收入占比高，但更依赖企业软件与云，AI资本开支强度明显更大。"
+        "name": "Microsoft",
+        "note": "大型平台型科技公司，软件与云的经常性收入占比较高，AI资本开支敞口明显大于以终端为核心的苹果"
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
-        "note": "在移动操作系统和AI助手领域与苹果竞争，同时存在搜索与AI方面的商业合作，并面临类似的反垄断审视。"
+        "note": "在移动操作系统、应用分发与AI领域与苹果竞争，同时存在商业合作关系，收入更依赖广告与云"
       },
       {
         "ticker": "005930.KS",
         "name": "三星电子",
-        "note": "智能手机主要竞争对手，也是苹果的零部件供应商，存储涨价对其半导体业务与苹果成本的影响方向不同。"
+        "note": "智能手机主要竞争对手，同时是存储芯片大厂，存储涨价周期中的受益与受损结构与苹果不同"
       },
       {
-        "ticker": "AMZN",
-        "name": "亚马逊",
-        "note": "在订阅服务、智能设备和数字内容上有重叠，盈利驱动更偏云与电商，可作大型科技股的参照。"
+        "ticker": "1810.HK",
+        "name": "小米集团",
+        "note": "手机与智能设备生态的可比公司，定位偏性价比，对零部件成本上涨通常更敏感"
       },
       {
-        "ticker": "META",
-        "name": "Meta Platforms",
-        "note": "在可穿戴设备和下一代计算入口上与苹果竞争，收入以广告为主，AI投入与回报预期的波动更大。"
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "note": "市值层面的主要对照对象，增长高度依赖AI算力投资，业务模式与周期属性和苹果差异较大"
       }
     ],
     "model": "claude-code（订阅）",
-    "generatedAt": "2027-01-01T01:50:25.038746Z"
+    "generatedAt": "2027-01-02T01:52:34.884418Z"
   },
   "news": [
     {
-      "id": "AAPL-144974145",
-      "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
+      "id": "AAPL-144988450",
+      "title": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
       "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=0fb3e6f20684bbf91667c1ea83ab0279c14b767d3e8f81d45a75293b309a9600",
+      "publishedAt": "2027-01-02",
+      "url": "https://finnhub.io/api/news?id=013ce0fabda438f68fcabe980389adaf5be4b784257d5d95324a1b02b081d3fb",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144973433",
-      "title": "Apple’s $249 AirPods may be causing an unexpected iPhone problem",
+      "id": "AAPL-144986557",
+      "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
       "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=aca99d9ff9f9c7f049e84c878bfb775f65bc94a5d78f252a9726183676b083ef",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=5c2df3b9dfc5cc29aa9d5016113625807a33770c664f8bb9819e5dd1a1f4d37c",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144972822",
-      "title": "How the Mag 7 became the Lag 7 in 2026",
+      "id": "AAPL-144985664",
+      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
       "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=5a4bf508c38f900476ee30effbd8a927a0c3754671f3a49fb72687d46959c9f0",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144973434",
-      "title": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She’s Only Just Now Sharing What She Traded",
+      "id": "AAPL-144986558",
+      "title": "How Much Risk is AI Market Concentration Posing?",
       "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=9b20b76f3f9eca2a1408fe055e8c927bdf4069118f73d27ce0b4d3ce6592c526",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=43d1332dd7fad304709fc140df610eba07588d993a3004f4153b213e0a966562",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144972552",
-      "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+      "id": "AAPL-144984966",
+      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
       "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=b9ce2e0f848a460360b087a5088e0ce194015bc8573f10aca5468235d93428a2",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=39b1ebebfea240c6d1a14edfeaca811f10d914accae516d1b6ef827efc165892",
       "tags": [
         "AAPL"
       ]
     },
     {
-      "id": "AAPL-144971701",
-      "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+      "id": "AAPL-144987341",
+      "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
       "source": "Yahoo",
-      "publishedAt": "2026-12-31",
-      "url": "https://finnhub.io/api/news?id=cda7ba0dd1133061fe285102497f590f69dc59e8966753c675e673a2b47b3b02",
+      "publishedAt": "2027-01-01",
+      "url": "https://finnhub.io/api/news?id=c0d2c5a5f8700a7df4ebf03f2123f8ece6eaf0900c0c8021df5deff2931cf1ee",
       "tags": [
         "AAPL"
       ]
